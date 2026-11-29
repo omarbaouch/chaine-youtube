@@ -287,3 +287,12 @@ Relevé du 28/11 9 h 15 Paris (Statistiques run 67, réussi ; Publier tourne de 
 - Contrôle : les 5 commentaires épinglés en attente (cinéma, timbre, 3 Black Friday) sont **postés** (« ok » depuis Publier du 27/11 11 h 39 UTC).
   Toutes les fiches de `publications/fait/` ont réussi (vieux refus 409 de playlist inchangés). Aucun Short programmé : aucune inversion d'horaires.
 - Doublons wkDQjDh_x0w et rzuXPc_KRa0 : même identifiant listé deux fois (bug d'affichage), rien à faire.
+
+Relevé du 29/11 9 h 15 Paris (Statistiques run 69, réussi ; Publier tourne seul, runs 151-153 réussis) :
+**13 abonnés (+0, 0 depuis le 17/11)**, 13 737 vues (**+18 en 24 h**). Toujours aucun Short français publié depuis le 22/11 : la chaîne reste à l'arrêt.
+- Shorts de moins de 7 jours : Europe 314 sites w2-GTv5qxrY 48 vues (~7 j) · 22,2 % Restés · 0 abonné (+1 depuis hier, plafonne). Vues à 24 h / 72 h non relevées (stats bloquées à l'époque).
+  Shorts anglais inconnus (pas envoyés par `bmo-studio-link`) : « Retirement Savings by Age » 9_8FsX368nc 12 vues (+6), « 1% Mortgage Rate » soRjye5TFso 19 vues. Rien supprimé.
+- Meilleur Short d'hier : aucun Short publié le 28/11 par le studio ; plus fortes hausses = timbre, lunettes, pain cuit +2 chacun.
+- **T7-B** (voix d'Omar) : inchangé (livre ZghcuPz_6qY 647 · 26,7 % · 0 abonné), 1 seul Short : **à confirmer**. Aucun autre test en cours.
+- Contrôle : les 3 commentaires du 28/11 (Cafelista, MrBambi, Ragondin Cuirassé) sont postés (« ok »). Toutes les fiches de `publications/fait/` ont réussi
+  (vieux refus 409 de playlist inchangés). Aucun Short programmé : aucune inversion d'horaires. Doublons wkDQjDh_x0w et rzuXPc_KRa0 = bug d'affichage, rien à faire.
