@@ -94,4 +94,7 @@ Détail et plan sur 30 jours : `videos/_strategie/audit-2026-11-15.md` (skill `y
    Personne ne fait ce format en français (recherche du 15/11).
 3. **Clics des vidéos longues < 2 %** (repère Éducation 4,5 %) : titre = requête tapée, miniature = vrais produits, ≤ 5 mots, 30-40 % de vide,
    2-3 variantes testées.
+1 bis. **(30/11)** T7-B clos sans gain : livre voix d'Omar 26,7 % de Restés (objectif +10 pts non atteint, prises cinéma/timbre jamais
+   arrivées). La voix d'Omar n'est pas le format. Test en cours : **T7-D, ouverture sans carte jaune** (objet dégagé dès 0 s, question
+   dans le bandeau du haut seulement ; `"carte_accroche": false`). Témoin : Restés ≈ 23 % (lot 2 + Black Friday).
 4. **Monétisation** : au 01/02/2027 le seuil passe à 8 000 h ou 20 M de vues Shorts (blog officiel YouTube). Objectif réaliste : 1 000 abonnés d'abord.
