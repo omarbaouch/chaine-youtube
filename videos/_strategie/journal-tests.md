@@ -320,3 +320,10 @@ Restés moyen des 11 Shorts du lot 2 et Black Friday (12-22/11, hors voix d'Omar
   documentaliste / fact-checker.
 - Programmés (fiches réussies, privé programmé, commentaire épinglé au passage de Publier après l'heure) : beurre https://youtu.be/mT5YXzhaL9A (30/11 13 h),
   encre https://youtu.be/DFj_2NLcDcM (01/12 13 h). Contrôle : planches regardées, image = voix sur tous les plans, image/son 20,1 s et 23,4 s, -15,2 LUFS.
+
+Relevé du 30/11 9 h 15 Paris (Statistiques run 72 réussi à 8 h 14 UTC ; chiffres identiques à ceux de 6 h 39, l'API n'a pas encore rafraîchi) :
+**13 abonnés (+0, 13e jour sans abonné)**, 13 763 vues (+26 en 24 h). Aucun Short publié le 29/11 : pas de « meilleur Short d'hier ».
+- **T7-D** (ouverture sans carte jaune) : B beurre mT5YXzhaL9A (30/11 13 h) et encre DFj_2NLcDcM (01/12 13 h) en privé programmé, 0 vue : **à confirmer**
+  (1er relevé à ~24 h demain 9 h 15, Restés à 48 h le 02/12). Aucune variante perdante programmée : aucune inversion d'horaires.
+- Contrôle : fiches beurre et encre réussies (playlist ok, commentaire « en attente » = normal avant l'heure) ; Publier runs 154-157 réussis ;
+  toutes les fiches de `publications/fait/` ont réussi (vieux refus 409 de playlist inchangés). Doublons wkDQjDh_x0w et rzuXPc_KRa0 = bug d'affichage.
