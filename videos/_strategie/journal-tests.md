@@ -318,3 +318,5 @@ Restés moyen des 11 Shorts du lot 2 et Black Friday (12-22/11, hors voix d'Omar
   « le kilo de jambon », chiffres 2023). Lot 3 (gaz, Netflix, Noël) : chiffres de mi-novembre à revérifier avant usage.
 - Recherche : aucun nouveau script cette semaine (beurre et encre déjà vérifiés dans `lot2_fact_check.md`, corrections appliquées) : pas de nouvel appel
   documentaliste / fact-checker.
+- Programmés (fiches réussies, privé programmé, commentaire épinglé au passage de Publier après l'heure) : beurre https://youtu.be/mT5YXzhaL9A (30/11 13 h),
+  encre https://youtu.be/DFj_2NLcDcM (01/12 13 h). Contrôle : planches regardées, image = voix sur tous les plans, image/son 20,1 s et 23,4 s, -15,2 LUFS.
