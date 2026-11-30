@@ -296,3 +296,25 @@ Relevé du 29/11 9 h 15 Paris (Statistiques run 69, réussi ; Publier tourne seu
 - **T7-B** (voix d'Omar) : inchangé (livre ZghcuPz_6qY 647 · 26,7 % · 0 abonné), 1 seul Short : **à confirmer**. Aucun autre test en cours.
 - Contrôle : les 3 commentaires du 28/11 (Cafelista, MrBambi, Ragondin Cuirassé) sont postés (« ok »). Toutes les fiches de `publications/fait/` ont réussi
   (vieux refus 409 de playlist inchangés). Aucun Short programmé : aucune inversion d'horaires. Doublons wkDQjDh_x0w et rzuXPc_KRa0 = bug d'affichage, rien à faire.
+
+## Bilan du lundi 30/11 (routine Shorts, stats du 30/11 6 h 39 UTC, run 71 réussi)
+Chaîne : **13 abonnés (+0 depuis le 17/11, 13e jour sans abonné)**, 13 763 vues (+26 en 24 h ; +1 117 depuis le 17/11). Vues Shorts 90 j : 13 257.
+Semaine du 23 au 29/11 : **aucun Short français publié** (Actions bloqué jusqu'au 27/11, puis rien de programmé). Rien à classer pour la semaine ;
+derniers Shorts du studio à 8-11 jours (vues · Restés · % regardé · abonnés) : timbre 158 · 22,1 % · 75 % · 0 ; prix conseillé 93 · 21,1 % · 60 % · 0 ;
+Europe 314 sites 48 · 23,9 % · 41 % · 0 ; casque −53 % 28 · 7,1 % · 50 % · 0. Shorts anglais inconnus (pas envoyés par `bmo-studio-link`) : 15 et 19 vues.
+Restés moyen des 11 Shorts du lot 2 et Black Friday (12-22/11, hors voix d'Omar) : **≈ 23 %**.
+- **T7-B (voix d'Omar) : clos, non gagnant.** Livre ZghcuPz_6qY 647 vues · **26,7 %** Restés · 73 % regardé · 0 abonné, contre 30,7 % visés (−4 pts ; +4 pts
+  sur la moyenne du lot 2 synthèse, loin des +10). Les prises cinéma et timbre ne sont jamais arrivées en 15 jours : 1 seul Short, mais aucun signe de gain.
+  Décision : la voix d'Omar ne devient pas le format ; on ne lui demande pas de prises chaque lundi. À rouvrir seulement s'il en envoie.
+- **Nouveau test T7-D (ouverture sans carte jaune), une seule variable** : la grande carte jaune au centre (0-1,6 s) est supprimée, l'objet réel est dégagé
+  dès 0 s, seul le bandeau du haut porte la question (option `"carte_accroche": false` de `short_vertical.py`). Même voix Vivienne, mêmes sujets famille gagnante.
+  A (témoin) = Shorts avec carte, Restés ≈ 23 %. B = beurre s01 (30/11 13 h), encre s02 (01/12 13 h), puis les Shorts autonomes des semaines suivantes.
+  Mesure : Restés à 48 h (≥ 100 vues). Décision à 3 Shorts : +10 pts ou plus (≥ 33 %) → plus de carte par défaut. T7-C (objet filmé par Omar) attend ses plans.
+- Rythme : 7 jours libres (30/11-06/12), mais la routine vidéo de mardi publie l'électricité (classement) et un Short par jour à 18 h à partir du mercredi
+  02/12 (Release `shorts-electricite`, déjà rendue). Pour garder UN Short par jour : **2 Shorts autonomes seulement, lundi 30/11 et mardi 01/12 à 13 h** ;
+  du 02/12 au 06/12, place aux Shorts électricité (ils annoncent la vidéo). Routine vidéo : ne rien programmer le 30/11 ni le 01/12.
+- Réserve contrôlée le 30/11 (planches regardées) : beurre conforme ; encre conforme sauf le rayon japonais (plan 2, remplacé par la cartouche Canon) ;
+  soda **refusé** en l'état (1re image = gouttes sur du métal, pas une canette ; rayon avec affiche chinoise) ; jambon **refusé** (viande rouge crue pour
+  « le kilo de jambon », chiffres 2023). Lot 3 (gaz, Netflix, Noël) : chiffres de mi-novembre à revérifier avant usage.
+- Recherche : aucun nouveau script cette semaine (beurre et encre déjà vérifiés dans `lot2_fact_check.md`, corrections appliquées) : pas de nouvel appel
+  documentaliste / fact-checker.

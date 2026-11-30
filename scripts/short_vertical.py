@@ -307,9 +307,12 @@ ass = [
     "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
 ]
 # bandeau du haut : visible dès la 1re image, tout le Short
-FIN_ACCROCHE = min(1.6, fins[0] - 0.2)
-ass.append(f"Dialogue: 4,{ts(0)},{ts(FIN_ACCROCHE)},Accroche,,0,0,0,,"
-           f"{{\\pos({W // 2},820)\\fscx118\\fscy118\\t(0,120,\\fscx100\\fscy100)}}{esc(fiche['accroche'])}")
+# "carte_accroche": false (test T7-D, 30/11/2026) : pas de grande carte jaune au centre, l'objet reste dégagé dès 0 s,
+# seul le bandeau du haut porte la question
+FIN_ACCROCHE = min(1.6, fins[0] - 0.2) if fiche.get("carte_accroche", True) else 0.0
+if FIN_ACCROCHE > 0:
+    ass.append(f"Dialogue: 4,{ts(0)},{ts(FIN_ACCROCHE)},Accroche,,0,0,0,,"
+               f"{{\\pos({W // 2},820)\\fscx118\\fscy118\\t(0,120,\\fscx100\\fscy100)}}{esc(fiche['accroche'])}")
 ass.append(f"Dialogue: 2,{ts(FIN_ACCROCHE)},{ts(TOTAL)},Bandeau,,0,0,0,,{esc(fiche['accroche'])}")
 # chiffres chocs : apparaissent quand la voix dit le nombre (premier mot-nombre du plan, ou "chiffre_mot")
 NOMBRES = re.compile(r"^(z[ée]ro|une?|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|douze|treize|quatorze|quinze|seize|"
