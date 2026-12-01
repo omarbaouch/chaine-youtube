@@ -48,5 +48,6 @@
  "description": "",
  "medias_fin": [
   "fi:episodes/electricite/medias/cap11a_jdn_titre.png"
- ]
+ ],
+ "carte_accroche": false
 }
