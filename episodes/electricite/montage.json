@@ -199,7 +199,8 @@
    "id": "p014",
    "format": "rush",
    "texte": "Pourquoi leur compteur s'est arrêté ? Personne n'a la réponse.",
-   "media_ref": "pi:96512"
+   "media_ref": "wc:File:Compteur Linky tout juste installé (France).jpg",
+   "zoom": "avant"
   },
   {
    "id": "p015",
@@ -698,7 +699,7 @@
   {
    "id": "p044",
    "format": "rush",
-   "texte": "Il ne bouge pas avant le premier février. Après, personne ne sait de combien il montera.",
+   "texte": "Il ne bouge pas avant le premier février. Après, hausse ou gel : personne ne sait.",
    "surtitre": "1er février 2027",
    "media_ref": "pi:1867752"
   },
