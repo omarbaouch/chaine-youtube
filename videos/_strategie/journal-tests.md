@@ -327,3 +327,13 @@ Relevé du 30/11 9 h 15 Paris (Statistiques run 72 réussi à 8 h 14 UTC ; chiff
   (1er relevé à ~24 h demain 9 h 15, Restés à 48 h le 02/12). Aucune variante perdante programmée : aucune inversion d'horaires.
 - Contrôle : fiches beurre et encre réussies (playlist ok, commentaire « en attente » = normal avant l'heure) ; Publier runs 154-157 réussis ;
   toutes les fiches de `publications/fait/` ont réussi (vieux refus 409 de playlist inchangés). Doublons wkDQjDh_x0w et rzuXPc_KRa0 = bug d'affichage.
+
+Relevé du 01/12 9 h 15 Paris (Statistiques run du 01/12 8 h 14 UTC, réussi ; Publier tourne seul, dernier passage 01/12 2 h 31 UTC réussi) :
+**13 abonnés (+0, 14e jour sans abonné)**, 13 788 vues (+25 en 24 h).
+- Meilleur Short d'hier (seul publié le 30/11) : beurre mT5YXzhaL9A **11 vues à ~20 h** (Restés pas encore remonté), très en dessous des départs du lot 2
+  (steak 299 à ~20 h, eau 328, lunettes 40 à ~25 h ; seuls lait 6 et pâtes 22 étaient aussi bas). Encre DFj_2NLcDcM en privé programmé (13 h aujourd'hui).
+- **T7-D** (ouverture sans carte jaune) : 1 Short B en ligne, < 100 vues, Restés absent : **à confirmer** (Restés du beurre à 48 h le 02/12 ; encre le 03/12 ;
+  les Shorts électricité sans carte à partir du 02/12 complètent la variante B). Départ faible, mais les vues à 24 h dépendent surtout du sujet (voir T5) : rien à conclure.
+- Correction : aucune. Seuls Shorts programmés = encre (B) ; aucune variante perdante en attente, donc aucune inversion d'horaires.
+  Fiches beurre et encre réussies (commentaire beurre « ok », encre « en attente » = normal avant l'heure) ; toutes les fiches de `publications/fait/` ont réussi.
+  Doublons wkDQjDh_x0w et rzuXPc_KRa0 = même identifiant listé deux fois (bug d'affichage), rien à faire.
