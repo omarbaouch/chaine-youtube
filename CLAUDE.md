@@ -177,7 +177,10 @@ de mots : ne plus l'utiliser sans passer par la méthode du skill `cut-video`.
 
 ## Prochaine vidéo (mise à jour du 15/11/2026)
 **Black Friday : FAIT** (11/11, https://youtu.be/4tQfKevyzCM, 6 min 56). Ne pas la refaire.
-**Vidéo du mardi 17/11 : l'électricité, 1re vidéo au format classement** (décision du 15/11, audit `videos/_strategie/audit-2026-11-15.md`) :
+**Électricité : RENDUE le 01/12** (`electricite-final-rapide-35`, 11 min 20, 7 Shorts `shorts-electricite`), publication en attente d'un accès à
+`bmo-studio-link` : fiches prêtes dans `videos/electricite/_workspace/publication/`. Ne pas la refaire.
+**Vidéo suivante (mardi 08/12) : les jouets de Noël, ce qu'ils coûtent vraiment à fabriquer** (annoncée à la fin de l'électricité).
+(Historique) **Vidéo du mardi 17/11 : l'électricité, 1re vidéo au format classement** (décision du 15/11, audit `videos/_strategie/audit-2026-11-15.md`) :
 - Angle : « Les offres d'électricité : lesquelles éviter, lesquelles prendre » + la promesse annoncée à la fin de Black Friday
   (« sur 100 € de ta facture, combien paient vraiment le courant ? ») comme accroche et 1er chapitre. Classement tiré UNIQUEMENT de sources
   publiques citées à l'écran (comparateur officiel du médiateur national de l'énergie energie-info.fr, CRE, UFC-Que Choisir) ; jamais d'avis maison

@@ -337,3 +337,15 @@ Relevé du 01/12 9 h 15 Paris (Statistiques run du 01/12 8 h 14 UTC, réussi ; P
 - Correction : aucune. Seuls Shorts programmés = encre (B) ; aucune variante perdante en attente, donc aucune inversion d'horaires.
   Fiches beurre et encre réussies (commentaire beurre « ok », encre « en attente » = normal avant l'heure) ; toutes les fiches de `publications/fait/` ont réussi.
   Doublons wkDQjDh_x0w et rzuXPc_KRa0 = même identifiant listé deux fois (bug d'affichage), rien à faire.
+
+## Vidéo de la semaine du 01/12 (routine vidéo, mardi 01/12) — rendue, publication en attente
+- **Vidéo** : « Offre électricité moins chère 2026 : 5 pièges à éviter » (format classement, 1re du genre), 11 min 20, rendu `electricite-final-rapide-35`.
+  Contrôle : planches toutes les 4 s + 1re minute toutes les 1,5 s ; 5 points de la règle 7 bis OK (frame 0 = facture en main, 1re carte à 0:53) ;
+  −14,0 LUFS, crête −1,3 dBTP, aucun noir. Corrigé avant le rendu final : « leur compteur » montrait un compteur à cadrans → vrai Linky (p014) ;
+  p044 nuancé (fact-check du 01/12 : « hausse ou gel : personne ne sait ») ; annonce de fin « Mardi prochain : les jouets de Noël ».
+  Titres Test & Compare : « Changer de fournisseur d'électricité : 5 pièges à éviter », « Facture électricité : sur 100 €, combien pour le courant ? ».
+- **Shorts (7, T7-D variante B : sans carte jaune)** : facture 100 €, remise −20 %, 4 000 €, démarchage, Tempo, vieux contrat 591 €, offre dynamique.
+  Prévus un par jour à 18 h du 02/12 au 08/12, Release `shorts-electricite` (re-rendue le 01/12, image = voix, image/son de même durée).
+- **Non publiée** : la session n'avait pas d'accès en écriture à `bmo-studio-link` ni `le-vrai-prix-medias` (add_repo absent, push 403).
+  Fiches prêtes : `videos/electricite/_workspace/publication/` (mode d'emploi dans LISEZMOI.md). À mesurer dès la mise en ligne :
+  Restés des 7 Shorts contre ≈ 23 % (T7-D), part restante à 30 s et clic de la vidéo longue.
