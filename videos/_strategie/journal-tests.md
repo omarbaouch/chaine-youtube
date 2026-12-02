@@ -349,3 +349,14 @@ Relevé du 01/12 9 h 15 Paris (Statistiques run du 01/12 8 h 14 UTC, réussi ; P
 - **Non publiée** : la session n'avait pas d'accès en écriture à `bmo-studio-link` ni `le-vrai-prix-medias` (add_repo absent, push 403).
   Fiches prêtes : `videos/electricite/_workspace/publication/` (mode d'emploi dans LISEZMOI.md). À mesurer dès la mise en ligne :
   Restés des 7 Shorts contre ≈ 23 % (T7-D), part restante à 30 s et clic de la vidéo longue.
+
+Relevé du 02/12 9 h 15 Paris (Statistiques run du 02/12 8 h 14 UTC, réussi ; Publier : dernier passage 01/12 21 h 28 UTC réussi) :
+**13 abonnés (+0, 15e jour sans abonné)**, **14 697 vues (+909 en 24 h, meilleure journée depuis le 05/11)**.
+- Meilleur Short d'hier : **beurre mT5YXzhaL9A, 11 → 998 vues à ~44 h** (11 likes), 3e Short de la chaîne derrière capsules (1 136) et cigarettes (987 → dépassé).
+  Départ lent puis vague à J+1, comme iPhone le 05/11 : ne pas juger un Short à 24 h. Restés et abonnés pas encore remontés (Analytics en retard).
+  Encre DFj_2NLcDcM (public 01/12 13 h) : **7 vues à ~20 h**, départ très faible.
+- **T7-D** (ouverture sans carte jaune), variante B : beurre 998 (~44 h) · encre 7 (~20 h) ; Restés absents, 2 Shorts sur 3 : **à confirmer**.
+  Les vues dépendent surtout du sujet (T5) : la décision se prendra sur Restés à 48 h (beurre demain, encre le 04/12). Les 7 Shorts électricité (variante B)
+  ne sont pas en ligne : la vidéo et ses fiches attendent toujours dans `videos/electricite/_workspace/publication/` (rien publié par cette routine).
+- Correction : aucune. Aucun Short programmé (ni A ni B) : aucune inversion d'horaires possible. Fiches beurre et encre réussies (commentaires « ok ») ;
+  toutes les fiches de `publications/fait/` ont réussi (vieux refus 409 de playlist inchangés). Doublons wkDQjDh_x0w et rzuXPc_KRa0 = bug d'affichage.
