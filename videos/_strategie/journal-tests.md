@@ -360,3 +360,14 @@ Relevé du 02/12 9 h 15 Paris (Statistiques run du 02/12 8 h 14 UTC, réussi ; P
   ne sont pas en ligne : la vidéo et ses fiches attendent toujours dans `videos/electricite/_workspace/publication/` (rien publié par cette routine).
 - Correction : aucune. Aucun Short programmé (ni A ni B) : aucune inversion d'horaires possible. Fiches beurre et encre réussies (commentaires « ok ») ;
   toutes les fiches de `publications/fait/` ont réussi (vieux refus 409 de playlist inchangés). Doublons wkDQjDh_x0w et rzuXPc_KRa0 = bug d'affichage.
+
+Relevé du 03/12 9 h 15 Paris (Statistiques run du 03/12 8 h 14 UTC, réussi ; Publier : dernier passage 02/12 17 h 33 UTC réussi, rien à envoyer) :
+**13 abonnés (+0, 16e jour sans abonné)**, 14 785 vues (+88 en 24 h).
+- Aucun Short publié le 02/12 : pas de « meilleur Short d'hier ». Plus forte hausse : **beurre mT5YXzhaL9A 998 → 1 014 vues à ~68 h** (1er Short de la
+  chaîne au-dessus de 1 000 depuis capsules ; il plafonne). Encre DFj_2NLcDcM : **7 vues à ~44 h** (aucune hausse, départ raté).
+- **T7-D** (ouverture sans carte jaune), variante B : beurre 1 014 vues · Restés **36,4 %** mais calculé sur **11 vues seulement** (Analytics ne compte
+  encore que les vues du 1er jour) · 53 % regardé · 0 abonné ; encre 7 vues, Restés absent. Sous le seuil de 100 vues Analytics et 2 Shorts sur 3 :
+  **à confirmer**. Premier signe favorable (36 % contre ≈ 23 %), à revoir quand l'Analytics du beurre aura rattrapé ses 1 000 vues. Le 3e Short B
+  viendra des Shorts électricité, toujours non publiés (fiches dans `videos/electricite/_workspace/publication/`).
+- Correction : aucune. Aucun Short programmé (ni A ni B) : aucune inversion d'horaires possible. Toutes les fiches de `publications/fait/` ont réussi
+  (vieux refus 409 de playlist inchangés). Doublons wkDQjDh_x0w et rzuXPc_KRa0 = même identifiant listé deux fois (bug d'affichage), rien à faire.
