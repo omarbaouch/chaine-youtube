@@ -98,3 +98,23 @@ Détail et plan sur 30 jours : `videos/_strategie/audit-2026-11-15.md` (skill `y
    arrivées). La voix d'Omar n'est pas le format. Test en cours : **T7-D, ouverture sans carte jaune** (objet dégagé dès 0 s, question
    dans le bandeau du haut seulement ; `"carte_accroche": false`). Témoin : Restés ≈ 23 % (lot 2 + Black Friday).
 4. **Monétisation** : au 01/02/2027 le seuil passe à 8 000 h ou 20 M de vues Shorts (blog officiel YouTube). Objectif réaliste : 1 000 abonnés d'abord.
+
+## 9. Changement de format (05/12/2026, décision d'Omar : « le type de vidéo, faut le changer »)
+**Constat** (stats du 05/12) : 13 abonnés, 0 depuis le 08/11. Restés des Shorts 23-30 % quel que soit le réglage testé (carte jaune T2/T7-D,
+voix d'Omar T7-B, sujets T5) : c'est le format (rushes d'archives + voix de synthèse + question) qui plafonne, pas un détail.
+Seule période avec des abonnés : 05-08/11 (+6), **actu chaude (essence, Ormuz) + plusieurs Shorts par jour**. Les « intemporels » à 1/jour : 0.
+Monétisation : YouTube ne monétise pas le contenu « générique, répétitif, fait sur modèle » (règle du 16/07/2026,
+https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/) ; au 01/02/2027 le seuil passe
+à 8 000 h ou 20 M de vues Shorts (https://almcorp.com/fr/news/youtube-tightens-creator-payout-rules-ypp-requirements-2027/) :
+les heures des vidéos longues comptent plus que les vues de Shorts.
+**Décision : deux formats de Shorts en alternance (choix d'Omar), mesurés par le test T8 du journal.**
+1. **« Devine le prix »** : vrai objet dès 0 s ; la voix pose la question ET les 3 réponses dans les 4 premières secondes
+   (« A, cinq euros. B, treize. C, trente. ») ; trois cases A/B/C à l'écran (`"quiz": {"choix": [...], "bonne": i, "revele_plan": n}`
+   dans la fiche `short_vertical.py`) ; réponse uniquement au plan `revele_plan`, vers 70-80 % du Short ; entre les deux, les indices
+   (matière, usine, transport, taxes). Commentaire épinglé : « Tu avais dit A, B ou C ? ». Les mauvaises réponses doivent être plausibles
+   (jamais absurdes) et la bonne sourcée comme d'habitude. Titre = la question avec le prix connu (« Ce Lego à 100 € coûte combien à fabriquer ? »).
+2. **« Ça augmente »** : la hausse de prix de la semaine (carburant, électricité, timbre, péages, tabac, mutuelles, hausses du 1er janvier…),
+   publiée vite (24-48 h après l'annonce), chiffres officiels du jour ; jusqu'à 3 par jour quand l'actu chauffe, sinon 1.
+   Repérage : action `chercher` de `bmo-studio-link` + WebSearch.
+3. **Vidéo longue** : format classement utile, titre = requête tapée (électricité = 1er essai, publiée le 05/12). Objectif : heures de visionnage.
+Toujours valables : règle n°1 (ce qu'on voit = ce qu'on dit), sources, tutoiement, fin « Abonne-toi : chaque semaine, le vrai prix… ».

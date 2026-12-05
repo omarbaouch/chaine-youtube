@@ -1,3 +1,5 @@
+**FAIT le 05/12/2026** : vidéo https://youtu.be/ekpOSolGdnQ publiée, 7 Shorts programmés du 06/12 au 12/12 à 18 h. Ne rien redéposer.
+
 # Fiches prêtes pour bmo-studio-link (à copier dans bmo-studio-link/publications/)
 La session automatique du 01/12/2026 n'avait PAS d'accès en écriture à `bmo-studio-link` ni à `le-vrai-prix-medias`
 (outil add_repo absent, push refusé en 403). Tout le reste est fait : vidéo rendue et contrôlée, 7 Shorts rendus et contrôlés.

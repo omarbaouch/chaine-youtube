@@ -175,11 +175,16 @@ dans chaque fiche → `scripts/voix_omar_entier.py` (workflow Shorts) : nettoyag
 coupe au milieu, sous-titres calés. L'ancien mode « tout d'un coup avec reprises » (`decoupe.json`, `scripts/voix_omar.py`) coupait des fins
 de mots : ne plus l'utiliser sans passer par la méthode du skill `cut-video`.
 
-## Prochaine vidéo (mise à jour du 15/11/2026)
+## Prochaine vidéo (mise à jour du 05/12/2026)
 **Black Friday : FAIT** (11/11, https://youtu.be/4tQfKevyzCM, 6 min 56). Ne pas la refaire.
-**Électricité : RENDUE le 01/12** (`electricite-final-rapide-35`, 11 min 20, 7 Shorts `shorts-electricite`), publication en attente d'un accès à
-`bmo-studio-link` : fiches prêtes dans `videos/electricite/_workspace/publication/`. Ne pas la refaire.
-**Vidéo suivante (mardi 08/12) : les jouets de Noël, ce qu'ils coûtent vraiment à fabriquer** (annoncée à la fin de l'électricité).
+**Électricité : PUBLIÉE le 05/12 à 23 h 24** (https://youtu.be/ekpOSolGdnQ, miniature, playlist et commentaire OK). 7 Shorts programmés un par jour
+à 18 h du 06/12 au 12/12 (`bmo-studio-link/publications/`). Ne pas la refaire, ne pas reprogrammer.
+**NOUVEAUX FORMATS (décision d'Omar du 05/12/2026, « change le type de vidéo »)** : l'ancien Short (rushes d'archives + voix + question) plafonne
+à 23-30 % de Restés quoi qu'on change, et 0 abonné depuis le 08/11. Détail : `videos/_strategie/etude-marche.md` §9. À partir de maintenant,
+les Shorts autonomes alternent **« Devine le prix »** (quiz A/B/C, champ `quiz` de `scripts/short_vertical.py`) et **« Ça augmente »**
+(actu des prix de la semaine). Les Shorts électricité déjà programmés (18 h) restent ; les nouveaux formats prennent le créneau 12 h 30.
+**Vidéo suivante (mardi 08/12) : les jouets de Noël, ce qu'ils coûtent vraiment à fabriquer** (annoncée à la fin de l'électricité),
+avec ses Shorts au format « Devine le prix ».
 (Historique) **Vidéo du mardi 17/11 : l'électricité, 1re vidéo au format classement** (décision du 15/11, audit `videos/_strategie/audit-2026-11-15.md`) :
 - Angle : « Les offres d'électricité : lesquelles éviter, lesquelles prendre » + la promesse annoncée à la fin de Black Friday
   (« sur 100 € de ta facture, combien paient vraiment le courant ? ») comme accroche et 1er chapitre. Classement tiré UNIQUEMENT de sources

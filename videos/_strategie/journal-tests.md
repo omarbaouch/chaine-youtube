@@ -390,3 +390,15 @@ Relevé du 05/12 9 h 15 Paris (Statistiques run du 05/12 8 h 14 UTC, réussi ; P
   les 7 Shorts électricité (variante B) ne sont pas publiés (fiches dans `videos/electricite/_workspace/publication/`).
 - Correction : aucune. Aucun Short programmé (ni A ni B) : aucune inversion d'horaires possible. Aucune nouvelle fiche ; toutes les fiches de
   `publications/fait/` ont réussi. Doublons wkDQjDh_x0w et rzuXPc_KRa0 = même identifiant listé deux fois (bug d'affichage), rien à faire.
+
+## 05/12 soir : changement de format décidé avec Omar (conversation en direct)
+- **Électricité publiée** : https://youtu.be/ekpOSolGdnQ, en ligne le 05/12 à 23 h 24 (l'heure de 18 h était passée quand la fiche est partie ;
+  run annulé trop tard, 1 s après l'envoi : vidéo publique tout de suite). Miniature, playlist « Le vrai prix de l'électricité » et commentaire
+  posés par fiches séparées (réussies). 7 Shorts électricité programmés un par jour à 18 h du 06/12 au 12/12 (lien de la vidéo dans
+  description et commentaire). Ils complètent T7-D (variante B, sans carte jaune) : décision T7-D au 3e Short ≥ 100 vues.
+- **Nouveau test T8 : « Devine le prix » (quiz A/B/C) contre « Ça augmente » (actu des prix)**, en alternance au créneau 12 h 30 (voir
+  `etude-marche.md` §9). Témoin : ancien format, Restés ≈ 23-30 %, 0 abonné/semaine. Mesures par Short : Restés à 48 h (≥ 100 vues),
+  abonnés gagnés, commentaires. Décision à 3 Shorts par variante : on garde le format qui atteint ≥ 40 % de Restés ou ≥ 1 abonné par Short
+  de 500 vues ; si les deux échouent, on passe à l'objet filmé par Omar au téléphone (T7-C).
+- Outil : champ `quiz` ajouté à `scripts/short_vertical.py` (3 cases A/B/C à y = 1400, la bonne passe en vert au chiffre de `revele_plan`),
+  vérifié en mode `--test` (images à 1 s, 9 s et 14 s : cases lisibles, hors des boutons YouTube).

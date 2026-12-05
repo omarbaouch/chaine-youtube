@@ -7,6 +7,7 @@ Fiche :
   id, titre (YouTube), accroche (bandeau du haut, visible tout le Short),
   plans: [{texte, recherche: [mots-clés anglais...], chiffre?: "≈ 50 €", pixabay_id?: [...]}],
   fin (phrase d'abonnement, lue), description, commentaire, sources.
+  quiz (facultatif, format « Devine le prix ») : {"choix": ["5 €", "13 €", "30 €"], "bonne": 1, "revele_plan": 3}.
 
 Chaîne : voix Edge Vivienne lue d'un seul souffle (minutage mot à mot) → rushes Pixabay plein écran (un plan toutes
 les ~3 s, léger zoom) → sous-titres mot à mot, chiffre choc, bandeau → bruitages + musique → -14 LUFS.
@@ -303,6 +304,8 @@ ass = [
     f"Style: Bandeau,{POLICE},82,&H00000000,&H00000000,&H0000D7FF,&H0000D7FF,-1,0,0,0,100,100,0,0,3,22,0,8,90,90,240,1",
     f"Style: Chiffre,{POLICE},210,&H0000D7FF,&H0000D7FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,10,6,5,60,60,0,1",
     f"Style: Accroche,{POLICE},112,&H00000000,&H00000000,&H0000D7FF,&H0000D7FF,-1,0,0,0,100,100,0,0,3,30,0,5,70,70,0,1",
+    f"Style: Choix,{POLICE},86,&H00000000,&H00000000,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,3,18,0,5,40,40,0,1",
+    f"Style: ChoixBon,{POLICE},86,&H00FFFFFF,&H00FFFFFF,&H0071CC2E,&H0071CC2E,-1,0,0,0,100,100,0,0,3,18,0,5,40,40,0,1",
     f"Style: Fin,{POLICE},90,&H00FFFFFF,&H00FFFFFF,&H000000FF,&H000000FF,-1,0,0,0,100,100,0,0,3,22,0,5,80,80,0,1",
     "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
 ]
@@ -333,6 +336,25 @@ for i, p in enumerate(fiche["plans"]):
         a = p["_chiffre_t"]
         ass.append(f"Dialogue: 3,{ts(a)},{ts(fins[i])},Chiffre,,0,0,0,,"
                    f"{{\\pos({W // 2},780)\\fscx150\\fscy150\\t(0,140,\\fscx100\\fscy100)}}{esc(p['chiffre'])}")
+# « Devine le prix » (format quiz, décision d'Omar du 05/12/2026) : "quiz": {"choix": ["5 €", "13 €", "30 €"], "bonne": 1,
+# "revele_plan": 3}. Trois réponses A/B/C posées sous les sous-titres dès 0,3 s (le spectateur joue, donc il reste) ;
+# au plan "revele_plan" (au chiffre de ce plan s'il en a un), la bonne passe en vert et les autres s'effacent.
+# Zone sûre : rangée centrée à y = 1400, bord droit ≤ 960 px (boutons YouTube à droite, titre en bas).
+QUIZ = fiche.get("quiz")
+if QUIZ:
+    ip = int(QUIZ["revele_plan"])
+    t_rev = fiche["plans"][ip]["_chiffre_t"] if fiche["plans"][ip].get("chiffre") else bornes[ip][0] + 0.3
+    xs = [220, 500, 780]
+    for c_i, (x, c) in enumerate(zip(xs, QUIZ["choix"][:3])):
+        lib = f"{'ABC'[c_i]} · {esc(c)}"
+        ass.append(f"Dialogue: 5,{ts(0.3 + 0.12 * c_i)},{ts(t_rev)},Choix,,0,0,0,,"
+                   f"{{\\pos({x},1400)\\fscx70\\fscy70\\t(0,140,\\fscx100\\fscy100)}}{lib}")
+        if c_i == int(QUIZ["bonne"]):
+            ass.append(f"Dialogue: 6,{ts(t_rev)},{ts(TOTAL)},ChoixBon,,0,0,0,,"
+                       f"{{\\pos({x},1400)\\fscx130\\fscy130\\t(0,180,\\fscx112\\fscy112)}}{lib} ✓".replace(" ✓", ""))
+        else:
+            ass.append(f"Dialogue: 5,{ts(t_rev)},{ts(min(TOTAL, t_rev + 0.5))},Choix,,0,0,0,,"
+                       f"{{\\pos({x},1400)\\alpha&H00&\\t(0,500,\\alpha&HFF&)}}{lib}")
 # fin : appel à l'abonnement
 if fiche.get("fin"):
     ass.append(f"Dialogue: 3,{ts(bornes[-1][0])},{ts(TOTAL)},Fin,,0,0,0,,"
