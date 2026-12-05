@@ -1,0 +1,101 @@
+{
+ "_but": "Maquette sonore du 06/12/2026 : même début de vidéo électricité (faits déjà vérifiés), réécrit avec la méthode émotion (règles 21-23) : histoire d'abord, pauses écrites, musique qui suit l'émotion. Voix n°2 choisie par Omar (Qwen3-TTS, clonée depuis assets/voix/narratrice-ref.wav).",
+ "musiques": {
+  "tension": [
+   "Lightless Dawn",
+   "Long Note Four",
+   "Dark Times"
+  ],
+  "enquete": [
+   "Investigations",
+   "Hidden Agenda",
+   "Hitman"
+  ],
+  "revelation": [
+   "Ascending the Vale",
+   "Heroic Age",
+   "Five Armies"
+  ]
+ },
+ "segments": [
+  {
+   "texte": "Printemps deux mille vingt-quatre.",
+   "musique": "tension",
+   "pause_apres": 0.5,
+   "emotion": "mystère, posé"
+  },
+  {
+   "texte": "Dans les Yvelines, un couple ouvre sa facture d'électricité.",
+   "musique": "tension",
+   "pause_apres": 0.5
+  },
+  {
+   "texte": "Et là...",
+   "musique": "tension",
+   "pause_apres": 1.0,
+   "coupe_musique_apres": true
+  },
+  {
+   "texte": "Quatre mille euros.",
+   "musique": null,
+   "son": "impact",
+   "pause_apres": 0.8,
+   "emotion": "choc"
+  },
+  {
+   "texte": "Pour un seul mois.",
+   "musique": null,
+   "pause_apres": 1.0
+  },
+  {
+   "texte": "Tu te dis : ça ne m'arrivera jamais.",
+   "musique": "enquete",
+   "pause_apres": 0.4,
+   "emotion": "complice"
+  },
+  {
+   "texte": "Sauf que sur les marchés, l'électricité vient de s'envoler.",
+   "musique": "enquete",
+   "pause_apres": 0.3,
+   "emotion": "inquiétude"
+  },
+  {
+   "texte": "Et certains contrats vont suivre. Dès janvier.",
+   "musique": "enquete",
+   "pause_apres": 0.7
+  },
+  {
+   "texte": "Le pire ?",
+   "musique": "enquete",
+   "pause_apres": 0.6,
+   "emotion": "indignation"
+  },
+  {
+   "texte": "Selon la C R E, certains foyers pouvaient économiser au moins cinq cent quatre-vingt-onze euros par an, hors taxes.",
+   "musique": "enquete",
+   "pause_apres": 0.3
+  },
+  {
+   "texte": "Et parmi eux, il y a peut-être toi.",
+   "musique": "enquete",
+   "pause_apres": 0.8
+  },
+  {
+   "texte": "Alors aujourd'hui, on ouvre ta facture. Ligne par ligne.",
+   "musique": "revelation",
+   "son": "riser",
+   "pause_apres": 0.4,
+   "emotion": "promesse, élan"
+  },
+  {
+   "texte": "Sur tes cent euros, combien paient vraiment le courant ?",
+   "musique": "revelation",
+   "pause_apres": 0.5
+  },
+  {
+   "texte": "Tu vas être surpris.",
+   "musique": "revelation",
+   "pause_apres": 1.2
+  }
+ ]
+}
