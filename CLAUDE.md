@@ -183,6 +183,9 @@ de mots : ne plus l'utiliser sans passer par la méthode du skill `cut-video`.
 à 23-30 % de Restés quoi qu'on change, et 0 abonné depuis le 08/11. Détail : `videos/_strategie/etude-marche.md` §9. À partir de maintenant,
 les Shorts autonomes alternent **« Devine le prix »** (quiz A/B/C, champ `quiz` de `scripts/short_vertical.py`) et **« Ça augmente »**
 (actu des prix de la semaine). Les Shorts électricité déjà programmés (18 h) restent ; les nouveaux formats prennent le créneau 12 h 30.
+**ÉMOTION D'ABORD (demande d'Omar du 05/12)** : vidéos jugées « trop informatives, pas assez d'émotions » → règle n°21 de `monteur-chaine`
+(courbe des émotions écrite avant le script, 6 leviers, 1 chiffre fort par séquence). Voix : test voix E en cours (Qwen3-TTS, Ming-3.0) ; Omar
+ne veut PAS enregistrer sa voix.
 **Vidéo suivante (mardi 08/12) : les jouets de Noël, ce qu'ils coûtent vraiment à fabriquer** (annoncée à la fin de l'électricité),
 avec ses Shorts au format « Devine le prix ».
 (Historique) **Vidéo du mardi 17/11 : l'électricité, 1re vidéo au format classement** (décision du 15/11, audit `videos/_strategie/audit-2026-11-15.md`) :

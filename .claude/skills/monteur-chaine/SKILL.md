@@ -372,3 +372,28 @@ Le schéma `devine` affichait « Réponse A » quand le champ `bonne` manquait :
 réponse à l'écran. Corrigé dans `src/motion/Schemas.tsx` : sans `bonne`, rien ne s'allume (la réponse vient plus tard dans la vidéo).
 - Si la réponse est donnée dans le même plan : mettre `"bonne": <index 0-2>` et vérifier sur la planche que la case allumée est la bonne.
 - Contrôle qualité obligatoire : regarder l'image de FIN de chaque plan `devine` (pas seulement le milieu) avant de publier.
+
+## Règle n°21 — L'émotion d'abord, l'info ensuite (demande d'Omar, 05/12/2026) — PRIORITAIRE sur les règles 7 à 11
+Omar : « Les vidéos sont beaucoup trop informatives et ne jouent pas assez sur les émotions. On n'est pas dans un cours, c'est du
+divertissement : il faut faire sentir quelque chose aux gens (peur ou autre). » Les chiffres sont la preuve, pas le spectacle.
+Repère scientifique : Berger & Milkman (2012, 7 000 articles du New York Times) — les émotions qui « activent » (émerveillement, colère,
+anxiété, amusement) font partager ; la tristesse seule fait décrocher. https://www.scientificamerican.com/article/the-secret-to-online-success-what-makes-content-go-viral/
+**Avant d'écrire, le scénariste fixe la courbe des émotions** (une ligne par séquence dans `02_scriptwriter_script.md` : émotion visée,
+comment on la provoque, image + musique + ton de voix). Pas plus de 90 s dans la même émotion. Les 6 leviers, au moins 4 par vidéo :
+1. **Un héros, une histoire** : une vraie personne vérifiée (règle 13) avec un problème d'argent concret ; on vit son moment (la facture
+   qu'on ouvre, le rayon de jouets avec l'enfant), on revient vers elle au milieu, on donne sa fin à la fin. L'info passe DANS l'histoire.
+2. **La peur pour ton argent (anxiété)** : une menace concrète, personnelle, datée (« le 31 décembre, ta remise s'arrête »), en « tu ».
+   Toujours vraie et sourcée : jamais d'alarmisme ni de complot (positionnement « ton neutre »).
+3. **L'injustice (colère)** : le contraste qui choque (« 89 € en magasin, 6 € à fabriquer ; l'ouvrière touche 1 € de l'heure ») ; un
+   méchant = une pratique ou un système documenté, jamais une accusation sans source contre une personne ou une marque.
+4. **L'émerveillement** : l'ingénierie cachée (la machine qui sort 1 000 pièces à la minute, l'échelle, le geste précis), filmée en grand,
+   musique qui monte, voix qui se tait 2-3 s pour laisser regarder. C'est le thème de la chaîne : « comment c'est fait ».
+5. **L'amusement** : une comparaison absurde par chapitre (« pour le prix de cette cartouche, deux bouteilles de champagne »), la voix du
+   sceptique, un petit décalage image/son, autodérision. Jamais moqueur envers le spectateur.
+6. **Le suspense** : une question qui brûle, une fausse piste, une révélation tardive (règles 7 bis/ter), un compte à rebours.
+**Mise en œuvre** : un seul chiffre fort par séquence (couper les autres ou les mettre en description) ; la musique change avec l'émotion
+(nappe grave et pulsation pour la peur, légère pour l'humour, montée pour l'émerveillement, silence juste avant une révélation) ;
+le ton de la voix suit l'émotion phrase par phrase (champ d'émotion par scène dès que la nouvelle voix est choisie, test voix E) ;
+la fin libère : ce que TU peux faire (soulagement + pouvoir = émotion positive qui fait partager).
+**Contrôle** (dans `05_review_report.md`) : la courbe des émotions existe ; aucune minute sans émotion nommée ; ≤ 1 chiffre fort par séquence ;
+au moins un héros humain ; la fin donne un pouvoir au spectateur.
