@@ -162,6 +162,7 @@ Lire `etude-retention.md` (14 études + données YouTube) avant d'écrire. Les c
 - Tout doit rester gratuit (GitHub Actions, Pixabay, Pocket TTS, Remotion licence individuelle).
 
 ## Règle n°9 — Retours d'Omar sur la vidéo baguette (31/10/2026)
+- **(06/12/2026) Remplacé : la voix est la n°2, Qwen3-TTS clonée (skill `voix-off-emotion`). Edge Vivienne n'est plus utilisée.**
 - **Voix :** les voix de synthèse « robotisées » (Pocket TTS, Piper, Kokoro) sont refusées. Voix choisie par Omar :
   Microsoft Edge `fr-FR-VivienneMultilingualNeural` (`"voix": {"moteur": "edge", "locuteur": "fr-FR-VivienneMultilingualNeural", "debit": "+8%"}`).
   Gratuite, mais ses conditions d'utilisation pour une chaîne monétisée sont floues : à surveiller. La vraie solution reste la voix d'Omar.

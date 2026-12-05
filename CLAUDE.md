@@ -37,7 +37,8 @@ en mode autonome : on décide, on journalise la décision, on continue. Exceptio
   dans `videos/<slug>/appels/<etape>.json` ; résultats dans `videos/<slug>/resultats/`, médias dans la Release
   `studio-<slug>-<etape>-N`.
 - En cas de conflit : 1) règles d'Omar (`monteur-chaine`), 2) ce fichier, 3) OpenMontage, 4) Harness.
-  Voix = Edge Vivienne (règle n°9 de `monteur-chaine`) ; tout gratuit (budget 0 $) ; ce qu'on voit = ce qu'on dit.
+  Voix = **n°2, Qwen3-TTS clonée** (choix d'Omar du 06/12/2026, skill `voix-off-emotion`, remplace Edge Vivienne) ; tout gratuit
+  (budget 0 $) ; ce qu'on voit = ce qu'on dit.
 
 ## Thème et ton de la chaîne
 - Thème : **« Comment c'est fait, et combien ça coûte vraiment »** — l'ingénierie cachée des objets du quotidien, angle argent
@@ -184,8 +185,9 @@ de mots : ne plus l'utiliser sans passer par la méthode du skill `cut-video`.
 les Shorts autonomes alternent **« Devine le prix »** (quiz A/B/C, champ `quiz` de `scripts/short_vertical.py`) et **« Ça augmente »**
 (actu des prix de la semaine). Les Shorts électricité déjà programmés (18 h) restent ; les nouveaux formats prennent le créneau 12 h 30.
 **ÉMOTION D'ABORD (demande d'Omar du 05/12)** : vidéos jugées « trop informatives, pas assez d'émotions » → règle n°21 de `monteur-chaine`
-(courbe des émotions écrite avant le script, 6 leviers, 1 chiffre fort par séquence). Voix : test voix E en cours (Qwen3-TTS, Ming-3.0) ; Omar
-ne veut PAS enregistrer sa voix.
+(courbe des émotions écrite avant le script, 6 leviers, 1 chiffre fort par séquence). Voix : **n°2 choisie le 06/12** (Qwen3-TTS clonée depuis
+`assets/voix/narratrice-ref.wav`) ; Omar ne veut PAS enregistrer sa voix. Écriture, pauses, musique : skill **`voix-off-emotion`** (à charger
+avec `monteur-chaine`). Maquette d'écoute : workflow « Maquette sonore ». À brancher dans `scripts/voix.py` avant la vidéo des jouets.
 **Vidéo suivante (mardi 08/12) : les jouets de Noël, ce qu'ils coûtent vraiment à fabriquer** (annoncée à la fin de l'électricité),
 avec ses Shorts au format « Devine le prix ».
 (Historique) **Vidéo du mardi 17/11 : l'électricité, 1re vidéo au format classement** (décision du 15/11, audit `videos/_strategie/audit-2026-11-15.md`) :
