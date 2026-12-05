@@ -381,3 +381,12 @@ Relevé du 04/12 9 h 15 Paris (Statistiques run du 04/12 8 h 15 UTC, réussi ; P
   (variante B) ne sont toujours pas publiés (fiches dans `videos/electricite/_workspace/publication/`).
 - Correction : aucune. Aucun Short programmé (ni A ni B) : aucune inversion d'horaires possible. Aucune nouvelle fiche depuis le 30/11 ; toutes les fiches
   de `publications/fait/` ont réussi (vieux refus 409 de playlist inchangés). Doublons wkDQjDh_x0w et rzuXPc_KRa0 = bug d'affichage, rien à faire.
+
+Relevé du 05/12 9 h 15 Paris (Statistiques run du 05/12 8 h 14 UTC, réussi ; Publier : dernier passage 05/12 1 h 53 UTC réussi, rien à envoyer) :
+**13 abonnés (+0, 18e jour sans abonné)**, 14 805 vues (+20 en 24 h ; vues Shorts 90 j 14 341).
+- Aucun Short publié le 04/12 : pas de « meilleur Short d'hier ». Beurre mT5YXzhaL9A 1 017 vues (plafonne) ; encre DFj_2NLcDcM 11 vues (~92 h).
+- **T7-D** (ouverture sans carte jaune), variante B : beurre Restés **30,6 % sur 1 017 vues** (58 % regardé · 0 abonné) ; encre 28,6 % sur 11 vues
+  (sous le seuil de 100, ne compte pas). Toujours 1 seul Short B valable contre ≈ 23 % pour A (+7,6 pts) : **à confirmer**. Le test est bloqué tant que
+  les 7 Shorts électricité (variante B) ne sont pas publiés (fiches dans `videos/electricite/_workspace/publication/`).
+- Correction : aucune. Aucun Short programmé (ni A ni B) : aucune inversion d'horaires possible. Aucune nouvelle fiche ; toutes les fiches de
+  `publications/fait/` ont réussi. Doublons wkDQjDh_x0w et rzuXPc_KRa0 = même identifiant listé deux fois (bug d'affichage), rien à faire.
