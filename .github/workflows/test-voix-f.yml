@@ -1,0 +1,37 @@
+name: Test voix F (voix avec émotion)
+
+# Qwen3-TTS VoiceDesign avec une interprétation très expressive (demande d'Omar du 06/12/2026).
+on:
+  push:
+    branches: [main]
+    paths: ['tests/voix-e/qwen_emotion.py', '.github/workflows/test-voix-f.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  voix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: Outils
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq sox libsox-dev ffmpeg > /dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q -U qwen-tts soundfile
+      - name: Générer
+        run: python tests/voix-e/qwen_emotion.py
+      - name: Publier
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p voix
+          for f in out/voix/*-emotion.wav; do
+            ffmpeg -v error -y -i "$f" -af loudnorm=I=-16:TP=-1.5:LRA=11 -ar 48000 -ac 1 "voix/$(basename "$f")"
+          done
+          gh release create "voix-f-${{ github.run_number }}" voix/* --repo "${{ github.repository }}" --target "${{ github.sha }}" \
+            --title "🎙️ Voix avec émotion #${{ github.run_number }}" --notes "Qwen3-TTS, interprétation très expressive." --prerelease
