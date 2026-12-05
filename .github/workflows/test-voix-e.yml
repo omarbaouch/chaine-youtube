@@ -1,0 +1,99 @@
+name: Test voix E (nouvelles voix 2026)
+
+# Compare la voix actuelle (Edge Vivienne) aux voix ouvertes sorties en 2026, toutes gratuites et utilisables sur une
+# chaîne monétisée : Qwen3-TTS VoiceDesign (Apache 2.0, voix décrite en mots) et Ming-3.0-tts-0.5B (MIT).
+# Même passage (accroche de la vidéo électricité), même volume (-16 LUFS), en WAV. Publie les extraits dans Releases.
+on:
+  push:
+    branches: [main]
+    paths: ['tests/voix-e/**', '.github/workflows/test-voix-e.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  edge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: Voix actuelle (Edge Vivienne, réglage de la vidéo électricité)
+        run: |
+          pip install -q edge-tts
+          mkdir -p out/voix
+          edge-tts --voice fr-FR-VivienneMultilingualNeural --rate=+2% -f tests/voix-e/texte.txt --write-media out/voix/1-edge-vivienne-actuelle.mp3
+      - uses: actions/upload-artifact@v4
+        with: {name: edge, path: out/voix}
+
+  qwen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: Outils
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq sox libsox-dev > /dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q -U qwen-tts soundfile
+      - name: Générer
+        run: python tests/voix-e/qwen.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: qwen, path: out/voix}
+
+  ming:
+    needs: qwen
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.10'}
+      - uses: actions/download-artifact@v4
+        with: {name: qwen, path: out/voix}
+      - name: Outils
+        run: |
+          git clone --depth 1 https://github.com/inclusionAI/Ming-3.0-tts.git ming
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          grep -v -i -E "^(torch|torchaudio|flash|pynini)" ming/requirements.txt > req.txt || true
+          pip install -q -r req.txt
+          pip install -q "huggingface_hub[cli]" soundfile
+          hf download inclusionAI/Ming-3.0-tts-0.5b --local-dir poids-ming || huggingface-cli download inclusionAI/Ming-3.0-tts-0.5b --local-dir poids-ming
+          # pas de carte graphique sur GitHub Actions : on force le processeur
+          grep -rl "cuda" ming --include=*.py | xargs -r sed -i -e 's/\.cuda()/.to("cpu")/g' -e 's/"cuda:0"/"cpu"/g' \
+            -e "s/'cuda:0'/'cpu'/g" -e 's/"cuda"/"cpu"/g' -e "s/'cuda'/'cpu'/g"
+      - name: Générer
+        run: python tests/voix-e/ming.py ming poids-ming
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: ming, path: out/voix/*-ming-*.wav}
+
+  publier:
+    needs: [edge, qwen, ming]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {path: brut}
+      - name: Même volume pour tous (-16 LUFS, WAV 48 kHz)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          mkdir -p voix
+          for f in $(find brut -type f \( -name '[0-9]-*.wav' -o -name '[0-9]-*.mp3' \)); do
+            n=$(basename "${f%.*}")
+            ffmpeg -v error -y -i "$f" -af loudnorm=I=-16:TP=-1.5:LRA=11 -ar 48000 -ac 1 "voix/$n.wav"
+          done
+          ls -la voix
+      - name: Publier
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "voix-e-${{ github.run_number }}" voix/* --repo "${{ github.repository }}" --target "${{ github.sha }}" \
+            --title "🎙️ Nouvelles voix 2026 #${{ github.run_number }}" \
+            --notes "Même passage (début de la vidéo électricité). 1 = voix actuelle. 2-3 = Qwen3-TTS. 4-5 = Ming-3.0." --prerelease
