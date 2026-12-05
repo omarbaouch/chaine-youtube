@@ -397,3 +397,25 @@ le ton de la voix suit l'émotion phrase par phrase (champ d'émotion par scène
 la fin libère : ce que TU peux faire (soulagement + pouvoir = émotion positive qui fait partager).
 **Contrôle** (dans `05_review_report.md`) : la courbe des émotions existe ; aucune minute sans émotion nommée ; ≤ 1 chiffre fort par séquence ;
 au moins un héros humain ; la fin donne un pouvoir au spectateur.
+
+## Règle n°22 — Voix, musique et miniatures au service de l'émotion (demande d'Omar, 06/12/2026) — complète la n°21
+Omar : « Les voix aussi doivent avoir beaucoup d'émotion ; les miniatures doivent être très poussées pour être beaucoup cliquées ; la musique aussi. »
+Omar ne veut PAS enregistrer sa voix : ne plus le lui proposer.
+**Voix** : la voix plate « qui lit » est refusée, même Edge Vivienne (« pas naturelle, ne donne pas envie de continuer »). Tests du 05-06/12 :
+`voix-e` (Qwen3-TTS VoiceDesign Apache 2.0, Ming-3.0-tts MIT) et `voix-f` (Qwen3-TTS avec interprétation très expressive). Quand Omar a choisi :
+chaque scène porte son émotion (`"emotion": "inquiète, pressante"`) qui devient l'instruction de jeu du moteur ; silence de 0,5-1 s avant
+chaque révélation ; chuchoté pour le mystère, rapide pour la peur, sourire dans la voix pour l'humour. Toujours un moteur gratuit ET autorisé en
+usage commercial (Voxtral et Phonon français = non commercial, ElevenLabs = payant : exclus).
+**Musique** : une ambiance par levier émotionnel (`scripts/musique_libre.py` : suspense, peur, colere, emerveillement, humour, espoir,
++ tension/emotion/revelation/leger), champ `ambiance` de chaque scène, changement d'ambiance au changement d'émotion (au moins 4 ambiances
+par vidéo longue) ; « hit » (impact, riser) sur les révélations, coupure nette de la musique 0,5 s avant un chiffre choc puis retour fort.
+Kevin MacLeod CC-BY (crédit obligatoire en description). Piste future : ACE-Step 1.5 (MIT, musique générée sur mesure) si la carte graphique
+gratuite le permet.
+**Miniatures « très poussées »** (étude vidIQ juillet 2026, 500 vidéos qui ont percé : visage humain sur 69 % d'entre elles et 80 % du top 50 ;
+5 mots en médiane ; l'expression doit être nette et vraie, pas forcément exagérée) : https://vidiq.com/research/youtube-thumbnail-study/
+- L'objet réel en héros, énorme, net, détouré, sur fond simple et saturé (pas le rouge/blanc/noir de l'interface YouTube).
+- Une émotion lisible en 0,2 s : choc du prix (« 89 € » barré → « 6 € » en très gros), danger (rouge, flèche, cercle), mystère (« ? »).
+- Une présence humaine quand c'est possible : main qui tient l'objet, visage expressif sous licence libre ou image générée signalée
+  (« contenu modifié ou synthétique ») ; jamais une vraie personne détournée.
+- 3 à 5 mots maximum, qui complètent le titre sans le répéter ; contraste testé en petit (vignette de téléphone).
+- 3 miniatures par vidéo (agent `thumbnail-designer`, skill `thumbnail-psychology`), testées avec « Tester et comparer ».

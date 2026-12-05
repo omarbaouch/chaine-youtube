@@ -14,6 +14,14 @@ DEFAUT = {
   "emotion":    ["Heartbreaking", "Sad Trio", "Lasting Hope", "Long Road Ahead B", "Bittersweet", "Dreamer"],
   "revelation": ["Five Armies", "Volatile Reaction", "Ascending the Vale", "Heroic Age", "Crusade - Heavy Industry", "Noble Race"],
   "leger":      ["Investigations", "Hidden Agenda", "Sneaky Snitch", "Night on the Docks - Piano", "Thinking Music", "Fluffing a Duck"],
+  # 06/12/2026 (règles 21-22, demande d'Omar : « la musique aussi doit jouer sur les émotions ») : une ambiance par levier émotionnel.
+  # Un titre absent du catalogue est simplement sauté (on prend le suivant).
+  "suspense":       ["Hitman", "Hidden Agenda", "Investigations", "Lightless Dawn"],
+  "peur":           ["Unseen Horrors", "Darkest Child", "Ghost Story", "Long Note Four", "Dark Times"],
+  "colere":         ["Volatile Reaction", "The Escalation", "Crusade - Heavy Industry", "Five Armies"],
+  "emerveillement": ["Ascending the Vale", "Heroic Age", "Dreamer", "Inspired"],
+  "humour":         ["Monkeys Spinning Monkeys", "Fluffing a Duck", "Sneaky Snitch", "Local Forecast"],
+  "espoir":         ["Lasting Hope", "Wholesome", "Carefree", "Inspired"],
 }
 voulues = montage.get("musiques_titres", DEFAUT)
 pieces = json.loads(get("https://incompetech.com/music/royalty-free/pieces.json"))
