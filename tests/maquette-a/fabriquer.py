@@ -45,11 +45,15 @@ ref_txt = open(os.path.join(RACINE, "assets/voix/narratrice-ref.txt"), encoding=
 prompt = tts.create_voice_clone_prompt(ref_audio=ref, ref_text=ref_txt, x_vector_only_mode=False)
 phrases = []
 for i, s in enumerate(fiche["segments"]):
-    wavs, sr = tts.generate_voice_clone(text=s["texte"], language="French", voice_clone_prompt=prompt)
+    # garde-fou : le clonage peut « continuer à parler » jusqu'à 2 048 jetons (≈ 170 s) ; on borne à la durée attendue
+    # (≈ 0,09 s par caractère + 2,5 s de marge, 12 jetons par seconde)
+    limite = int(12 * (0.09 * len(s["texte"]) + 2.5))
+    wavs, sr = tts.generate_voice_clone(text=s["texte"], language="French", voice_clone_prompt=prompt,
+                                        max_new_tokens=limite)
     f = os.path.join(tmp, f"v{i}.wav")
     sf.write(f, wavs[0], sr)
     phrases.append(rogner(charger(f)))
-    print(f"  voix {i + 1}/{len(fiche['segments'])} : {s['texte']}", flush=True)
+    print(f"  voix {i + 1}/{len(fiche['segments'])} ({len(phrases[-1]) / SR:.1f} s) : {s['texte']}", flush=True)
 
 # ---------- 2. Placement : phrase + pause écrite ----------
 t, debuts = 0.35, []
