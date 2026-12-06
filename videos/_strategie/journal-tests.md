@@ -402,3 +402,15 @@ Relevé du 05/12 9 h 15 Paris (Statistiques run du 05/12 8 h 14 UTC, réussi ; P
   de 500 vues ; si les deux échouent, on passe à l'objet filmé par Omar au téléphone (T7-C).
 - Outil : champ `quiz` ajouté à `scripts/short_vertical.py` (3 cases A/B/C à y = 1400, la bonne passe en vert au chiffre de `revele_plan`),
   vérifié en mode `--test` (images à 1 s, 9 s et 14 s : cases lisibles, hors des boutons YouTube).
+
+Relevé du 06/12 9 h 15 Paris (Statistiques run du 06/12 8 h 14 UTC, réussi ; Publier : dernier passage 06/12 1 h 03 UTC réussi) :
+**13 abonnés (+0, 19e jour sans abonné)**, 14 814 vues (+9 en 24 h ; +1 077 sur 7 j ; vues Shorts 90 j 14 354). Heures vidéos longues : 15,5 / 4 000.
+- Aucun Short publié le 05/12 : pas de « meilleur Short d'hier ». Vidéo électricité ekpOSolGdnQ : 2 vues à ~10 h (Analytics pas encore remonté).
+  Shorts de moins de 7 jours : beurre mT5YXzhaL9A 1 017 vues (~6 j, plafonne) · 30,6 % Restés · 58 % regardé · 0 abonné ;
+  encre DFj_2NLcDcM 14 vues (~5 j) · 30,0 % sur 14 vues (sous le seuil de 100) · 0 abonné.
+- **T7-D** (ouverture sans carte jaune), variante B : toujours 1 seul Short valable (beurre 30,6 % contre ≈ 23 % pour A) : **à confirmer**.
+  Les 7 Shorts électricité (B) sortent un par jour à 18 h à partir d'aujourd'hui (e1 facture 100 € OMzVTofaFZw) : 1ers Restés à 48 h le 08/12.
+- **T8** (« Devine le prix » contre « Ça augmente ») : aucun Short de l'une ou l'autre variante programmé ni publié : **à confirmer** (pas commencé).
+- Correction : aucune. Les seuls Shorts programmés (électricité e1-e7, 06-12/12 18 h) sont tous variante B de T7-D, aucune variante perdante :
+  aucune inversion d'horaires. Toutes les fiches de `publications/fait/` ont réussi (vidéo, miniature « ok », playlist, commentaire « ok », 7 Shorts
+  en privé programmé, playlist ok, commentaires « en attente » = normal avant l'heure). Doublons listés par les stats = même identifiant deux fois (bug d'affichage), rien à faire.
