@@ -62,8 +62,10 @@ def norm(t):
     return re.sub(r"[^a-z0-9 ]+", " ", "".join(c for c in t if unicodedata.category(c) != "Mn")).split()
 
 
-def fidelite(f, texte):
-    segs, _ = oreille.transcribe(f, language="fr", beam_size=5)
+def fidelite(a, texte):
+    # tableau 16 kHz passé directement (pas de décodage de fichier : la version de PyAV installée le refuse)
+    a16 = a[: len(a) // 3 * 3].reshape(-1, 3).mean(axis=1).astype(np.float32)
+    segs, _ = oreille.transcribe(a16, language="fr", beam_size=5)
     entendu = " ".join(x.text for x in segs)
     return difflib.SequenceMatcher(None, norm(entendu), norm(texte)).ratio(), entendu.strip()
 
@@ -79,7 +81,7 @@ for i, s in enumerate(fiche["segments"]):
         a = rogner(charger_tableau(wavs[0], sr))
         f = os.path.join(tmp, f"v{i}-{essai}.wav")
         sf.write(f, a, SR)
-        score, entendu = fidelite(f, s["texte"])
+        score, entendu = fidelite(a, s["texte"])
         print(f"    essai {essai + 1} : fidélité {score:.2f} — entendu « {entendu} »", flush=True)
         if not meilleur or score > meilleur[0]:
             meilleur = (score, a)
