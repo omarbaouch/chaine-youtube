@@ -21,10 +21,17 @@ def charger(chemin):
     return a
 
 
-def rogner(a, seuil=0.01):
-    """Retire les silences de début et de fin d'une phrase : les pauses sont celles écrites dans le script, pas celles du moteur."""
+def charger_tableau(w, sr):
+    f = os.path.join(tmp, "brut.wav")
+    sf.write(f, w, sr)
+    return charger(f)
+
+
+def rogner(a):
+    """Retire les silences de début et de fin d'une phrase : les pauses sont celles écrites dans le script, pas celles du moteur.
+    Seuil RELATIF (4 % du maximum) : un seuil fixe coupait les fins de mots prononcées doucement."""
     env = np.convolve(np.abs(a), np.ones(480) / 480, mode="same")
-    idx = np.where(env > seuil)[0]
+    idx = np.where(env > 0.04 * env.max())[0]
     if not len(idx):
         return a
     d, f = max(0, idx[0] - 960), min(len(a), idx[-1] + 2400)
@@ -43,16 +50,42 @@ except TypeError:
 ref = os.path.join(RACINE, "assets/voix/narratrice-ref.wav")
 ref_txt = open(os.path.join(RACINE, "assets/voix/narratrice-ref.txt"), encoding="utf-8").read().strip()
 prompt = tts.create_voice_clone_prompt(ref_audio=ref, ref_text=ref_txt, x_vector_only_mode=False)
+# Contrôle automatique de chaque phrase : Whisper la réécoute ; si un mot manque, est coupé ou si la voix « continue à parler »,
+# on refait la phrase (3 essais max) et on garde la plus fidèle au texte.
+import difflib, re, unicodedata
+from faster_whisper import WhisperModel
+oreille = WhisperModel("small", device="cpu", compute_type="int8")
+
+
+def norm(t):
+    t = unicodedata.normalize("NFD", t.lower())
+    return re.sub(r"[^a-z0-9 ]+", " ", "".join(c for c in t if unicodedata.category(c) != "Mn")).split()
+
+
+def fidelite(f, texte):
+    segs, _ = oreille.transcribe(f, language="fr", beam_size=5)
+    entendu = " ".join(x.text for x in segs)
+    return difflib.SequenceMatcher(None, norm(entendu), norm(texte)).ratio(), entendu.strip()
+
+
 phrases = []
 for i, s in enumerate(fiche["segments"]):
     # garde-fou : le clonage peut « continuer à parler » jusqu'à 2 048 jetons (≈ 170 s) ; on borne à la durée attendue
-    # (≈ 0,09 s par caractère + 2,5 s de marge, 12 jetons par seconde)
     limite = int(12 * (0.09 * len(s["texte"]) + 2.5))
-    wavs, sr = tts.generate_voice_clone(text=s["texte"], language="French", voice_clone_prompt=prompt,
-                                        max_new_tokens=limite)
-    f = os.path.join(tmp, f"v{i}.wav")
-    sf.write(f, wavs[0], sr)
-    phrases.append(rogner(charger(f)))
+    meilleur = None
+    for essai in range(3):
+        wavs, sr = tts.generate_voice_clone(text=s["texte"], language="French", voice_clone_prompt=prompt,
+                                            max_new_tokens=limite)
+        a = rogner(charger_tableau(wavs[0], sr))
+        f = os.path.join(tmp, f"v{i}-{essai}.wav")
+        sf.write(f, a, SR)
+        score, entendu = fidelite(f, s["texte"])
+        print(f"    essai {essai + 1} : fidélité {score:.2f} — entendu « {entendu} »", flush=True)
+        if not meilleur or score > meilleur[0]:
+            meilleur = (score, a)
+        if score >= 0.92:
+            break
+    phrases.append(meilleur[1])
     print(f"  voix {i + 1}/{len(fiche['segments'])} ({len(phrases[-1]) / SR:.1f} s) : {s['texte']}", flush=True)
 
 # ---------- 2. Placement : phrase + pause écrite ----------
