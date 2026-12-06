@@ -12,6 +12,10 @@ permissions:
 
 jobs:
   maquette:
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [xvec, long, design]
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
@@ -27,12 +31,12 @@ jobs:
         run: |
           for d in tests/maquette-*/; do
             n=$(basename "$d")
-            python "$d/fabriquer.py" "$d/maquette.json" "out/$n.wav"
+            MODE=${{ matrix.mode }} python "$d/fabriquer.py" "$d/maquette.json" "out/$n-${{ matrix.mode }}.wav"
           done
       - name: Publier
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "maquette-${{ github.run_number }}" out/*.wav out/*-credits.txt --repo "${{ github.repository }}" \
+          gh release create "maquette-${{ github.run_number }}-${{ matrix.mode }}" out/*.wav out/*-credits.txt out/*-fidelite.txt --repo "${{ github.repository }}" \
             --target "${{ github.sha }}" --title "🎧 Maquette sonore #${{ github.run_number }}" \
             --notes "Voix n°2 + pauses écrites + musique qui suit l'émotion." --prerelease

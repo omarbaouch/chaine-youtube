@@ -42,14 +42,36 @@ def rogner(a):
 import torch
 from qwen_tts import Qwen3TTSModel
 torch.set_num_threads(os.cpu_count() or 4)
+# MODE (variable d'environnement), essai du 06/12 après l'échec du clonage court (Whisper entendait du charabia) :
+#   xvec   = clonage par l'empreinte de la voix seule (pas de texte de référence, rien ne « déborde »)
+#   long   = clonage avec la phrase n°2 complète (43 s, texte exact)
+#   design = la description de la n°2 rejouée à chaque phrase, graine fixe
+MODE = os.environ.get("MODE", "xvec")
+DESCRIPTION_N2 = ("Voix de femme française d'une trentaine d'années, accent parisien neutre, chaleureuse et complice, "
+                  "ton de conversation comme une amie qui raconte une histoire étonnante, débit vif mais posé, "
+                  "intonation vivante qui monte sur les questions, légère surprise sur les chiffres. Pas une lecture.")
+modele = "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign" if MODE == "design" else "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
 try:
-    tts = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base", device_map="cpu", dtype=torch.float32,
-                                        attn_implementation="sdpa")
+    tts = Qwen3TTSModel.from_pretrained(modele, device_map="cpu", dtype=torch.float32, attn_implementation="sdpa")
 except TypeError:
-    tts = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base", device_map="cpu", dtype=torch.float32)
-ref = os.path.join(RACINE, "assets/voix/narratrice-ref.wav")
-ref_txt = open(os.path.join(RACINE, "assets/voix/narratrice-ref.txt"), encoding="utf-8").read().strip()
-prompt = tts.create_voice_clone_prompt(ref_audio=ref, ref_text=ref_txt, x_vector_only_mode=False)
+    tts = Qwen3TTSModel.from_pretrained(modele, device_map="cpu", dtype=torch.float32)
+if MODE == "xvec":
+    prompt = tts.create_voice_clone_prompt(ref_audio=os.path.join(RACINE, "assets/voix/narratrice-ref-long.wav"),
+                                           x_vector_only_mode=True)
+elif MODE == "long":
+    prompt = tts.create_voice_clone_prompt(
+        ref_audio=os.path.join(RACINE, "assets/voix/narratrice-ref-long.wav"),
+        ref_text=open(os.path.join(RACINE, "assets/voix/narratrice-ref-long.txt"), encoding="utf-8").read().strip(),
+        x_vector_only_mode=False)
+
+
+def dire(texte, limite, essai):
+    if MODE == "design":
+        torch.manual_seed(1234 + essai)
+        return tts.generate_voice_design(text=texte, language="French", instruct=DESCRIPTION_N2, max_new_tokens=limite)
+    return tts.generate_voice_clone(text=texte, language="French", voice_clone_prompt=prompt, max_new_tokens=limite)
+
+
 # Contrôle automatique de chaque phrase : Whisper la réécoute ; si un mot manque, est coupé ou si la voix « continue à parler »,
 # on refait la phrase (3 essais max) et on garde la plus fidèle au texte.
 import difflib, re, unicodedata
@@ -70,14 +92,13 @@ def fidelite(a, texte):
     return difflib.SequenceMatcher(None, norm(entendu), norm(texte)).ratio(), entendu.strip()
 
 
-phrases = []
+phrases, scores = [], []
 for i, s in enumerate(fiche["segments"]):
     # garde-fou : le clonage peut « continuer à parler » jusqu'à 2 048 jetons (≈ 170 s) ; on borne à la durée attendue
     limite = int(12 * (0.09 * len(s["texte"]) + 2.5))
     meilleur = None
     for essai in range(3):
-        wavs, sr = tts.generate_voice_clone(text=s["texte"], language="French", voice_clone_prompt=prompt,
-                                            max_new_tokens=limite)
+        wavs, sr = dire(s["texte"], limite, essai)
         a = rogner(charger_tableau(wavs[0], sr))
         f = os.path.join(tmp, f"v{i}-{essai}.wav")
         sf.write(f, a, SR)
@@ -87,7 +108,7 @@ for i, s in enumerate(fiche["segments"]):
             meilleur = (score, a)
         if score >= 0.92:
             break
-    phrases.append(meilleur[1])
+    phrases.append(meilleur[1]); scores.append(meilleur[0])
     print(f"  voix {i + 1}/{len(fiche['segments'])} ({len(phrases[-1]) / SR:.1f} s) : {s['texte']}", flush=True)
 
 # ---------- 2. Placement : phrase + pause écrite ----------
@@ -178,4 +199,5 @@ sf.write(brut, mix / max(1.0, np.max(np.abs(mix))), SR)
 os.makedirs(os.path.dirname(sortie) or ".", exist_ok=True)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", brut, "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", str(SR), sortie], check=True)
 open(os.path.splitext(sortie)[0] + "-credits.txt", "w", encoding="utf-8").write("\n".join(credits) + "\n")
-print(f"✔ {sortie} ({total / SR:.1f} s)")
+print(f"✔ {sortie} ({total / SR:.1f} s) — mode {MODE}, fidélité moyenne {np.mean(scores):.2f}")
+open(os.path.splitext(sortie)[0] + "-fidelite.txt", "w").write(f"{np.mean(scores):.3f}\n")
