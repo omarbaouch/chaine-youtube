@@ -199,11 +199,13 @@ def media_choisi(ref, f):
         cred = f"Wikimedia Commons — {titre} — {meta.get('Artist', {}).get('value', '')[:80]} — {meta.get('LicenseShortName', {}).get('value', '')}"
     f = f.with_suffix(".jpg" if image else ".mp4")
     import time
-    for essai in range(6):  # upload.wikimedia.org répond parfois 429 (trop de requêtes) : on attend et on réessaie
+    for essai in range(8):  # upload.wikimedia.org répond parfois 429 (trop de requêtes) : on attend (longtemps) et on réessaie
         with requests.get(url, stream=True, timeout=120,
                           headers={"User-Agent": "chaine-youtube-shorts/1.0 (github.com/omarbaouch/chaine-youtube)"}) as r:
-            if r.status_code == 429 and essai < 5:
-                time.sleep(int(r.headers.get("Retry-After", 0) or 0) or 10 * 2 ** essai)
+            if r.status_code == 429 and essai < 7:
+                attente = max(int(r.headers.get("Retry-After", 0) or 0), min(300, 20 * 2 ** essai))
+                print(f"  429 sur {url[:80]}… attente {attente} s", flush=True)
+                time.sleep(attente)
                 continue
             r.raise_for_status()
             with open(f, "wb") as o:
