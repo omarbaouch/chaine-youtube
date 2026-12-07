@@ -432,3 +432,16 @@ Classement des Shorts publiés du 30/11 au 06/12 (vues · Restés · % regardé 
   gardent 18 h, les nouveaux formats prennent 12 h 30. Donc 2 Shorts/jour du 08 au 12/12, 1 le 13/12. Lundi 07/12 laissé vide (trop tard pour rendre avant 12 h 30).
 - Recherche : `videos/_shorts/lot5_recherche.md` (documentaliste) ; fact-check `lot5_fact_check.md` : 1 ROUGE (péages « jusqu'à 2,38 % ») et 9 ORANGE, tous appliqués.
   Écartés : timbre 2027 (sujet déjà publié, gardé en réserve), carte grise / Uber / Booking (pas de source primaire).
+
+Relevé du 07/12 9 h 15 Paris (Statistiques run du 07/12 8 h 14 UTC, réussi ; Publier : dernier passage 07/12 0 h 21 UTC réussi) :
+**13 abonnés (+0, 20e jour sans abonné)**, 14 822 vues (+8 en 24 h ; +1 059 sur 7 j ; vues Shorts 90 j 14 360). Heures vidéos longues : 15,5 / 4 000.
+- Meilleur Short d'hier (seul publié le 06/12) : **électricité e1 « où vont tes 100 € » OMzVTofaFZw, 179 vues à ~15 h** (171 à ~13 h : départ correct,
+  au-dessus de l'encre, sous le beurre). Restés, % regardé et abonnés pas encore remontés. Vidéo électricité ekpOSolGdnQ : 4 vues, 187 impressions.
+  Beurre mT5YXzhaL9A 1 019 (plafonne) · 30,6 % ; encre DFj_2NLcDcM 14 · 27,3 % (sous 100 vues).
+- **T7-D** (ouverture sans carte jaune), variante B : toujours 1 seul Short valable (beurre 30,6 % contre ≈ 23 % pour A) : **à confirmer**.
+  e1 aura ses Restés à 48 h demain ; e2 remise RKIREia0lAA sort ce soir 18 h.
+- **T8** (« Ça augmente » contre « Devine le prix ») : aucun Short en ligne ; lot 5 en cours de rendu (workflow Shorts verticaux lancé à 6 h 58 UTC),
+  1er Short (gaz) prévu le 08/12 12 h 30 : **à confirmer** (pas commencé). Aucune fiche lot 5 dans `bmo-studio-link/publications/` à 8 h 20 UTC.
+- Correction : aucune. Shorts programmés = électricité e2-e7 (18 h, tous variante B de T7-D), aucune variante perdante : aucune inversion d'horaires.
+  Toutes les fiches de `publications/fait/` ont réussi (e1 commentaire « ok », e2-e7 privé programmé, playlist ok, commentaires « en attente » = normal).
+  Doublons listés par les stats = même identifiant deux fois (bug d'affichage), rien à faire.
