@@ -1,0 +1,176 @@
+{
+ "titre": "lot5-rep",
+ "scenes": [
+  {
+   "id": "navigo_carte",
+   "texte": "navigo_carte",
+   "recherche": [
+    "navigo card",
+    "paris metro pass card",
+    "Navigo validateur"
+   ]
+  },
+  {
+   "id": "navigo_metro",
+   "texte": "navigo_metro",
+   "recherche": [
+    "paris metro train arriving platform",
+    "paris metro station crowd",
+    "RER Paris"
+   ]
+  },
+  {
+   "id": "navigo_bureau",
+   "texte": "navigo_bureau",
+   "recherche": [
+    "office workers commuting paris",
+    "paris commuters morning",
+    "people subway escalator"
+   ]
+  },
+  {
+   "id": "vin_bouteille",
+   "texte": "vin_bouteille",
+   "recherche": [
+    "wine bottle supermarket shelf",
+    "red wine bottle",
+    "wine bottles shop france"
+   ]
+  },
+  {
+   "id": "vin_biere",
+   "texte": "vin_biere",
+   "recherche": [
+    "beer can",
+    "beer cans cold",
+    "pouring beer glass"
+   ]
+  },
+  {
+   "id": "vin_whisky",
+   "texte": "vin_whisky",
+   "recherche": [
+    "whisky bottle",
+    "whiskey glass pouring",
+    "scotch whisky bottle"
+   ]
+  },
+  {
+   "id": "vin_caisse",
+   "texte": "vin_caisse",
+   "recherche": [
+    "supermarket checkout receipt",
+    "cash register supermarket",
+    "receipt paper close up"
+   ]
+  },
+  {
+   "id": "sapin_marche",
+   "texte": "sapin_marche",
+   "recherche": [
+    "christmas tree market sale",
+    "christmas trees for sale",
+    "buying christmas tree"
+   ]
+  },
+  {
+   "id": "sapin_champ",
+   "texte": "sapin_champ",
+   "recherche": [
+    "christmas tree farm",
+    "nordmann fir plantation",
+    "fir tree plantation rows"
+   ]
+  },
+  {
+   "id": "sapin_salon",
+   "texte": "sapin_salon",
+   "recherche": [
+    "christmas tree living room",
+    "decorated christmas tree home",
+    "christmas tree lights"
+   ]
+  },
+  {
+   "id": "gaz_flamme",
+   "texte": "gaz_flamme",
+   "recherche": [
+    "gas stove blue flame",
+    "gas burner flame close up",
+    "gas hob"
+   ]
+  },
+  {
+   "id": "gaz_compteur",
+   "texte": "gaz_compteur",
+   "recherche": [
+    "Compteur Gazpar",
+    "gas meter",
+    "gas boiler"
+   ]
+  },
+  {
+   "id": "gaz_radiateur",
+   "texte": "gaz_radiateur",
+   "recherche": [
+    "radiator thermostat hand",
+    "radiator heating home winter",
+    "cold apartment winter blanket"
+   ]
+  },
+  {
+   "id": "mut_carte",
+   "texte": "mut_carte",
+   "recherche": [
+    "Carte Vitale",
+    "health insurance card",
+    "medical bill paper"
+   ]
+  },
+  {
+   "id": "mut_retraite",
+   "texte": "mut_retraite",
+   "recherche": [
+    "elderly couple reading letter",
+    "senior reading bills kitchen",
+    "retired couple paperwork"
+   ]
+  },
+  {
+   "id": "mut_dentiste",
+   "texte": "mut_dentiste",
+   "recherche": [
+    "dentist",
+    "dental care patient",
+    "pharmacy counter"
+   ]
+  },
+  {
+   "id": "peage_barriere",
+   "texte": "peage_barriere",
+   "recherche": [
+    "Barrière de péage",
+    "toll booth highway",
+    "toll plaza motorway france"
+   ]
+  },
+  {
+   "id": "peage_autoroute",
+   "texte": "peage_autoroute",
+   "recherche": [
+    "highway traffic france",
+    "motorway cars aerial",
+    "autoroute"
+   ]
+  },
+  {
+   "id": "peage_paiement",
+   "texte": "peage_paiement",
+   "recherche": [
+    "paying toll card car window",
+    "toll gate barrier car",
+    "credit card payment car"
+   ]
+  }
+ ]
+}
