@@ -414,3 +414,21 @@ Relevé du 06/12 9 h 15 Paris (Statistiques run du 06/12 8 h 14 UTC, réussi ; P
 - Correction : aucune. Les seuls Shorts programmés (électricité e1-e7, 06-12/12 18 h) sont tous variante B de T7-D, aucune variante perdante :
   aucune inversion d'horaires. Toutes les fiches de `publications/fait/` ont réussi (vidéo, miniature « ok », playlist, commentaire « ok », 7 Shorts
   en privé programmé, playlist ok, commentaires « en attente » = normal avant l'heure). Doublons listés par les stats = même identifiant deux fois (bug d'affichage), rien à faire.
+
+## Bilan du lundi 07/12 (routine Shorts, stats du 07/12 6 h 39 UTC)
+Chaîne : **13 abonnés (+0 en 7 jours ; 0 depuis le 08/11)**, 14 822 vues (+1 059 sur 7 j, surtout le beurre). Vidéo électricité ekpOSolGdnQ : 4 vues, 187 impressions (~36 h).
+Classement des Shorts publiés du 30/11 au 06/12 (vues · Restés · % regardé · abonnés) :
+1. Beurre mT5YXzhaL9A : 1 019 · **30,6 %** · 58 % · 0 (2e Short de la chaîne en vues)
+2. Électricité e1 « où vont tes 100 € » OMzVTofaFZw : 171 en ~13 h · Restés pas encore remonté · 0
+3. Encre DFj_2NLcDcM : 14 · 27,3 % (sous 100 vues, ne compte pas) · 0
+- **T7-D** (ouverture sans carte jaune) : toujours 1 seul Short B valable (beurre 30,6 % contre ≈ 23 %) : **à confirmer** ; e1 (Restés le 08/12) puis e2-e7 (18 h jusqu'au 12/12) le complètent.
+- **Test de la semaine : T8 (« Devine le prix » contre « Ça augmente »)**, décidé avec Omar le 05/12, démarre avec le lot 5. Une seule variable : le format.
+  Même voix pour les deux (voix n°2), même créneau (12 h 30), sujets de saison/actualité. A = « Ça augmente » : gaz (08/12), mutuelles (10/12), péages (12/12) ;
+  B = « Devine le prix » : Navigo (09/12), vin (11/12), sapin (13/12). Mesure : Restés à 48 h (≥ 100 vues), abonnés, commentaires. Décision à 3 Shorts par variante (≥ 40 % ou ≥ 1 abonné/500 vues).
+- **Voix** : les Shorts du lot 5 sont les premiers en **voix n°2 (Qwen3-TTS clonée, choix d'Omar du 06/12)**, mode « long » (référence de 43 s + texte),
+  chaque phrase réécoutée par Whisper (`scripts/voix_qwen_shorts.py`, champ `"voix_moteur": "qwen"`). Edge Vivienne n'est plus utilisée (règle n°9/22).
+  Attention : la voix change en même temps que le format par rapport au témoin d'avant ; T8 compare A et B entre eux (même voix), pas au passé.
+- **Rythme** : la règle « un Short par jour » (12/11) est remplacée par la décision d'Omar du 05/12 (CLAUDE.md, `etude-marche.md` §9) : les Shorts électricité
+  gardent 18 h, les nouveaux formats prennent 12 h 30. Donc 2 Shorts/jour du 08 au 12/12, 1 le 13/12. Lundi 07/12 laissé vide (trop tard pour rendre avant 12 h 30).
+- Recherche : `videos/_shorts/lot5_recherche.md` (documentaliste) ; fact-check `lot5_fact_check.md` : 1 ROUGE (péages « jusqu'à 2,38 % ») et 9 ORANGE, tous appliqués.
+  Écartés : timbre 2027 (sujet déjà publié, gardé en réserve), carte grise / Uber / Booking (pas de source primaire).

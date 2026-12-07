@@ -118,3 +118,5 @@ les heures des vidéos longues comptent plus que les vues de Shorts.
    Repérage : action `chercher` de `bmo-studio-link` + WebSearch.
 3. **Vidéo longue** : format classement utile, titre = requête tapée (électricité = 1er essai, publiée le 05/12). Objectif : heures de visionnage.
 Toujours valables : règle n°1 (ce qu'on voit = ce qu'on dit), sources, tutoiement, fin « Abonne-toi : chaque semaine, le vrai prix… ».
+4. **(07/12) Mise en route** : lot 5 (T8), 6 Shorts à 12 h 30 du 08 au 13/12, en **voix n°2 Qwen clonée** (`"voix_moteur": "qwen"` dans la fiche,
+   `scripts/voix_qwen_shorts.py`). Les Shorts de la vidéo de la semaine gardent 18 h : jusqu'à 2 Shorts par jour (décision du 05/12, remplace « 1 par jour »).
