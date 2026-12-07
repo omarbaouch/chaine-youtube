@@ -445,3 +445,10 @@ Relevé du 07/12 9 h 15 Paris (Statistiques run du 07/12 8 h 14 UTC, réussi ; P
 - Correction : aucune. Shorts programmés = électricité e2-e7 (18 h, tous variante B de T7-D), aucune variante perdante : aucune inversion d'horaires.
   Toutes les fiches de `publications/fait/` ont réussi (e1 commentaire « ok », e2-e7 privé programmé, playlist ok, commentaires « en attente » = normal).
   Doublons listés par les stats = même identifiant deux fois (bug d'affichage), rien à faire.
+- **Programmés (07/12, privé programmé, 12 h 30, fiches réussies)** : gaz https://youtu.be/9d0j0U4EDmM (08/12, A), Navigo https://youtu.be/_GJb-yXTVFs (09/12, B),
+  mutuelles https://youtu.be/xfoZY5w8nq4 (10/12, A), vin https://youtu.be/P03g3U6irKM (11/12, B), péages https://youtu.be/q-dEa9luPU8 (12/12, A). Sapin (13/12, B) : voir plus bas.
+  Contrôle : images toutes les 1,5 s regardées (vin : gros plan rouge illisible remplacé par bouteille + verre, re-rendu), image = son (22,7 à 28,3 s), -14,3 à -14,5 LUFS,
+  voix réécoutée par Whisper (sens juste partout ; « Sécu rembourse » parfois mal découpé par Whisper, pas par la voix).
+- **Technique** : la voix n°2 prend ~10 min de calcul par Short. Pour un lot en voix Qwen, lancer le workflow « Shorts voix n°2 (une machine par Short) »
+  (`shorts-qwen.yml`, lot + ids) ; un push d'une fiche relance aussi « Shorts verticaux » en série (> 1 h 30) : l'annuler. Wikimedia renvoie des 429 en rafale
+  sur les photos geograph.org.uk depuis GitHub : les éviter.
