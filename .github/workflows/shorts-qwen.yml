@@ -1,0 +1,71 @@
+name: Shorts voix n°2 (une machine par Short)
+
+# Même chaîne que « Shorts verticaux », mais chaque fiche sur sa propre machine : la voix Qwen clonée prend ~10-15 min par Short
+# sur un processeur. Lancer à la main : lot + liste d'id séparés par des virgules (vide = toutes les fiches "voix_moteur": "qwen").
+on:
+  workflow_dispatch:
+    inputs:
+      lot: {description: "Nom du lot (ex. lot5)", required: true}
+      ids: {description: "id des fiches, séparés par des virgules (vide = toutes)", required: false, default: ""}
+
+permissions:
+  contents: write
+
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.l.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        env:
+          LOT: ${{ inputs.lot }}
+          IDS: ${{ inputs.ids }}
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os, glob
+          ids = [x for x in os.environ["IDS"].split(",") if x] or [json.load(open(f))["id"] for f in sorted(glob.glob(f"videos/_shorts/{os.environ['LOT']}/*.json"))
+                 if json.load(open(f)).get("voix_moteur") == "qwen"]
+          print("ids=" + json.dumps(ids))
+          PY
+  short:
+    needs: liste
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        id: ${{ fromJson(needs.liste.outputs.ids) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - name: Outils
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox libsox-dev > /dev/null
+          pip install -q edge-tts requests pillow
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q -U qwen-tts soundfile numpy faster-whisper
+          node scripts/musique.mjs
+      - name: Voix n°2
+        env:
+          VOIX_IDS: ${{ matrix.id }}
+        run: python scripts/voix_qwen_shorts.py "videos/_shorts/${{ inputs.lot }}"
+      - name: Short
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
+          python scripts/short_vertical.py "videos/_shorts/${{ inputs.lot }}/${{ matrix.id }}.json"
+          d="videos/_shorts/${{ inputs.lot }}/voix"
+          for f in "$d"/${{ matrix.id }}.mp3 "$d"/${{ matrix.id }}-fidelite.txt; do [ -f "$f" ] && cp "$f" "out/shorts/voix-$(basename "$f")"; done
+      - name: Publier dans la Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="shorts-${{ inputs.lot }}"
+          gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --title "Shorts ${{ inputs.lot }}" --notes "Shorts verticaux autonomes" --prerelease || true
+          gh release upload "$tag" out/shorts/* --clobber

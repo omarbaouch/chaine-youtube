@@ -26,6 +26,8 @@ fiches = []
 for f in sorted(lot.glob("*.json")):
     d = json.loads(f.read_text(encoding="utf-8"))
     if isinstance(d, dict) and d.get("voix_moteur") == "qwen" and d.get("plans"):
+        if os.environ.get("VOIX_IDS") and d["id"] not in os.environ["VOIX_IDS"].split(","):
+            continue  # VOIX_IDS="a1-gaz,q1-navigo" : seulement ces fiches (une machine par Short)
         fiches.append(d)
 if not fiches:
     print("aucune fiche en voix qwen"); sys.exit(0)
