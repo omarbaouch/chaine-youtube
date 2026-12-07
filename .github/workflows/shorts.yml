@@ -62,7 +62,7 @@ jobs:
           if grep -l '"voix_moteur": *"qwen"' "$d"/*.json > /dev/null 2>&1; then
             sudo apt-get install -y -qq sox libsox-dev > /dev/null
             pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-            pip install -q -U qwen-tts soundfile numpy faster-whisper
+            pip install -q -U qwen-tts soundfile numpy faster-whisper num2words
             python scripts/voix_qwen_shorts.py "$d"
             mkdir -p out/shorts
             for f in "$d"/voix/*.mp3 "$d"/voix/*-fidelite.txt; do [ -f "$f" ] && cp "$f" "out/shorts/voix-$(basename "$f")"; done

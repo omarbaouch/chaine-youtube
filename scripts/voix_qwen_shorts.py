@@ -77,8 +77,18 @@ def dire(texte, limite, essai):
     return tts.generate_voice_clone(text=texte, language="French", voice_clone_prompt=prompt, max_new_tokens=limite)
 
 
+def chiffres_en_lettres(t):
+    """Whisper écrit « 130 euros », la fiche « cent trente euros » : on compare tout en lettres."""
+    try:
+        from num2words import num2words
+    except ImportError:
+        return t
+    t = re.sub(r"(\d)[  .](?=\d{3}\b)", r"\1", t)
+    return re.sub(r"\d+(?:,\d+)?", lambda m: num2words(float(m.group().replace(",", ".")) if "," in m.group() else int(m.group()), lang="fr"), t)
+
+
 def norm(t):
-    t = unicodedata.normalize("NFD", t.lower())
+    t = unicodedata.normalize("NFD", chiffres_en_lettres(t).lower())
     return re.sub(r"[^a-z0-9 ]+", " ", "".join(c for c in t if unicodedata.category(c) != "Mn")).split()
 
 
