@@ -1,0 +1,81 @@
+{
+ "id": "a2-mutuelles",
+ "format_short": "Ça augmente",
+ "titre": "Mutuelle 2027 : combien de plus pour toi ? #shorts",
+ "accroche": "TA MUTUELLE : COMBIEN DE PLUS EN 2027 ?",
+ "plans": [
+  {
+   "texte": "Ta mutuelle : combien de plus en deux mille vingt-sept ?",
+   "pause_apres": 0.5,
+   "medias": [
+    "pi:205334"
+   ]
+  },
+  {
+   "texte": "Les experts prévoient environ huit pour cent de hausse.",
+   "chiffre": "≈ +8 %",
+   "chiffre_mot": "huit",
+   "medias": [
+    "pi:2530990",
+    "pi:4373290"
+   ]
+  },
+  {
+   "texte": "Pourquoi ? La Sécu rembourse moins : au moins un milliard et demi passe aux mutuelles.",
+   "chiffre": "1,5 MILLIARD €",
+   "chiffre_mot": "milliard",
+   "medias": [
+    "wc:File:Vitale.JPG",
+    "wc:File:France machine carte vitale.jpg"
+   ]
+  },
+  {
+   "texte": "Retraité à cent cinquante euros par mois ? Ça fait…",
+   "chiffre": "150 €/MOIS",
+   "chiffre_mot": "cent",
+   "pause_apres": 0.6,
+   "medias": [
+    "pi:10186248",
+    "pi:3723548"
+   ]
+  },
+  {
+   "texte": "cent quarante-quatre euros de plus par an.",
+   "chiffre": "+144 €/an",
+   "chiffre_mot": "cent",
+   "pause_apres": 0.4,
+   "medias": [
+    "pi:7390179"
+   ]
+  },
+  {
+   "texte": "Ta mutuelle est individuelle ? Après un an, tu peux la quitter quand tu veux.",
+   "chiffre": "RÉSILIABLE",
+   "chiffre_mot": "quitter",
+   "medias": [
+    "pv:9490"
+   ]
+  }
+ ],
+ "sources": [
+  "Baromètre Addactis (21/09/2026) via JeChange : https://www.jechange.fr/assurance/mutuelle-sante/news/mutuelles-hausse-8-pourcent-2027-150-euros-retraite-comment-y-echapper",
+  "MoneyVox, 27/09/2026 (Fact & Figures, Addactis) : https://www.moneyvox.fr/assurance/actualites/110539/mutuelles-sante-des-hausses-de-tarifs-entre-4-et-10-en-2027-selon-fact-figures-et-addactis",
+  "Connexion France, 29/08/2026 (transferts de 1,5 à 1,7 Md€, Mutualité Française) : https://www.connexionfrance.com/news/france-health-mutuelles-retirees-face-higher-bills-in-2027/810749",
+  "Loi n° 2019-733 du 14 juillet 2019 (résiliation sans frais d'une complémentaire santé individuelle après un an de contrat, en vigueur depuis le 01/12/2020), Légifrance"
+ ],
+ "commentaire": "Ta mutuelle t'a déjà envoyé son nouveau tarif ? 👇",
+ "tags": [
+  "mutuelle 2027",
+  "hausse mutuelle",
+  "complémentaire santé",
+  "mutuelle retraité",
+  "le vrai prix"
+ ],
+ "voix_moteur": "qwen",
+ "carte_accroche": false,
+ "fin": "Abonne-toi : chaque jour, un nouveau vrai prix.",
+ "test": "T8",
+ "medias_fin": [
+  "pi:2584260"
+ ]
+}

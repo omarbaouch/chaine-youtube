@@ -1,0 +1,80 @@
+{
+ "id": "a3-peages",
+ "format_short": "Ça augmente",
+ "titre": "Péages : combien de plus au 1er février 2027 ? #shorts",
+ "accroche": "TES PÉAGES : COMBIEN DE PLUS EN FÉVRIER ?",
+ "plans": [
+  {
+   "texte": "Tes péages : combien de plus en février ?",
+   "pause_apres": 0.5,
+   "medias": [
+    "pi:179971",
+    "wc:File:Péage de Saint-Arnoult 01.jpg"
+   ]
+  },
+  {
+   "texte": "Au premier février, la plupart des grands réseaux pourront monter de deux virgule trente-huit pour cent.",
+   "chiffre": "+2,38 %",
+   "chiffre_mot": "deux",
+   "medias": [
+    "wc:File:Péage de Saint-Arnoult 02.jpg",
+    "wc:File:Highway A6 France 2011 08.jpg"
+   ]
+  },
+  {
+   "texte": "Cofiroute : presque trois pour cent.",
+   "chiffre": "+2,99 %",
+   "chiffre_mot": "presque",
+   "medias": [
+    "wc:File:Paris - Gare péage Cofiroute.jpg"
+   ]
+  },
+  {
+   "texte": "Pourquoi ? La plupart des contrats suivent soixante-dix pour cent de l'inflation.",
+   "chiffre": "70 %",
+   "chiffre_mot": "soixante",
+   "medias": [
+    "wc:File:Highway A6 France 2011 06.jpg",
+    "pi:7213206"
+   ]
+  },
+  {
+   "texte": "L'an dernier : zéro virgule quatre-vingt-six pour cent en moyenne.",
+   "chiffre": "+0,86 %",
+   "chiffre_mot": "zéro",
+   "medias": [
+    "pv:53582"
+   ]
+  },
+  {
+   "texte": "Cette fois, la moyenne prévue est presque… trois fois plus forte.",
+   "chiffre": "≈ × 3",
+   "chiffre_mot": "trois",
+   "pause_apres": 0.5,
+   "medias": [
+    "wc:File:Péage de Saint-Arnoult 03.jpg",
+    "wc:File:Péage de Saint-Arnoult 06.jpg"
+   ]
+  }
+ ],
+ "sources": [
+  "Toutsurmesfinances, 03/12/2026 (chiffres du ministère, comité des usagers du 01/12/2026 : +2,52 % en moyenne, plafonds +2,38 % ASF/APRR/Sanef…, +2,99 % Cofiroute) : https://www.toutsurmesfinances.com/actualites/a/peages-dautoroute-une-hausse-moyenne-de-252-prevue-au-1er-fevrier-2027",
+  "Ministère de la Transition écologique, 02/12/2025 (hausse 2026 : +0,86 %) : https://www.ecologie.gouv.fr/presse/tarifs-peages-evolution-inferieure-linflation-plus-faible-depuis-2021",
+  "Economie Matin, 02/12/2026 (indexation à 70 % de l'inflation hors tabac) : https://www.economiematin.fr/?p=245632"
+ ],
+ "commentaire": "Tu prends l'autoroute pour les fêtes ? 👇",
+ "tags": [
+  "péage 2027",
+  "prix péage",
+  "hausse péage février 2027",
+  "autoroute",
+  "le vrai prix"
+ ],
+ "voix_moteur": "qwen",
+ "carte_accroche": false,
+ "fin": "Abonne-toi : chaque jour, un nouveau vrai prix.",
+ "test": "T8",
+ "medias_fin": [
+  "wc:File:Paris Périphérique Highway Traffic Sign.jpg"
+ ]
+}

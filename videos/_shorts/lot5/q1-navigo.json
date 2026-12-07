@@ -1,0 +1,86 @@
+{
+ "id": "q1-navigo",
+ "format_short": "Devine le prix",
+ "titre": "Ton passe Navigo coûte vraiment combien ? #shorts",
+ "accroche": "TON NAVIGO COÛTE VRAIMENT COMBIEN ?",
+ "plans": [
+  {
+   "texte": "Ton passe Navigo, il coûte vraiment combien ?",
+   "pause_apres": 0.3,
+   "medias": [
+    "wc:File:Navigo pass.jpg"
+   ]
+  },
+  {
+   "texte": "A, cent trente euros. B, deux cent cinquante. C, cinq cents.",
+   "pause_apres": 0.5,
+   "medias": [
+    "wc:File:Navigo pass verso.jpg",
+    "wc:File:Nationale station May 2025 1.jpg"
+   ]
+  },
+  {
+   "texte": "Toi, tu paies quatre-vingt-dix euros quatre-vingts par mois.",
+   "chiffre": "90,80 €",
+   "chiffre_mot": "quatre",
+   "medias": [
+    "wc:File:Carte Navigo 2014 Verso.jpg"
+   ]
+  },
+  {
+   "texte": "Salarié ? Ton employeur en rembourse la moitié.",
+   "chiffre": "50 %",
+   "chiffre_mot": "moitié",
+   "medias": [
+    "pv:107425"
+   ]
+  },
+  {
+   "texte": "Les entreprises financent presque la moitié des transports d'Île-de-France.",
+   "chiffre": "48 %",
+   "chiffre_mot": "presque",
+   "medias": [
+    "wc:File:Paris Metro 2007 strike - La Defense.png",
+    "wc:File:Nationale station May 2025 5.jpg"
+   ]
+  },
+  {
+   "texte": "Le vrai coût, selon Île-de-France Mobilités ? Deux cent cinquante-deux euros par mois… en deux mille vingt-deux.",
+   "chiffre": "252 € (2022)",
+   "chiffre_mot": "deux",
+   "pause_apres": 0.5,
+   "medias": [
+    "wc:File:Bir Hakeim Bridge metro train.jpg",
+    "wc:File:Train arriving at Passy metro station in April 2019.jpg"
+   ]
+  }
+ ],
+ "quiz": {
+  "choix": [
+   "130 €",
+   "250 €",
+   "500 €"
+  ],
+  "bonne": 1,
+  "revele_plan": 5
+ },
+ "sources": [
+  "Île-de-France Mobilités, « Comment sont financés vos transports en commun ? » (chiffres 2022 : coût réel 252 €/mois, voyageurs 33 %, entreprises 48 %) : https://www.iledefrance-mobilites.fr/actualites/comment-sont-finances-vos-transports-en-commun-",
+  "Journal du Geek, 24/02/2026 (passe à 90,80 €) : https://www.journaldugeek.com/2026/02/24/vous-ne-payez-pas-le-vrai-prix-du-pass-navigo/"
+ ],
+ "commentaire": "Tu avais dit A, B ou C ? 👇",
+ "tags": [
+  "pass navigo",
+  "prix navigo",
+  "vrai prix navigo",
+  "transports paris",
+  "le vrai prix"
+ ],
+ "voix_moteur": "qwen",
+ "carte_accroche": false,
+ "fin": "Abonne-toi : chaque jour, un nouveau vrai prix.",
+ "test": "T8",
+ "medias_fin": [
+  "wc:File:2018 Paris Metro no. 8 train to Balard arriving at Porte Doree.jpg"
+ ]
+}

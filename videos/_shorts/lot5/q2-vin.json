@@ -1,0 +1,87 @@
+{
+ "id": "q2-vin",
+ "format_short": "Devine le prix",
+ "titre": "Ta bouteille de vin à 5 € : combien de taxe sur l'alcool ? #shorts",
+ "accroche": "TON VIN À 5 € : COMBIEN DE TAXE ?",
+ "plans": [
+  {
+   "texte": "Ta bouteille de vin à cinq euros…",
+   "pause_apres": 0.2,
+   "medias": [
+    "pi:737418"
+   ]
+  },
+  {
+   "texte": "Combien de taxe sur l'alcool ? A, trois centimes. B, quarante centimes. C, un euro vingt.",
+   "pause_apres": 0.5,
+   "medias": [
+    "pi:50573",
+    "wc:File:Cirò rosso wine and bottle 2.jpg"
+   ]
+  },
+  {
+   "texte": "Indice : ta canette de bière paie quatorze centimes.",
+   "chiffre": "14 c",
+   "chiffre_mot": "quatorze",
+   "medias": [
+    "pi:5558388"
+   ]
+  },
+  {
+   "texte": "Ton whisky ? Plus de sept euros.",
+   "chiffre": "> 7 €",
+   "chiffre_mot": "sept",
+   "medias": [
+    "pv:82598",
+    "pi:1961542"
+   ]
+  },
+  {
+   "texte": "Ton vin ? Trois centimes. Seulement.",
+   "chiffre": "3 c",
+   "chiffre_mot": "trois",
+   "pause_apres": 0.5,
+   "medias": [
+    "pv:81170"
+   ]
+  },
+  {
+   "texte": "Mais l'État prend surtout la T V A : quatre-vingt-trois centimes.",
+   "chiffre": "TVA : 0,83 €",
+   "chiffre_mot": "quatre",
+   "medias": [
+    "pi:879498",
+    "pi:1274307"
+   ]
+  }
+ ],
+ "quiz": {
+  "choix": [
+   "3 c",
+   "40 c",
+   "1,20 €"
+  ],
+  "bonne": 0,
+  "revele_plan": 4
+ },
+ "sources": [
+  "Douane, droits sur les alcools au 1er janvier 2026 (vins 4,19 €/hl ; bières 8,24 €/hl/degré ; alcools 1 932,42 €/hl AP + cotisation sécurité sociale 620,47 €/hl AP) : https://www.douane.gouv.fr/fiche/droits-des-alcools-et-boissons-alcooliques",
+  "Calculs : 75 cl de vin = 0,0075 hl × 4,19 € = 0,03 € ; canette 33 cl à 5 % = 8,24 × 5 × 0,0033 = 0,14 € ; whisky 70 cl à 40 % = 0,28 l AP → 5,41 € + 1,74 € ; TVA 20 % sur 5 € TTC = 0,83 €",
+  "JeChange (recoupement) : https://www.jechange.fr/banques/news/alcool-taxes-vin-biere-whisky-bareme-2026-detail"
+ ],
+ "commentaire": "Tu avais dit A, B ou C ? 👇",
+ "tags": [
+  "taxe vin",
+  "taxe alcool",
+  "prix du vin",
+  "accise",
+  "le vrai prix"
+ ],
+ "voix_moteur": "qwen",
+ "carte_accroche": false,
+ "fin": "Abonne-toi : chaque jour, un nouveau vrai prix.",
+ "test": "T8",
+ "medias_fin": [
+  "pi:1761613"
+ ]
+}

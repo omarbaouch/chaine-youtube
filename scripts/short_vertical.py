@@ -52,11 +52,17 @@ morceaux = [p["texte"] for p in fiche["plans"]] + ([fiche["fin"]] if fiche.get("
 texte_complet = " ".join(morceaux)
 voix_mp3 = tmp / "voix.mp3"
 VOIX_OMAR = fiche_chemin.parent / fiche["voix_fichier"] if fiche.get("voix_fichier") else None
+if not VOIX_OMAR and fiche.get("voix_moteur") == "qwen":
+    # voix n°2 (Qwen3-TTS clonée, choix d'Omar du 06/12/2026), fabriquée avant par scripts/voix_qwen_shorts.py
+    VOIX_OMAR = fiche_chemin.parent / "voix" / fiche["id"]
+    if TEST and not VOIX_OMAR.with_suffix(".mp3").exists():
+        VOIX_OMAR = None
 if VOIX_OMAR and VOIX_OMAR.with_suffix(".mp3").exists():
-    # voix enregistrée par Omar, découpée par scripts/voix_omar.py (minutage mot à mot avec les mots de la fiche)
+    # voix préparée à part (Omar via scripts/voix_omar*.py, ou voix n°2 via scripts/voix_qwen_shorts.py) :
+    # MP3 + minutage mot à mot avec les mots de la fiche
     shutil.copy(VOIX_OMAR.with_suffix(".mp3"), voix_mp3)
     mots = json.loads(VOIX_OMAR.with_suffix(".mots.json").read_text(encoding="utf-8"))
-    print(f"  voix d'Omar : {VOIX_OMAR.with_suffix('.mp3').name}", flush=True)
+    print(f"  voix préparée : {VOIX_OMAR.with_suffix('.mp3').name}", flush=True)
 elif VOIX_OMAR and not TEST:
     raise RuntimeError(f"voix d'Omar introuvable : {VOIX_OMAR}.mp3 (lancer scripts/voix_omar.py)")
 elif TEST:

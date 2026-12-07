@@ -1,0 +1,84 @@
+{
+ "id": "a1-gaz",
+ "format_short": "Ça augmente",
+ "titre": "Gaz : encore +5,8 % en décembre. Combien pour toi ? #shorts",
+ "accroche": "TON GAZ : COMBIEN DE PLUS CET HIVER ?",
+ "plans": [
+  {
+   "texte": "Ton gaz : combien de plus cet hiver ?",
+   "pause_apres": 0.5,
+   "medias": [
+    "pv:11290",
+    "pi:580342"
+   ]
+  },
+  {
+   "texte": "Au premier décembre : plus cinq virgule huit pour cent.",
+   "chiffre": "+5,8 %",
+   "chiffre_mot": "cinq",
+   "medias": [
+    "wc:File:Compteur GAZPAR.jpg",
+    "wc:File:Champagne-au-Mont-d'Or - Compteur de gaz jaune (août 2018).jpg"
+   ]
+  },
+  {
+   "texte": "La quatrième hausse d'affilée.",
+   "chiffre": "4e HAUSSE",
+   "chiffre_mot": "quatrième",
+   "medias": [
+    "pv:75534"
+   ]
+  },
+  {
+   "texte": "Si ce prix tenait toute l'année, une maison chauffée au gaz paierait environ cent quatorze euros de plus.",
+   "chiffre": "+114 €/an*",
+   "chiffre_mot": "cent",
+   "medias": [
+    "pi:6679726",
+    "wc:File:Turning on a thermostat.jpg"
+   ]
+  },
+  {
+   "texte": "Environ six millions de foyers sont touchés. À prix fixe, tu es protégé.",
+   "chiffre": "6 MILLIONS",
+   "chiffre_mot": "six",
+   "pause_apres": 0.4,
+   "medias": [
+    "wc:File:Gazpar (1).jpg",
+    "wc:File:Gazpar (2).jpg"
+   ]
+  },
+  {
+   "texte": "Et sur un an ? Le prix repère a pris… cinquante et un pour cent.",
+   "chiffre": "+51 %",
+   "chiffre_mot": "cinquante",
+   "pause_apres": 0.5,
+   "medias": [
+    "pi:7075036",
+    "wc:File:Flame from the burner of a gas stove.jpg"
+   ]
+  }
+ ],
+ "sources": [
+  "CRE, 09/11/2026, prix repère gaz +5,8 % au 1er décembre 2026 : https://www.cre.fr/actualites/toute-lactualite/le-prix-repere-de-vente-de-gaz-augmente-de-58-ttc-au-1er-decembre-2026.html",
+  "CRE, prix repère résidentiels (grille décembre 2026) : https://www.cre.fr/consommateurs/prix-reperes-et-references/prix-repere-de-vente-de-gaz-naturel-a-destination-des-clients-residentiels.html",
+  "AFP / Connaissance des énergies, 09/11/2026 : https://www.connaissancedesenergies.org/afp/france-le-prix-de-reference-du-gaz-augmentera-de-58-en-decembre-regulateur-261109",
+  "JeChange (historique des prix repère, d'après la CRE) : https://www.jechange.fr/energie/gaz/news/prix-gaz-record-5-8-pourcent-1er-decembre-2026-facture-143-euros",
+  "+114 €/an : calcul pour 10 000 kWh/an sur la grille CRE (décembre contre novembre 2026), si le prix de décembre tenait toute l'année"
+ ],
+ "commentaire": "Toi, tu es en prix fixe ou indexé ? 👇",
+ "tags": [
+  "prix du gaz",
+  "prix repère gaz",
+  "hausse gaz décembre 2026",
+  "facture gaz",
+  "le vrai prix"
+ ],
+ "voix_moteur": "qwen",
+ "carte_accroche": false,
+ "fin": "Abonne-toi : chaque jour, un nouveau vrai prix.",
+ "test": "T8",
+ "medias_fin": [
+  "pi:4164538"
+ ]
+}

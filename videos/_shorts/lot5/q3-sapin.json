@@ -1,0 +1,96 @@
+{
+ "id": "q3-sapin",
+ "format_short": "Devine le prix",
+ "titre": "Ton sapin de Noël à 31 € : il a quel âge ? #shorts",
+ "accroche": "TON SAPIN À 31 € : IL A QUEL ÂGE ?",
+ "plans": [
+  {
+   "texte": "Ton sapin de Noël : il a quel âge ?",
+   "pause_apres": 0.3,
+   "medias": [
+    "wc:File:-2019-12-06 Christmas trees for sale, AG (1).JPG"
+   ]
+  },
+  {
+   "texte": "A, deux ans. B, cinq ans. C, douze ans.",
+   "pause_apres": 0.5,
+   "medias": [
+    "wc:File:Christmas tree - Budapest 2012.12.24.JPG",
+    "wc:File:Man on ladder decorating Christmas tree in living room.jpg"
+   ]
+  },
+  {
+   "texte": "Tu le paies trente et un euros en moyenne.",
+   "chiffre": "31 €",
+   "chiffre_mot": "trente",
+   "medias": [
+    "wc:File:Christmas Trees for sale - geograph.org.uk - 4760628.jpg",
+    "wc:File:Christmas trees for sale, Roberttown Lane, Liversedge - geograph.org.uk - 6333802.jpg"
+   ]
+  },
+  {
+   "texte": "Près de cinq millions vendus chaque année.",
+   "chiffre": "4,9 MILLIONS",
+   "chiffre_mot": "cinq",
+   "medias": [
+    "wc:File:Christmas trees for sale in Cedar Mill, Oregon (2015).jpg",
+    "wc:File:-2019-12-06 Christmas trees for sale, AG (2).JPG"
+   ]
+  },
+  {
+   "texte": "Huit sur dix poussent en France, surtout des Nordmann.",
+   "chiffre": "80 %",
+   "chiffre_mot": "huit",
+   "medias": [
+    "wc:File:Christmas tree Farm near Five Oaks - geograph.org.uk - 4757972.jpg",
+    "wc:File:Stokelodge Christmas tree farm - geograph.org.uk - 6004106.jpg"
+   ]
+  },
+  {
+   "texte": "Un Nordmann met… une douzaine d'années à atteindre sa taille.",
+   "chiffre": "12 ANS",
+   "chiffre_mot": "douzaine",
+   "pause_apres": 0.5,
+   "medias": [
+    "wc:File:Christmas tree farm IA.JPG",
+    "pi:2848179"
+   ]
+  },
+  {
+   "texte": "Soit environ deux euros soixante par année de pousse.",
+   "chiffre": "2,60 €/AN",
+   "chiffre_mot": "deux",
+   "medias": [
+    "pi:17744"
+   ]
+  }
+ ],
+ "quiz": {
+  "choix": [
+   "2 ans",
+   "5 ans",
+   "12 ans"
+  ],
+  "bonne": 2,
+  "revele_plan": 5
+ },
+ "sources": [
+  "Valhor / FranceAgriMer, étude Kantar, dossier de presse décembre 2025 (prix moyen 30,94 €, 4,9 millions vendus en 2024, 80 % cultivés en France, Nordmann 78,2 %) : https://bo.valhor.fr/wp-content/uploads/2025/12/valhor-dp-elysee-sapin-2025-.pdf",
+  "A. Lavissière (Kedge), The Conversation, republié par Terre-net le 24/12/2025 (Nordmann : taille idéale en 12 ans) : https://www.terre-net.fr/economie-agricole/article/892218/pas-de-sapins-de-noel-sans-logistique-au-cordeau"
+ ],
+ "commentaire": "Tu avais dit A, B ou C ? Et toi, sapin naturel ou artificiel ? 👇",
+ "tags": [
+  "sapin de noël",
+  "prix sapin",
+  "nordmann",
+  "noël 2026",
+  "le vrai prix"
+ ],
+ "voix_moteur": "qwen",
+ "carte_accroche": false,
+ "fin": "Abonne-toi : chaque jour, un nouveau vrai prix.",
+ "test": "T8",
+ "medias_fin": [
+  "wc:File:Living room in Winnipeg.jpg"
+ ]
+}
