@@ -452,3 +452,18 @@ Relevé du 07/12 9 h 15 Paris (Statistiques run du 07/12 8 h 14 UTC, réussi ; P
 - **Technique** : la voix n°2 prend ~10 min de calcul par Short. Pour un lot en voix Qwen, lancer le workflow « Shorts voix n°2 (une machine par Short) »
   (`shorts-qwen.yml`, lot + ids) ; un push d'une fiche relance aussi « Shorts verticaux » en série (> 1 h 30) : l'annuler. Wikimedia renvoie des 429 en rafale
   sur les photos geograph.org.uk depuis GitHub : les éviter.
+
+Relevé du 08/12 9 h 15 Paris (Statistiques run du 08/12 8 h 15 UTC, réussi ; Publier : dernier passage 07/12 22 h 59 UTC réussi) :
+**13 abonnés (+0, 21e jour sans abonné)**, **15 208 vues (+386 en 24 h** ; +1 420 sur 7 j ; vues Shorts 90 j 14 363). Heures vidéos longues : 15,5 / 4 000.
+- Meilleur Short d'hier (seul publié le 07/12) : électricité e2 remise −20 % RKIREia0lAA, **26 vues à ~14 h** (départ faible). Plus forte hausse :
+  **e1 « où vont tes 100 € » OMzVTofaFZw 179 → 409 vues à ~39 h** (vague à J+1, comme le beurre). Restés, % regardé et abonnés pas encore remontés
+  pour e1 et e2 (Analytics en retard). Vidéo électricité ekpOSolGdnQ : 5 vues, 211 impressions, 28 % regardé.
+  Beurre mT5YXzhaL9A 1 019 · 30,6 % (plafonne) ; encre DFj_2NLcDcM 14 · 21,4 % (sous 100 vues).
+- **T7-D** (ouverture sans carte jaune), variante B : toujours 1 seul Short valable (beurre 30,6 % contre ≈ 23 % pour A) : **à confirmer**.
+  e1 a passé 100 vues mais son Restés n'est pas encore calculé : à relever demain ; e3 sort ce soir 18 h.
+- **T8** (« Ça augmente » contre « Devine le prix ») : 0 Short en ligne ; gaz 9d0j0U4EDmM (A) sort aujourd'hui 12 h 30 : **à confirmer** (pas commencé).
+  Sapin (B, prévu 13/12) : **aucune fiche dans `bmo-studio-link/publications/`** (seulement `videos/_shorts/lot5/q3-sapin.json`) : non programmé,
+  à faire par la routine Shorts (cette routine ne publie rien de nouveau). Sans lui, B n'aura que 2 Shorts au 13/12.
+- Correction : aucune. Shorts programmés = gaz/mutuelles/péages (A), Navigo/vin (B), électricité e3-e7 (B de T7-D) ; aucune variante n'est encore
+  perdante : aucune inversion d'horaires. Toutes les fiches de `publications/fait/` ont réussi (e2 commentaire passé à « ok » ; les autres
+  « en attente » = normal avant l'heure). Doublons listés par les stats = même identifiant deux fois (bug d'affichage), rien à faire.
