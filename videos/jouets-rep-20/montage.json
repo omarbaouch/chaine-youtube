@@ -1,0 +1,77 @@
+{
+ "titre": "videos/jouets-rep-20",
+ "scenes": [
+  {
+   "id": "p033",
+   "texte": "Une dizaine de secondes plus tard, le moule s'ouvre…",
+   "recherche": [
+    "injection mold opening ejecting plastic parts",
+    "injection molding parts ejected",
+    "plastic parts falling from mold"
+   ]
+  },
+  {
+   "id": "p034",
+   "texte": "et les briques tombent dans un bac, toutes pareilles.",
+   "recherche": [
+    "plastic parts falling into bin conveyor",
+    "injection molded parts conveyor bin",
+    "small plastic pieces falling into container"
+   ]
+  },
+  {
+   "id": "p035",
+   "texte": "Pour qu'elles s'emboîtent toutes, le moule doit être d'une précision folle.",
+   "recherche": [
+    "polished steel mold cavity close up",
+    "injection mould cavity macro",
+    "mirror polished mold insert"
+   ]
+  },
+  {
+   "id": "p037",
+   "texte": "Quatre dixièmes de millimètre, quatre centièmes, ou quatre millièmes ?",
+   "recherche": [
+    "hand holding plastic building brick close up",
+    "colorful plastic toy bricks macro",
+    "plastic bricks pile shallow depth of field"
+   ]
+  },
+  {
+   "id": "p039",
+   "texte": "Déjà en mille neuf cent soixante-trois, la marque moulait à cinq millièmes près.",
+   "recherche": [
+    "toy factory 1960s photograph",
+    "plastic toy injection moulding factory vintage",
+    "toy factory workers 1960s assembly line"
+   ]
+  },
+  {
+   "id": "p043",
+   "texte": "On la coud à l'envers… puis on la retourne, comme une chaussette.",
+   "recherche": [
+    "sewing stuffed toy turning inside out hands",
+    "handmade plush toy sewing pieces close up",
+    "teddy bear sewing pattern pieces hands"
+   ]
+  },
+  {
+   "id": "p044",
+   "texte": "On la rembourre, petit à petit.",
+   "recherche": [
+    "stuffing teddy bear with polyester fiber",
+    "hands filling plush toy with stuffing",
+    "teddy bear workshop stuffing machine"
+   ]
+  },
+  {
+   "id": "p049",
+   "texte": "En boutique, entre quinze et vingt-cinq euros.",
+   "recherche": [
+    "teddy bears on toy store shelf",
+    "plush toys display shop shelves price tags",
+    "stuffed animals shelf supermarket"
+   ]
+  }
+ ]
+}
