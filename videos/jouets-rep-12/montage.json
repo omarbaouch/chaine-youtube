@@ -1,0 +1,77 @@
+{
+ "titre": "jouets-rep-12",
+ "scenes": [
+  {
+   "id": "p089",
+   "texte": "Pas n'importe lesquels : des jouets ciblés, parmi les plus à risque.",
+   "recherche": [
+    "pulling small part toy test",
+    "toy safety test",
+    "testing toy durability"
+   ]
+  },
+  {
+   "id": "p090",
+   "texte": "Combien étaient dangereux ? Un sur dix, deux sur dix, ou quatre sur dix ?",
+   "recherche": [
+    "laboratory blurred",
+    "lab equipment blurred",
+    "testing lab interior"
+   ]
+  },
+  {
+   "id": "p091",
+   "texte": "Quatre sur dix. Dangereux.",
+   "recherche": [
+    "broken cheap toy",
+    "plastic toy pieces broken",
+    "toy parts on white table"
+   ]
+  },
+  {
+   "id": "p092",
+   "texte": "Partout en Europe, l'an dernier, les alertes ont battu leur record.",
+   "recherche": [
+    "warning sign product",
+    "product recall warning",
+    "danger label close up"
+   ]
+  },
+  {
+   "id": "p093",
+   "texte": "Aux Pays-Bas, les contrôleurs ont trouvé des petites pièces qui se détachent…",
+   "recherche": [
+    "small toy parts detaching",
+    "choking hazard small parts",
+    "tiny plastic pieces in hand"
+   ]
+  },
+  {
+   "id": "p094",
+   "texte": "et des aimants trop puissants.",
+   "recherche": [
+    "magnetic balls macro",
+    "neodymium magnets close up",
+    "magnet balls toy"
+   ]
+  },
+  {
+   "id": "p095",
+   "texte": "En Nouvelle-Zélande, un garçon de treize ans en a avalé près de cent.",
+   "recherche": [
+    "handful magnetic balls",
+    "magnets in hand",
+    "small magnets palm"
+   ]
+  },
+  {
+   "id": "p096",
+   "texte": "Il a fallu l'opérer. Huit jours d'hôpital.",
+   "recherche": [
+    "hospital corridor",
+    "hospital hallway stretcher",
+    "operating room lamp"
+   ]
+  }
+ ]
+}

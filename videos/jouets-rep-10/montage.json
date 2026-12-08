@@ -1,0 +1,77 @@
+{
+ "titre": "jouets-rep-10",
+ "scenes": [
+  {
+   "id": "p073",
+   "texte": "Sur sa ligne, trente-six femmes. Elle est l'une d'elles.",
+   "recherche": [
+    "assembly line women workers wide",
+    "factory line workers row",
+    "production line female workers"
+   ]
+  },
+  {
+   "id": "p074",
+   "texte": "En fin d'été, jusqu'à deux mille quatre cents poupées par jour.",
+   "recherche": [
+    "dolls conveyor belt",
+    "dolls production line",
+    "many dolls factory"
+   ]
+  },
+  {
+   "id": "p075",
+   "texte": "Pour suivre, les heures supplémentaires s'empilent.",
+   "recherche": [
+    "factory wall clock time lapse",
+    "clock hands spinning",
+    "clock factory wall"
+   ]
+  },
+  {
+   "id": "p076",
+   "texte": "La loi chinoise en autorise trente-six par mois.",
+   "recherche": [
+    "law book pages",
+    "legal document close up",
+    "reading law text"
+   ]
+  },
+  {
+   "id": "p077",
+   "texte": "Sur cette ligne, jusqu'à combien ? Cinquante, cent, ou cent soixante-quinze heures ?",
+   "recherche": [
+    "doll factory blurred",
+    "assembly line blurred",
+    "factory hall blurred"
+   ]
+  },
+  {
+   "id": "p078",
+   "texte": "Cent soixante-quinze. Presque cinq fois la limite.",
+   "recherche": [
+    "worker night shift factory",
+    "tired factory worker night",
+    "night shift assembly line"
+   ]
+  },
+  {
+   "id": "p079",
+   "texte": "Son salaire horaire est légal. Ses heures, elles, ne le sont pas.",
+   "recherche": [
+    "payslip close up",
+    "salary slip paper",
+    "pay stub document"
+   ]
+  },
+  {
+   "id": "p080",
+   "texte": "Et en août, un seul jour de repos.",
+   "recherche": [
+    "august calendar page",
+    "calendar circled day",
+    "wall calendar close up"
+   ]
+  }
+ ]
+}

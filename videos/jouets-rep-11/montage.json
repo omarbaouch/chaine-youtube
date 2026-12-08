@@ -1,0 +1,77 @@
+{
+ "titre": "jouets-rep-11",
+ "scenes": [
+  {
+   "id": "p081",
+   "texte": "Le mois où, chez nous, beaucoup partent en vacances.",
+   "recherche": [
+    "french beach summer",
+    "packing car trunk holiday",
+    "summer holiday beach crowd"
+   ]
+  },
+  {
+   "id": "p082",
+   "texte": "Après le rapport, l'organisme qui délivre le label a ouvert une enquête.",
+   "recherche": [
+    "newspaper headline close up",
+    "reading newspaper",
+    "printed newspaper pages"
+   ]
+  },
+  {
+   "id": "p083",
+   "texte": "Disney renvoie au programme éthique du secteur. Mattel dit ne plus produire là-bas.",
+   "recherche": [
+    "doll aisle department store",
+    "toy store dolls shelf",
+    "dolls display shop"
+   ]
+  },
+  {
+   "id": "p084",
+   "texte": "Ce qu'elle touchait par poupée, tu le sauras à la fin.",
+   "recherche": [
+    "doll box closeup store",
+    "toy doll packaging",
+    "toy aisle dolls"
+   ]
+  },
+  {
+   "id": "p085",
+   "texte": "Parce que le jouet à trois euros, lui, peut faire peur.",
+   "recherche": [
+    "opened parcel on sofa",
+    "plastic package opened",
+    "small toy from parcel"
+   ]
+  },
+  {
+   "id": "p086",
+   "texte": "Fin novembre, la D G C C R F a publié son bilan.",
+   "recherche": [
+    "laboratory testing toys",
+    "lab technician testing product",
+    "quality control laboratory"
+   ]
+  },
+  {
+   "id": "p087",
+   "texte": "Ses enquêteurs ont prélevé trois cent trente-deux jouets vendus sur des plateformes.",
+   "recherche": [
+    "parcels pile",
+    "online order boxes",
+    "stack of delivery parcels"
+   ]
+  },
+  {
+   "id": "p088",
+   "texte": "Et ils les ont envoyés au laboratoire.",
+   "recherche": [
+    "lab technician testing toy",
+    "laboratory product testing",
+    "scientist examining plastic toy"
+   ]
+  }
+ ]
+}
