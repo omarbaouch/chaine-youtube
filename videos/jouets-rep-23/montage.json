@@ -1,0 +1,77 @@
+{
+ "titre": "videos/jouets-rep-23",
+ "scenes": [
+  {
+   "id": "p100",
+   "texte": "Le ministre du Commerce, Serge Papin, le dit lui-même : tournez-vous vers les commerces physiques.",
+   "recherche": [
+    "toy shop window display street",
+    "toy store storefront France",
+    "magasin de jouets vitrine"
+   ]
+  },
+  {
+   "id": "p101",
+   "texte": "Voilà pourquoi le jouet à trois euros peut te coûter le plus cher.",
+   "recherche": [
+    "small cheap plastic toy in hand",
+    "hand holding tiny toy figure",
+    "adult hand holding small toy"
+   ]
+  },
+  {
+   "id": "p105",
+   "texte": "Et depuis novembre, deux euros de frais en plus.",
+   "recherche": [
+    "parcel customs label close up",
+    "small package from China parcel",
+    "customs officer checking parcel France"
+   ]
+  },
+  {
+   "id": "p109",
+   "texte": "Libre à elle, ensuite, de les glisser dans ton prix.",
+   "recherche": [
+    "price tag label changing close up store shelf",
+    "finger tapping checkout button online shopping cart smartphone",
+    "hand clicking add to cart laptop close up"
+   ]
+  },
+  {
+   "id": "p110",
+   "texte": "Et l'an dernier, des centaines de millions d'articles sont arrivés comme ça en France.",
+   "recherche": [
+    "parcel sorting center mountain of packages",
+    "warehouse pile of cardboard parcels",
+    "post office sorting hub packages conveyor"
+   ]
+  },
+  {
+   "id": "p120",
+   "texte": "D'après un reportage de la B B C, et des rapports d'O N G.",
+   "recherche": [
+    "capture BBC article 14/10/2026 toy factory (à faire par le studio)",
+    "capture rapport China Labor Watch toy factory",
+    "capture rapport Solidar Suisse jouets"
+   ]
+  },
+  {
+   "id": "p129",
+   "texte": "Mais dans ces cinq euros, il y a aussi des mains.",
+   "recherche": [
+    "factory worker hands assembling plastic toy close up",
+    "assembly line hands putting together doll parts",
+    "hands sewing plush toy factory close up"
+   ]
+  },
+  {
+   "id": "p136",
+   "texte": "Avant d'offrir, cherche le C E et l'âge sur la boîte.",
+   "recherche": [
+    "CE marking on toy packaging close up",
+    "hands turning toy box reading label",
+    "age warning label 0-3 toy box"
+   ]
+  }
+ ]
+}
