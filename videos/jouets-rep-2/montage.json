@@ -1,0 +1,77 @@
+{
+ "titre": "jouets-rep-2",
+ "scenes": [
+  {
+   "id": "p009",
+   "texte": "Dans le sud de la Chine,",
+   "recherche": [
+    "chinese industrial town street",
+    "workers bicycles china factory",
+    "china factory town morning"
+   ]
+  },
+  {
+   "id": "p010",
+   "texte": "une femme se fait embaucher",
+   "recherche": [
+    "woman walking into factory gate",
+    "female worker entering factory morning",
+    "workers arriving factory gate"
+   ]
+  },
+  {
+   "id": "p011",
+   "texte": "dans une usine de jouets.",
+   "recherche": [
+    "doll factory assembly hands",
+    "doll heads factory",
+    "dolls on conveyor belt factory"
+   ]
+  },
+  {
+   "id": "p012",
+   "texte": "Mais elle n'est pas là pour le salaire.",
+   "recherche": [
+    "factory worker hands close up",
+    "woman hands assembly line",
+    "hands assembling small parts factory"
+   ]
+  },
+  {
+   "id": "p013",
+   "texte": "C'est une enquêtrice.",
+   "recherche": [
+    "woman worker back view factory",
+    "female factory worker walking line",
+    "assembly line worker from behind"
+   ]
+  },
+  {
+   "id": "p014",
+   "texte": "Elle va y rester un mois.",
+   "recherche": [
+    "calendar pages turning",
+    "desk calendar close up",
+    "dolls assembly line moving"
+   ]
+  },
+  {
+   "id": "p015",
+   "texte": "À la fin, je te dirai",
+   "recherche": [
+    "doll box toy store shelf",
+    "dolls in boxes store aisle",
+    "toy shop doll display"
+   ]
+  },
+  {
+   "id": "p016",
+   "texte": "ce qu'elle touchait, pour chaque poupée.",
+   "recherche": [
+    "price tag toy box close up",
+    "toy price label",
+    "doll box price sticker"
+   ]
+  }
+ ]
+}

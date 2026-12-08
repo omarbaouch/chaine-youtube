@@ -1,0 +1,77 @@
+{
+ "titre": "jouets-rep-1",
+ "scenes": [
+  {
+   "id": "p001",
+   "texte": "Ce jouet, sous ton sapin, coûte trente euros.",
+   "recherche": [
+    "hand placing teddy bear under christmas tree",
+    "teddy bear christmas tree lights",
+    "christmas presents under tree close up"
+   ]
+  },
+  {
+   "id": "p002",
+   "texte": "Mais l'usine qui l'a fabriqué, elle touche combien ?",
+   "recherche": [
+    "toy factory assembly line workers",
+    "toy factory production line china",
+    "workers assembling toys factory"
+   ]
+  },
+  {
+   "id": "p003",
+   "texte": "Dix euros, cinq euros, ou cinquante centimes ?",
+   "recherche": [
+    "teddy bear close up christmas bokeh",
+    "plush toy face close up",
+    "soft toy gift ribbon close up"
+   ]
+  },
+  {
+   "id": "p004",
+   "texte": "Et le jouet à trois euros,",
+   "recherche": [
+    "scrolling shopping app phone close up",
+    "online shopping smartphone toys",
+    "phone shopping app scroll"
+   ]
+  },
+  {
+   "id": "p005",
+   "texte": "commandé sur une appli…",
+   "recherche": [
+    "plastic parcel bag doorstep",
+    "delivery package at front door",
+    "parcel on doormat"
+   ]
+  },
+  {
+   "id": "p006",
+   "texte": "pourquoi c'est peut-être lui",
+   "recherche": [
+    "cheap plastic toy unboxing",
+    "plastic toy unboxing table",
+    "small cheap toy close up"
+   ]
+  },
+  {
+   "id": "p007",
+   "texte": "qui te coûte le plus cher ?",
+   "recherche": [
+    "cheap plastic toy small parts table",
+    "small plastic toy pieces close up",
+    "tiny plastic parts macro"
+   ]
+  },
+  {
+   "id": "p008",
+   "texte": "Été deux mille dix-huit.",
+   "recherche": [
+    "china factory district aerial",
+    "guangdong industrial zone aerial",
+    "chinese factory buildings aerial"
+   ]
+  }
+ ]
+}

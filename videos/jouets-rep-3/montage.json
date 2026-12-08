@@ -1,0 +1,77 @@
+{
+ "titre": "jouets-rep-3",
+ "scenes": [
+  {
+   "id": "p017",
+   "texte": "Avant ça, retourne un jouet et lis l'étiquette.",
+   "recherche": [
+    "hands turning toy box",
+    "reading label toy packaging",
+    "back of toy box close up"
+   ]
+  },
+  {
+   "id": "p018",
+   "texte": "Sur dix jouets qui arrivent en Europe…",
+   "recherche": [
+    "container port aerial",
+    "container terminal cranes",
+    "shipping containers stacked"
+   ]
+  },
+  {
+   "id": "p019",
+   "texte": "combien viennent de Chine ? Cinq, huit, ou neuf ?",
+   "recherche": [
+    "container ship entering port",
+    "cargo ship aerial sea",
+    "container ship close"
+   ]
+  },
+  {
+   "id": "p020",
+   "texte": "Huit. Huit sur dix, en valeur, selon Eurostat.",
+   "recherche": [
+    "crane unloading container port",
+    "container terminal crane",
+    "port cargo unloading"
+   ]
+  },
+  {
+   "id": "p021",
+   "texte": "Des peluches, des poupées, des petites voitures, par conteneurs entiers.",
+   "recherche": [
+    "pile of plush toys factory",
+    "toy cars production line",
+    "boxes of toys warehouse"
+   ]
+  },
+  {
+   "id": "p022",
+   "texte": "Et parmi eux, il y a peut-être ceux de ton sapin.",
+   "recherche": [
+    "christmas tree living room gifts",
+    "decorated christmas tree presents",
+    "christmas tree home wide"
+   ]
+  },
+  {
+   "id": "p023",
+   "texte": "Ce n'est pas nouveau : en deux mille onze, une ONG suisse disait déjà pareil.",
+   "recherche": [
+    "old report document",
+    "archive document pages",
+    "printed brochure close up"
+   ]
+  },
+  {
+   "id": "p024",
+   "texte": "Tu te dis : la petite brique danoise, elle, est faite au Danemark.",
+   "recherche": [
+    "colorful plastic toy bricks pile",
+    "building blocks close up",
+    "toy bricks child hands"
+   ]
+  }
+ ]
+}
