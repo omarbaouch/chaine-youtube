@@ -1,0 +1,18 @@
+[
+ {"nom": "cap01_berne_jouets_2011.png", "url": "https://www.humanrights.ch/cms/upload/pdf/150603_Jouets_made-china.pdf", "page": 1},
+ {"nom": "cap02_lego_usines.png", "url": "https://www.lego.com/ms-my/aboutus/news/2025/april/from-production-to-play", "texte": "factories"},
+ {"nom": "cap03_lego_vietnam.png", "url": "https://www.lego.com/aboutus/news/2025/april/the-lego-group-opens-new-state-of-the-art-factory-in-Vietnam", "texte": "Vietnam"},
+ {"nom": "cap04_clw_labubu.png", "url": "https://chinalaborwatch.org/labubu-unboxed-the-labor-behind-the-global-toy-phenomenon/", "texte": "Labubu"},
+ {"nom": "cap05_clw_rapport_p1.png", "url": "https://chinalaborwatch.org/wp-content/uploads/2026/01/Labubu-Report-Jan13.pdf", "page": 1},
+ {"nom": "cap06_popmart_reponse.png", "url": "https://caliber.az/en/post/labubu-toy-supplier-accused-of-exploiting-workers-in-china-rights-group-says", "texte": "Pop Mart"},
+ {"nom": "cap07_solidar_fairtoys_2018.png", "url": "https://solidar.ch/wp-content/uploads/2021/04/Rapport-Fair-Toys-2018.pdf", "page": 1},
+ {"nom": "cap08_guardian_ariel.png", "url": "https://www.irishtimes.com/culture/revealed-disney-s-35-ariel-doll-earns-a-chinese-worker-1c-1.3722620", "texte": "1c"},
+ {"nom": "cap09_clubic_dgccrf.png", "url": "https://clubic.com//actualite-641323-des-jouets-en-ligne-ont-ete-juges-dangereux-par-la-dgccrf.html", "texte": "332"},
+ {"nom": "cap10_safetygate_2025.png", "url": "https://commission.europa.eu/news-and-media/news/increased-action-against-dangerous-products-eu-2025-2026-03-09_fr", "texte": "Safety Gate"},
+ {"nom": "cap11_temu_amende.png", "url": "https://fr.euronews.com/2026/05/28/lue-inflige-200-m-a-temu-pour-jouets-dangereux-et-chargeurs-defectueux", "texte": "jouets"},
+ {"nom": "cap12_douane_petits_colis.png", "url": "https://www.douane.gouv.fr/petits-colis-ce-qui-change-pour-vos-achats-en-ligne", "texte": "3 €"},
+ {"nom": "cap13_bbc_toy.png", "url": "https://www.ghanamma.com/?p=192904", "texte": "toy"},
+ {"nom": "cap14_rappelconso.png", "url": "https://rappel.conso.gouv.fr/categorie/1", "texte": "Jouets"},
+ {"nom": "cap15_clubic_papin.png", "url": "https://clubic.com//actualite-641323-des-jouets-en-ligne-ont-ete-juges-dangereux-par-la-dgccrf.html", "texte": "commerces physiques"},
+ {"nom": "cap16_nvwa.png", "url": "https://nltimes.nl/2026/11/17/consumer-watchdog-finds-safety-violations-19-30-toys-temu-shein-others", "texte": "19"}
+]
