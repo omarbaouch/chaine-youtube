@@ -1,0 +1,77 @@
+{
+ "titre": "jouets-rep-14",
+ "scenes": [
+  {
+   "id": "p105",
+   "texte": "Et depuis novembre, deux euros de frais en plus.",
+   "recherche": [
+    "customs documents",
+    "parcel customs label",
+    "shipping label close up"
+   ]
+  },
+  {
+   "id": "p106",
+   "texte": "Ton jouet à trois euros déclenche donc cinq euros de taxes et de frais.",
+   "recherche": [
+    "parcel blurred background",
+    "package close up blur",
+    "delivery box blur"
+   ]
+  },
+  {
+   "id": "p107",
+   "texte": "Plus que le jouet lui-même.",
+   "recherche": [
+    "small toy next to euro coins",
+    "euro coins table",
+    "toy and coins"
+   ]
+  },
+  {
+   "id": "p108",
+   "texte": "Rassure-toi, la douane ne te les demande pas : c'est la plateforme ou le vendeur qui paie.",
+   "recherche": [
+    "logistics warehouse parcels",
+    "warehouse workers packages",
+    "parcel cart warehouse"
+   ]
+  },
+  {
+   "id": "p109",
+   "texte": "Libre à elle, ensuite, de les glisser dans ton prix.",
+   "recherche": [
+    "price tag close up",
+    "finger tapping phone checkout",
+    "online payment phone"
+   ]
+  },
+  {
+   "id": "p110",
+   "texte": "Et l'an dernier, des centaines de millions d'articles sont arrivés comme ça en France.",
+   "recherche": [
+    "huge pile of parcels",
+    "warehouse full of packages",
+    "mountain of boxes"
+   ]
+  },
+  {
+   "id": "p111",
+   "texte": "Maintenant, le même jouet arrive en conteneur, chez un grossiste.",
+   "recherche": [
+    "unloading shipping container",
+    "container pallets warehouse",
+    "forklift container boxes"
+   ]
+  },
+  {
+   "id": "p112",
+   "texte": "Combien de droits de douane ? Zéro, cinq, ou douze pour cent ?",
+   "recherche": [
+    "container blurred",
+    "shipping container interior",
+    "container doors open"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "titre": "jouets-rep-15",
+ "scenes": [
+  {
+   "id": "p113",
+   "texte": "Zéro. Pour la plupart des jouets, c'est zéro pour cent.",
+   "recherche": [
+    "toy boxes pallets",
+    "cardboard boxes warehouse",
+    "stacked boxes pallet"
+   ]
+  },
+  {
+   "id": "p114",
+   "texte": "Seul dans un sachet : cinq euros. Avec des milliers d'autres dans un conteneur : rien.",
+   "recherche": [
+    "single parcel conveyor",
+    "container ship loaded aerial",
+    "one package on belt"
+   ]
+  },
+  {
+   "id": "p115",
+   "texte": "En douane aussi, voyager en groupe coûte moins cher.",
+   "recherche": [
+    "container ship sea aerial",
+    "cargo ship ocean",
+    "container vessel sailing"
+   ]
+  },
+  {
+   "id": "p116",
+   "texte": "Bon. Tu as tous les morceaux.",
+   "recherche": [
+    "hands putting puzzle pieces",
+    "jigsaw puzzle pieces table",
+    "completing puzzle close up"
+   ]
+  },
+  {
+   "id": "p117",
+   "texte": "Maintenant, la barre entière.",
+   "recherche": [
+    "teddy bear under christmas tree",
+    "plush toy gifts tree",
+    "christmas tree presents toy"
+   ]
+  },
+  {
+   "id": "p118",
+   "texte": "Retour à ton jouet à trente euros.",
+   "recherche": [
+    "teddy bear blur",
+    "plush toy bokeh",
+    "christmas toy blurred"
+   ]
+  },
+  {
+   "id": "p119",
+   "texte": "Voilà où partent tes trente euros, en ordres de grandeur.",
+   "recherche": [
+    "christmas teddy bear background",
+    "soft toy blurred lights",
+    "gift toy background"
+   ]
+  },
+  {
+   "id": "p120",
+   "texte": "D'après un reportage de la B B C, et des rapports d'O N G.",
+   "recherche": [
+    "reading documents desk",
+    "report pages close up",
+    "newspaper and reports"
+   ]
+  }
+ ]
+}

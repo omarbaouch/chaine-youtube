@@ -1,0 +1,77 @@
+{
+ "titre": "jouets-rep-13",
+ "scenes": [
+  {
+   "id": "p097",
+   "texte": "Si un enfant avale un aimant : appelle tout de suite un centre antipoison. En urgence, le quinze.",
+   "recherche": [
+    "dialing phone emergency",
+    "hand dialing smartphone",
+    "calling on mobile phone"
+   ]
+  },
+  {
+   "id": "p098",
+   "texte": "En mai, la Commission européenne a sanctionné Temu. En cause, notamment : des jouets pour bébés.",
+   "recherche": [
+    "baby toy close up",
+    "baby rattle toy",
+    "infant toy plastic"
+   ]
+  },
+  {
+   "id": "p099",
+   "texte": "Et sur la photo du produit, rien de tout ça ne se voit.",
+   "recherche": [
+    "scrolling phone product photos",
+    "online shopping phone scroll",
+    "smartphone shopping app"
+   ]
+  },
+  {
+   "id": "p100",
+   "texte": "Le ministre du Commerce, Serge Papin, le dit lui-même : tournez-vous vers les commerces physiques.",
+   "recherche": [
+    "toy shop window street",
+    "toy store storefront",
+    "shop window toys christmas"
+   ]
+  },
+  {
+   "id": "p101",
+   "texte": "Voilà pourquoi le jouet à trois euros peut te coûter le plus cher.",
+   "recherche": [
+    "cheap toy in hand",
+    "small plastic toy hand",
+    "holding plastic toy"
+   ]
+  },
+  {
+   "id": "p102",
+   "texte": "Et aujourd'hui, il déclenche des taxes… plus chères que lui.",
+   "recherche": [
+    "parcels conveyor sorting",
+    "parcel sorting center",
+    "packages on conveyor"
+   ]
+  },
+  {
+   "id": "p103",
+   "texte": "Chaque petit colis venu de hors d'Europe paie désormais trois euros de douane.",
+   "recherche": [
+    "parcel sorting warehouse",
+    "logistics center parcels",
+    "mail sorting facility"
+   ]
+  },
+  {
+   "id": "p104",
+   "texte": "Par type d'article, depuis le premier juillet.",
+   "recherche": [
+    "scanning parcel barcode",
+    "customs parcel check",
+    "worker scanning package"
+   ]
+  }
+ ]
+}
