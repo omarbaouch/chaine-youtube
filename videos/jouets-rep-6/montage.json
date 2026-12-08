@@ -1,0 +1,77 @@
+{
+ "titre": "jouets-rep-6",
+ "scenes": [
+  {
+   "id": "p041",
+   "texte": "Mais une peluche, elle, passe entre des mains.",
+   "recherche": [
+    "sewing plush fabric machine",
+    "industrial sewing machine hands",
+    "seamstress sewing fur fabric"
+   ]
+  },
+  {
+   "id": "p042",
+   "texte": "On découpe le tissu au gabarit, dans le sens du poil.",
+   "recherche": [
+    "cutting fabric pattern table",
+    "cutting plush fabric scissors",
+    "fabric pattern cutting workshop"
+   ]
+  },
+  {
+   "id": "p043",
+   "texte": "On la coud à l'envers… puis on la retourne, comme une chaussette.",
+   "recherche": [
+    "turning sewn fabric inside out",
+    "sewing stuffed toy hands",
+    "handmade plush toy sewing"
+   ]
+  },
+  {
+   "id": "p044",
+   "texte": "On la rembourre, petit à petit.",
+   "recherche": [
+    "stuffing teddy bear",
+    "filling plush toy stuffing",
+    "teddy bear stuffing hands"
+   ]
+  },
+  {
+   "id": "p045",
+   "texte": "Les yeux sont cousus, et noués derrière la tête.",
+   "recherche": [
+    "teddy bear eyes sewing",
+    "needle sewing toy eye",
+    "plush toy face sewing close up"
+   ]
+  },
+  {
+   "id": "p046",
+   "texte": "Et le nez est brodé à la main.",
+   "recherche": [
+    "embroidering teddy bear nose",
+    "hand embroidery thread close up",
+    "teddy bear nose stitching"
+   ]
+  },
+  {
+   "id": "p047",
+   "texte": "Imagine ces gestes, dans une usine de quatre mille cinq cents personnes.",
+   "recherche": [
+    "rows of sewing machines factory",
+    "large garment factory workers",
+    "textile factory hall"
+   ]
+  },
+  {
+   "id": "p048",
+   "texte": "Celle d'une peluche que tout le monde s'arrache : Labubu.",
+   "recherche": [
+    "pile of plush toys",
+    "stuffed toys heap",
+    "plush toys factory pile"
+   ]
+  }
+ ]
+}

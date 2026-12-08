@@ -1,0 +1,77 @@
+{
+ "titre": "jouets-rep-5",
+ "scenes": [
+  {
+   "id": "p033",
+   "texte": "Une dizaine de secondes plus tard, le moule s'ouvre…",
+   "recherche": [
+    "injection mold opening parts",
+    "plastic parts ejected mold",
+    "mold open close up"
+   ]
+  },
+  {
+   "id": "p034",
+   "texte": "et les briques tombent dans un bac, toutes pareilles.",
+   "recherche": [
+    "plastic parts falling into bin",
+    "injection molded parts conveyor",
+    "plastic pieces dropping box"
+   ]
+  },
+  {
+   "id": "p035",
+   "texte": "Pour qu'elles s'emboîtent toutes, le moule doit être d'une précision folle.",
+   "recherche": [
+    "steel mold cavity macro",
+    "precision mould close up",
+    "polished metal mold detail"
+   ]
+  },
+  {
+   "id": "p036",
+   "texte": "Devine : à combien près ?",
+   "recherche": [
+    "precision machining close up",
+    "cnc milling steel mold",
+    "micrometer measuring metal"
+   ]
+  },
+  {
+   "id": "p037",
+   "texte": "Quatre dixièmes de millimètre, quatre centièmes, ou quatre millièmes ?",
+   "recherche": [
+    "hand holding toy brick close up",
+    "plastic brick macro",
+    "fingers holding small plastic block"
+   ]
+  },
+  {
+   "id": "p038",
+   "texte": "Quatre millièmes. Moins que l'épaisseur d'un cheveu.",
+   "recherche": [
+    "human hair macro",
+    "single hair strand close up",
+    "hair under microscope"
+   ]
+  },
+  {
+   "id": "p039",
+   "texte": "Déjà en mille neuf cent soixante-trois, la marque moulait à cinq millièmes près.",
+   "recherche": [
+    "1960s toy factory",
+    "vintage plastic factory workers",
+    "old factory black and white"
+   ]
+  },
+  {
+   "id": "p040",
+   "texte": "(silence 2 s : la voix se tait, on regarde)",
+   "recherche": [
+    "robotic arm factory boxes",
+    "automated factory robot",
+    "robot carrying bin factory"
+   ]
+  }
+ ]
+}

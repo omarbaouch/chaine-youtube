@@ -1,0 +1,77 @@
+{
+ "titre": "jouets-rep-4",
+ "scenes": [
+  {
+   "id": "p025",
+   "texte": "Pas tout à fait. Lego a six usines dans le monde.",
+   "recherche": [
+    "injection molding factory interior",
+    "modern toy factory interior",
+    "plastic factory production hall"
+   ]
+  },
+  {
+   "id": "p026",
+   "texte": "Dont une en Chine. Et une autre, ouverte l'an dernier, au Vietnam.",
+   "recherche": [
+    "modern factory aerial",
+    "large industrial building aerial",
+    "vietnam industrial park aerial"
+   ]
+  },
+  {
+   "id": "p027",
+   "texte": "Et à l'intérieur, attends de voir la machine.",
+   "recherche": [
+    "plastic injection molding machine factory",
+    "injection molding machine working",
+    "industrial plastic machine"
+   ]
+  },
+  {
+   "id": "p028",
+   "texte": "Au départ, il n'y a que ça : des granulés de plastique.",
+   "recherche": [
+    "plastic pellets close up",
+    "plastic granules pouring",
+    "abs pellets macro"
+   ]
+  },
+  {
+   "id": "p029",
+   "texte": "Ce plastique a un nom : l'A B S.",
+   "recherche": [
+    "hand holding plastic pellets",
+    "colorful plastic granules hand",
+    "plastic resin pellets palm"
+   ]
+  },
+  {
+   "id": "p030",
+   "texte": "Ils glissent dans une machine, et fondent à deux cent trente degrés.",
+   "recherche": [
+    "injection molding machine hopper",
+    "pellets feeding injection machine",
+    "plastic extruder barrel"
+   ]
+  },
+  {
+   "id": "p031",
+   "texte": "Une presse pousse le plastique fondu dans un moule en acier.",
+   "recherche": [
+    "injection molding machine closing",
+    "plastic injection press close up",
+    "mold clamping machine"
+   ]
+  },
+  {
+   "id": "p032",
+   "texte": "Sous des centaines de tonnes de pression.",
+   "recherche": [
+    "steel mold close up machine",
+    "injection mold clamp",
+    "metal mould factory"
+   ]
+  }
+ ]
+}
