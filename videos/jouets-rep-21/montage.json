@@ -1,0 +1,77 @@
+{
+ "titre": "videos/jouets-rep-21",
+ "scenes": [
+  {
+   "id": "p050",
+   "texte": "Une ONG, China Labor Watch, a enquêté dans une usine qui la fabrique.",
+   "recherche": [
+    "report cover document on desk",
+    "printed report pages close up",
+    "NGO investigation report paper"
+   ]
+  },
+  {
+   "id": "p052",
+   "texte": "Combien de jouets sortent de cette usine, chaque jour ?",
+   "recherche": [
+    "plush toys on conveyor belt factory",
+    "stuffed toys production line",
+    "toy factory conveyor belt"
+   ]
+  },
+  {
+   "id": "p056",
+   "texte": "Avec une réunion… qui n'est pas payée.",
+   "recherche": [
+    "factory workers morning meeting line up",
+    "workers standing briefing factory floor",
+    "employees gathered meeting warehouse"
+   ]
+  },
+  {
+   "id": "p066",
+   "texte": "Pop Mart, la marque, dit prendre très au sérieux le bien-être des ouvriers, et enquêter.",
+   "recherche": [
+    "newspaper headline close up",
+    "reading news article on smartphone",
+    "printed newspaper page macro"
+   ]
+  },
+  {
+   "id": "p068",
+   "texte": "Et notre enquêtrice, sept ans plus tôt ?",
+   "recherche": [
+    "doll factory assembly line workers",
+    "dolls production line factory",
+    "worker back view doll factory"
+   ]
+  },
+  {
+   "id": "p070",
+   "texte": "Dont la poupée Ariel, vendue trente-cinq euros.",
+   "recherche": [
+    "mermaid doll in box toy store",
+    "fashion doll box on shelf",
+    "doll packaging toy shop shelf"
+   ]
+  },
+  {
+   "id": "p071",
+   "texte": "Et l'usine affiche un label : certifiée éthique.",
+   "recherche": [
+    "factory gate entrance china",
+    "garment factory building exterior asia",
+    "industrial factory facade sign"
+   ]
+  },
+  {
+   "id": "p074",
+   "texte": "En fin d'été, jusqu'à deux mille quatre cents poupées par jour.",
+   "recherche": [
+    "doll factory production line",
+    "dolls on conveyor belt factory",
+    "toy factory assembly line workers"
+   ]
+  }
+ ]
+}
