@@ -1,0 +1,77 @@
+{
+ "titre": "videos/jouets-rep-19",
+ "scenes": [
+  {
+   "id": "p011",
+   "texte": "dans une usine de jouets.",
+   "recherche": [
+    "doll factory assembly line workers",
+    "toy factory workers assembling plush toys",
+    "doll heads in a bin factory"
+   ]
+  },
+  {
+   "id": "p017",
+   "texte": "Avant ça, retourne un jouet et lis l'étiquette.",
+   "recherche": [
+    "hands turning toy box reading label",
+    "made in china label on toy box close up",
+    "hands holding toy package looking at back"
+   ]
+  },
+  {
+   "id": "p023",
+   "texte": "Ce n'est pas nouveau : en deux mille onze, une ONG suisse disait déjà pareil.",
+   "recherche": [
+    "Public Eye toys report 2011 cover",
+    "Berne Declaration toy campaign",
+    "stack of NGO report documents on desk"
+   ]
+  },
+  {
+   "id": "p025",
+   "texte": "Pas tout à fait. Lego a six usines dans le monde.",
+   "recherche": [
+    "toy brick factory injection molding hall",
+    "plastic toy factory interior machines",
+    "capture page From Production to Play (document officiel)"
+   ]
+  },
+  {
+   "id": "p026",
+   "texte": "Dont une en Chine. Et une autre, ouverte l'an dernier, au Vietnam.",
+   "recherche": [
+    "Vietnam industrial park aerial",
+    "Binh Duong factory aerial view",
+    "China industrial zone factory roofs aerial"
+   ]
+  },
+  {
+   "id": "p027",
+   "texte": "Et à l'intérieur, attends de voir la machine.",
+   "recherche": [
+    "injection molding machine running",
+    "plastic injection moulding machine factory",
+    "injection molding machine wide shot"
+   ]
+  },
+  {
+   "id": "p030",
+   "texte": "Ils glissent dans une machine, et fondent à deux cent trente degrés.",
+   "recherche": [
+    "plastic pellets hopper injection molding machine",
+    "plastic granules falling into hopper",
+    "injection molding hopper close up"
+   ]
+  },
+  {
+   "id": "p032",
+   "texte": "Sous des centaines de tonnes de pression.",
+   "recherche": [
+    "injection mold closing close up",
+    "injection molding mould clamping",
+    "steel mold halves closing machine"
+   ]
+  }
+ ]
+}
