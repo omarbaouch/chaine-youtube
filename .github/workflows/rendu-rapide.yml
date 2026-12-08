@@ -72,6 +72,15 @@ jobs:
             public/ep/${{ steps.quoi.outputs.episode }}/credits.txt
           key: rushes-${{ steps.quoi.outputs.episode }}-${{ github.run_id }}
           restore-keys: rushes-${{ steps.quoi.outputs.episode }}-
+      - name: Voix n°2 (Release voix-<slug>)
+        if: steps.quoi.outputs.episode != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ep="${{ steps.quoi.outputs.episode }}"
+          if node -e "process.exit(require('./episodes/$ep/montage.json').voix?.moteur==='qwen'?0:1)"; then
+            mkdir -p .cache/voix-qwen && gh release download "voix-$ep" -D .cache/voix-qwen --clobber && ls .cache/voix-qwen | wc -l
+          fi
       - name: Rushes, voix, timeline
         id: timeline
         if: steps.quoi.outputs.episode != ''

@@ -1,0 +1,58 @@
+name: Voix n°2 épisode (plusieurs machines)
+
+# Voix n°2 (Qwen3-TTS clonée) d'une vidéo longue, répartie sur N machines (≈ 6,5 s de calcul par seconde de voix).
+# Résultat : Release « voix-<slug> » (un WAV brut + un JSON par scène), lue par le rendu (montage.json : "voix": {"moteur": "qwen"}).
+# ids : ne refaire que ces scènes (après un changement de texte), sinon tout.
+on:
+  workflow_dispatch:
+    inputs:
+      slug: {description: "Épisode (dossier episodes/<slug>)", required: true}
+      ids: {description: "id des scènes à refaire, séparés par des virgules (vide = toutes)", required: false, default: ""}
+
+permissions:
+  contents: write
+
+jobs:
+  prepa:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh release view "voix-${{ inputs.slug }}" >/dev/null 2>&1 || gh release create "voix-${{ inputs.slug }}" --title "Voix n°2 ${{ inputs.slug }}" --notes "Voix clonée par scène (brute)" --prerelease
+  voix:
+    needs: prepa
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: Outils
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox libsox-dev > /dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q -U qwen-tts soundfile numpy faster-whisper num2words
+      - name: Voix
+        env:
+          VOIX_PART: ${{ matrix.part }}
+          VOIX_PARTS: 12
+          VOIX_IDS_IN: ${{ inputs.ids }}
+        run: |
+          if [ -n "$VOIX_IDS_IN" ]; then
+            # mode « quelques scènes » : réparties sur les machines une par une
+            export VOIX_IDS=$(python3 -c "import os;i=[x for x in os.environ['VOIX_IDS_IN'].split(',') if x];print(','.join(i[int(os.environ['VOIX_PART'])::12]))")
+            [ -z "$VOIX_IDS" ] && exit 0
+          fi
+          python scripts/voix_qwen_episode.py "${{ inputs.slug }}" out/voix
+      - name: Envoyer
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ls out/voix/* >/dev/null 2>&1 || exit 0
+          for i in 1 2 3; do gh release upload "voix-${{ inputs.slug }}" out/voix/* --clobber && break; sleep 20; done

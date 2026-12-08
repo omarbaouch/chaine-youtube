@@ -237,6 +237,20 @@ for s in montage["scenes"]:
         continue
     if not texte:
         continue
+    if moteur == "qwen":
+        # Voix n°2 (Qwen3-TTS clonée) : fabriquée à l'avance sur plusieurs machines (workflow « Voix n°2 épisode »,
+        # scripts/voix_qwen_episode.py), téléchargée dans .cache/voix-qwen/ par le workflow de rendu.
+        src = os.path.join(".cache", "voix-qwen", f"{sid}.wav")
+        meta = src[:-4] + ".json"
+        if not (os.path.exists(src) and os.path.exists(meta)):
+            raise SystemExit(f"Voix n°2 absente pour {sid} : lancer le workflow « Voix n°2 épisode » ({slug}) avant le rendu")
+        info = json.load(open(meta, encoding="utf-8"))
+        if info.get("texte", "").strip() != texte:
+            raise SystemExit(f"Voix n°2 périmée pour {sid} (le texte a changé) : relancer « Voix n°2 épisode » avec ids={sid}")
+        traiter(src, dest, EGALISATION_NEURONALE)
+        json.dump({"segments": info["segments"]}, open(dest[:-4] + ".json", "w"), ensure_ascii=False)
+        print(f"✔ {sid} : voix n°2 ({info['segments'][-1]['fin']:.1f} s)", flush=True)
+        continue
     segments, fichiers, t = [], [], 0.0
     for p in phrases(texte):
         qui = s.get("voix")
