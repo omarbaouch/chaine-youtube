@@ -1,0 +1,69 @@
+{
+ "titre": "jouets-rep-16",
+ "scenes": [
+  {
+   "id": "p121",
+   "texte": "D'abord, l'État : cinq euros de T V A.",
+   "recherche": [
+    "—"
+   ]
+  },
+  {
+   "id": "p122",
+   "texte": "Le magasin qui te le vend : près de neuf euros.",
+   "recherche": [
+    "toy store checkout",
+    "cashier toy shop",
+    "paying at store counter"
+   ]
+  },
+  {
+   "id": "p123",
+   "texte": "La marque, pour le design, la licence et la pub : près de neuf aussi.",
+   "recherche": [
+    "—"
+   ]
+  },
+  {
+   "id": "p124",
+   "texte": "Le bateau, les entrepôts, la livraison : un peu moins de trois.",
+   "recherche": [
+    "container ship docked cranes",
+    "warehouse shelves boxes",
+    "delivery van street"
+   ]
+  },
+  {
+   "id": "p125",
+   "texte": "Reste la case de l'usine. Toi, tu avais dit combien ?",
+   "recherche": [
+    "—"
+   ]
+  },
+  {
+   "id": "p126",
+   "texte": "Et là…",
+   "recherche": [
+    "worker packing toy box",
+    "factory packing toys",
+    "hands placing toy in box"
+   ]
+  },
+  {
+   "id": "p127",
+   "texte": "Cinq euros. Réponse B.",
+   "recherche": [
+    "—"
+   ]
+  },
+  {
+   "id": "p128",
+   "texte": "Avec ça, l'usine paie la matière, l'énergie, les machines… et garde son bénéfice.",
+   "recherche": [
+    "factory machines working",
+    "plastic factory hall",
+    "injection machines row"
+   ]
+  }
+ ]
+}

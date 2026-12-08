@@ -1,0 +1,41 @@
+{
+ "titre": "jouets-rep-18",
+ "scenes": [
+  {
+   "id": "p137",
+   "texte": "Tape son nom sur Rappel Conso. Préfère un vendeur européen.",
+   "recherche": [
+    "typing on phone",
+    "searching website phone",
+    "person using smartphone"
+   ]
+  },
+  {
+   "id": "p138",
+   "texte": "Et toi, ton jouet, il vient d'où ?",
+   "recherche": [
+    "child unwrapping christmas gift",
+    "kids hands opening present",
+    "christmas morning gift"
+   ]
+  },
+  {
+   "id": "p139",
+   "texte": "Abonne-toi : chaque semaine, le vrai prix d'un truc que tu achètes.",
+   "recherche": [
+    "supermarket aisle",
+    "receipt close up",
+    "euro coins hand"
+   ]
+  },
+  {
+   "id": "p140",
+   "texte": "Mardi prochain : le vrai prix du repas de Noël.",
+   "recherche": [
+    "christmas dinner table",
+    "festive dinner table",
+    "christmas feast food"
+   ]
+  }
+ ]
+}
