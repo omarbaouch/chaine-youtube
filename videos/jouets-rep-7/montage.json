@@ -1,0 +1,77 @@
+{
+ "titre": "jouets-rep-7",
+ "scenes": [
+  {
+   "id": "p049",
+   "texte": "En boutique, entre quinze et vingt-cinq euros.",
+   "recherche": [
+    "plush toys store shelf",
+    "stuffed animals shop display",
+    "toy store plush aisle"
+   ]
+  },
+  {
+   "id": "p050",
+   "texte": "Une ONG, China Labor Watch, a enquêté dans une usine qui la fabrique.",
+   "recherche": [
+    "report document close up",
+    "reading printed report",
+    "documents on desk close up"
+   ]
+  },
+  {
+   "id": "p051",
+   "texte": "Surtout des femmes de la campagne, souvent de plus de cinquante ans.",
+   "recherche": [
+    "older woman sewing machine factory",
+    "middle aged female worker sewing",
+    "woman sewing machine factory side"
+   ]
+  },
+  {
+   "id": "p052",
+   "texte": "Combien de jouets sortent de cette usine, chaque jour ?",
+   "recherche": [
+    "plush toys conveyor belt",
+    "stuffed toys production line",
+    "toy factory conveyor"
+   ]
+  },
+  {
+   "id": "p053",
+   "texte": "Dix-huit mille, cent quatre-vingt-deux mille, ou un million huit cent mille ?",
+   "recherche": [
+    "toy factory blurred",
+    "factory workers sewing wide",
+    "plush factory hall"
+   ]
+  },
+  {
+   "id": "p054",
+   "texte": "Cent quatre-vingt-deux mille. Par jour, selon l'estimation de l'ONG.",
+   "recherche": [
+    "mountain of stuffed toys factory",
+    "huge pile plush toys",
+    "plush toys warehouse pile"
+   ]
+  },
+  {
+   "id": "p055",
+   "texte": "Pour tenir ce rythme, l'embauche est à huit heures moins dix.",
+   "recherche": [
+    "factory time clock",
+    "worker punching time card",
+    "clock on factory wall"
+   ]
+  },
+  {
+   "id": "p056",
+   "texte": "Avec une réunion… qui n'est pas payée.",
+   "recherche": [
+    "factory morning meeting workers",
+    "workers standing line factory",
+    "team briefing factory floor"
+   ]
+  }
+ ]
+}

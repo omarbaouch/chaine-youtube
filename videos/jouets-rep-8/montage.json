@@ -1,0 +1,77 @@
+{
+ "titre": "jouets-rep-8",
+ "scenes": [
+  {
+   "id": "p057",
+   "texte": "Avec les heures sup, on finit au moins à huit heures et demie du soir.",
+   "recherche": [
+    "factory at night lights",
+    "factory windows night",
+    "industrial building night"
+   ]
+  },
+  {
+   "id": "p058",
+   "texte": "Six jours sur sept. Parfois plus de quatorze jours d'affilée.",
+   "recherche": [
+    "calendar pages flipping",
+    "tired worker hands",
+    "worker resting hands factory"
+   ]
+  },
+  {
+   "id": "p059",
+   "texte": "Sur la ligne, l'ONG a aussi trouvé des ados de seize ans.",
+   "recherche": [
+    "young hands sewing",
+    "hands sewing fabric close up",
+    "sewing machine hands close"
+   ]
+  },
+  {
+   "id": "p060",
+   "texte": "Mêmes horaires, mêmes cadences que les adultes.",
+   "recherche": [
+    "fast conveyor belt factory",
+    "production line speed",
+    "assembly line fast motion"
+   ]
+  },
+  {
+   "id": "p061",
+   "texte": "Les contrats ? Signés en cinq minutes. Avec des cases laissées en blanc.",
+   "recherche": [
+    "hand signing blank paper",
+    "signing contract close up",
+    "pen signing document"
+   ]
+  },
+  {
+   "id": "p062",
+   "texte": "Une ouvrière raconte qu'on l'a grondée…",
+   "recherche": [
+    "empty factory corridor",
+    "factory hallway",
+    "industrial corridor fluorescent"
+   ]
+  },
+  {
+   "id": "p063",
+   "texte": "parce qu'elle était allée deux fois aux toilettes, dans la matinée.",
+   "recherche": [
+    "factory restroom sign",
+    "factory corridor door",
+    "workplace hallway door"
+   ]
+  },
+  {
+   "id": "p064",
+   "texte": "Une autre fait sa journée, plus trois heures supplémentaires.",
+   "recherche": [
+    "woman working factory evening",
+    "worker sewing late",
+    "factory worker overtime"
+   ]
+  }
+ ]
+}

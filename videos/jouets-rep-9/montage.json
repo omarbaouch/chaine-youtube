@@ -1,0 +1,77 @@
+{
+ "titre": "jouets-rep-9",
+ "scenes": [
+  {
+   "id": "p065",
+   "texte": "Puis on lui dit de ne pas revenir. Sans la payer.",
+   "recherche": [
+    "empty workstation factory",
+    "empty sewing machine chair",
+    "abandoned work station"
+   ]
+  },
+  {
+   "id": "p066",
+   "texte": "Pop Mart, la marque, dit prendre très au sérieux le bien-être des ouvriers, et enquêter.",
+   "recherche": [
+    "newspaper article screen",
+    "reading news on laptop",
+    "news website scrolling"
+   ]
+  },
+  {
+   "id": "p067",
+   "texte": "Ça, c'est en deux mille vingt-cinq.",
+   "recherche": [
+    "sewing factory overhead view",
+    "garment workshop from above",
+    "factory floor overhead"
+   ]
+  },
+  {
+   "id": "p068",
+   "texte": "Et notre enquêtrice, sept ans plus tôt ?",
+   "recherche": [
+    "woman worker back view doll factory",
+    "female worker assembly line back",
+    "factory line worker from behind"
+   ]
+  },
+  {
+   "id": "p069",
+   "texte": "Sa ligne fabrique des poupées pour de grandes marques.",
+   "recherche": [
+    "doll factory production",
+    "dolls assembly line",
+    "doll manufacturing"
+   ]
+  },
+  {
+   "id": "p070",
+   "texte": "Dont la poupée Ariel, vendue trente-cinq euros.",
+   "recherche": [
+    "mermaid doll toy box",
+    "doll in packaging store",
+    "fashion doll box shelf"
+   ]
+  },
+  {
+   "id": "p071",
+   "texte": "Et l'usine affiche un label : certifiée éthique.",
+   "recherche": [
+    "factory facade china",
+    "factory building entrance",
+    "toy factory exterior"
+   ]
+  },
+  {
+   "id": "p072",
+   "texte": "Deux mille ouvriers. Huit sur dix sont des femmes.",
+   "recherche": [
+    "women workers factory line",
+    "female workers assembly",
+    "factory workers uniforms"
+   ]
+  }
+ ]
+}
