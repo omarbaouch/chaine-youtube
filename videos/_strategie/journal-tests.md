@@ -467,3 +467,16 @@ Relevé du 08/12 9 h 15 Paris (Statistiques run du 08/12 8 h 15 UTC, réussi ; P
 - Correction : aucune. Shorts programmés = gaz/mutuelles/péages (A), Navigo/vin (B), électricité e3-e7 (B de T7-D) ; aucune variante n'est encore
   perdante : aucune inversion d'horaires. Toutes les fiches de `publications/fait/` ont réussi (e2 commentaire passé à « ok » ; les autres
   « en attente » = normal avant l'heure). Doublons listés par les stats = même identifiant deux fois (bug d'affichage), rien à faire.
+
+Relevé du 09/12 9 h 15 Paris (Statistiques run du 09/12 8 h 14 UTC, réussi ; Publier : dernier passage 09/12 5 h 54 UTC réussi) :
+**13 abonnés (+0, 22e jour sans abonné)**, 15 513 vues (+305 en 24 h ; +816 sur 7 j ; vues Shorts 90 j 14 584). Heures vidéos longues : 15,9 / 4 000.
+- Meilleur Short d'hier (publiés le 08/12) : **gaz « encore +5,8 % » 9d0j0U4EDmM (T8, A), 115 vues à ~21 h** ; électricité e3 « 4 000 € en un mois »
+  z0qf6868Tjg 101 vues à ~15 h. Restés pas encore remontés pour les deux. e2 remise RKIREia0lAA : 33 vues à ~38 h (départ raté).
+- **e1 « où vont tes 100 € » OMzVTofaFZw : 446 vues à ~62 h, Restés 13,7 %** (59 % regardé, 0 abonné) : le plus bas de la chaîne au-dessus de 100 vues.
+- **T7-D** (ouverture sans carte jaune), variante B : 2 Shorts valables, beurre 30,5 % et e1 13,7 % = **22,1 % de moyenne**, contre ≈ 23 % pour A.
+  L'avantage du beurre ne se confirme pas ; **à confirmer** au 3e Short B ≥ 100 vues (e3 a passé 100 vues, Restés attendu demain). Tendance : pas d'effet de la carte.
+- **T8** (« Ça augmente » A contre « Devine le prix » B) : 1 Short A (gaz 115 vues, Restés attendu), 0 B (Navigo _GJb-yXTVFs sort aujourd'hui 12 h 30) :
+  **à confirmer**. Sapin (B, 13/12) : toujours **aucune fiche dans `bmo-studio-link/publications/`** : B n'aura que 2 Shorts au 13/12 s'il n'est pas programmé.
+- Correction : aucune. Aucune variante n'est encore clairement perdante dans T8 et aucun Short A de T7-D n'est programmé : aucune inversion d'horaires.
+  Toutes les fiches de `publications/fait/` ont réussi (gaz et e3 commentaire « ok » ; Navigo, e4-e7, mutuelles, vin, péages en privé programmé,
+  commentaires « en attente » = normal avant l'heure). Doublons listés par les stats = même identifiant deux fois (bug d'affichage), rien à faire.
