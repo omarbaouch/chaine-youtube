@@ -480,3 +480,18 @@ Relevé du 09/12 9 h 15 Paris (Statistiques run du 09/12 8 h 14 UTC, réussi ; P
 - Correction : aucune. Aucune variante n'est encore clairement perdante dans T8 et aucun Short A de T7-D n'est programmé : aucune inversion d'horaires.
   Toutes les fiches de `publications/fait/` ont réussi (gaz et e3 commentaire « ok » ; Navigo, e4-e7, mutuelles, vin, péages en privé programmé,
   commentaires « en attente » = normal avant l'heure). Doublons listés par les stats = même identifiant deux fois (bug d'affichage), rien à faire.
+
+Relevé du 10/12 9 h 15 Paris (Statistiques run du 10/12 8 h 14 UTC, réussi ; Publier : dernier passage 09/12 21 h 18 UTC réussi) :
+**13 abonnés (+0, 23e jour sans abonné)**, 15 571 vues (+58 depuis le relevé du 09/12 au matin ; +786 sur 7 j ; vues Shorts 90 j 14 832). Heures vidéos longues : 16,1 / 4 000.
+- Meilleur Short d'hier (publiés le 09/12) : **Navigo « coûte vraiment combien » _GJb-yXTVFs (T8, B), 225 vues à ~21 h** (meilleur départ du lot 5) ;
+  électricité e4 démarchage jEo0IzzaZWw 72 vues à ~15 h. Gaz 9d0j0U4EDmM (A) 115 → 212 à ~45 h ; e3 4 000 € z0qf6868Tjg 101 → 123 à ~39 h.
+  Restés pas encore remontés pour gaz, e3, Navigo, e4. e1 OMzVTofaFZw : 449 vues, Restés 12,0 % (13,7 % hier), 58 % regardé, 0 abonné ;
+  e2 RKIREia0lAA : 34 vues, 7,4 % (sous 100 vues). Vidéo électricité ekpOSolGdnQ : 8 vues, 231 impressions, 47 % regardé.
+- **T7-D** (ouverture sans carte jaune), variante B : 2 Shorts valables, beurre 30,5 % et e1 12,0 % = **21,3 %** contre ≈ 23 % pour A : **à confirmer**
+  (e3 a 123 vues, Restés attendu). Tendance inchangée : pas d'avantage à supprimer la carte.
+- **T8** (« Ça augmente » A contre « Devine le prix » B) : 1 A (gaz 212 à ~45 h) contre 1 B (Navigo 225 à ~21 h, soit un départ ~2× plus rapide) ;
+  Restés pas encore là : **à confirmer** (mutuelles A aujourd'hui 12 h 30, vin B demain, péages A le 12/12). Sapin (B, 13/12) : toujours **aucune fiche
+  dans `bmo-studio-link/publications/`** : B n'aura que 2 Shorts si la routine Shorts ne le programme pas.
+- Correction : aucune. Pas de variante clairement perdante (1 Short contre 1, sans Restés) : aucune inversion d'horaires. Toutes les fiches de
+  `publications/fait/` ont réussi (Navigo et e4 commentaire « ok » ; mutuelles, e5-e7, vin, péages en privé programmé, commentaires « en attente » = normal).
+  Doublons listés par les stats = même identifiant deux fois (bug d'affichage), rien à faire.
