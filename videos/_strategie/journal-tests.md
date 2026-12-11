@@ -513,3 +513,16 @@ vues Shorts 90 j 15 103). Heures vidéos longues : 16,1 / 4 000. Les 2 abonnés 
 - Correction : aucune. T8 : pas de variante clairement perdante. T7-D : B un peu sous A mais aucun Short A programmé à échanger (e6 aujourd'hui, e7 demain, 18 h).
   Toutes les fiches de `publications/fait/` ont réussi (mutuelles et e5 commentaire « ok » ; vin, e6, péages, e7 en privé programmé, commentaires
   « en attente » = normal avant l'heure). Doublons listés par les stats = même identifiant deux fois (bug d'affichage), rien à faire.
+
+## 11/12 matin : test T9 décidé avec Omar (conversation en direct) — le chiffre choc dès la 1re seconde
+Omar a transmis une synthèse de guides et de tests récents : 75 % de nos spectateurs balayent dès le début (Restés 25,6 % sur 12 Shorts ≥ 50 vues),
+le repère des Shorts qui décollent est 70 % et plus. Vérification dans nos fiches : **les 60 Shorts publiés ouvrent tous sur une question ou une
+mise en place** ; le chiffre fort arrive au dernier plan (encre : « 5 280 € le litre » au 5e plan, 14 vues). Seuls 2 ouvrent sur un fait :
+Ormuz (978 vues, Restés 50 %) et 4 000 € (19,4 %) : trop peu pour conclure. C'est la seule variable d'ouverture jamais testée (T5 sujet, T7-B voix,
+T7-D carte : aucune n'a bougé la rétention).
+- **Règle n°23** ajoutée à `monteur-chaine` et vérifiée par `scripts/short_vertical.py` (avertissement si la 1re phrase contient « ? », plan 1 sans
+  `chiffre`, ou abonnement lu ; abonnement désormais en texte 1,2 s non lu ; pas de carte jaune si le plan 1 a son chiffre). Rendu d'essai `--test` regardé :
+  « 5 280 €/L » en gros dès 0,15 s, bandeau dégagé, « ABONNE-TOI » sur la dernière seconde.
+- **Test T9** (une variable : la 1re phrase) : A = ouverture question (tous les Shorts jusqu'au lot 5, Restés ≈ 23-25 %) ; B = chiffre choc dit et affiché
+  dès 0 s + boucle + abonnement écrit. Démarre au **prochain lot** (après la fin de T8, pour ne pas mélanger les deux tests). Mesure : Restés à 48 h
+  (≥ 100 vues). Décision à 3 Shorts : ≥ 33 % (+8 pts) → règle par défaut ; ≥ 40 % → refaire aussi les meilleurs anciens sujets en version B.

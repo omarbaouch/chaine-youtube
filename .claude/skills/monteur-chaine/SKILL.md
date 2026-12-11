@@ -420,3 +420,22 @@ gratuite le permet.
   (« contenu modifié ou synthétique ») ; jamais une vraie personne détournée.
 - 3 à 5 mots maximum, qui complètent le titre sans le répéter ; contraste testé en petit (vignette de téléphone).
 - 3 miniatures par vidéo (agent `thumbnail-designer`, skill `thumbnail-psychology`), testées avec « Tester et comparer ».
+
+## Règle n°23 — Shorts : le chiffre choc dès la 1re seconde (demande d'Omar, 11/12/2026) — PRIORITAIRE sur les n°7 bis et 14 pour les Shorts
+Constat : en moyenne, 25 % des gens restent sur nos Shorts (75 % balayent tout de suite) ; repère des Shorts qui décollent : 70 % et plus. Tous nos
+Shorts depuis novembre ouvrent sur une QUESTION (« Ton beurre, pourquoi il coûte si cher ? ») et gardent le chiffre fort pour la fin. Ni la carte
+jaune (T7-D), ni la voix d'Omar (T7-B), ni le sujet (T5) n'ont changé la rétention : c'est la première phrase qui reste à tester.
+1. **Première image et premier mot = le résultat** : le chiffre le plus surprenant, dit ET affiché en gros (`"chiffre"` sur le plan 1),
+   phrase de 5 à 10 mots, une seule idée. « Cinq mille deux cent quatre-vingts euros le litre. C'est l'encre de ton imprimante. »
+   Pas de mise en place, pas de date, pas de « en deux mille vingt-cinq… » en ouverture. Le titre YouTube peut rester une question, la vidéo non.
+2. **Garder une question ouverte jusqu'à la fin** : le chiffre d'ouverture est le QUOI ; le POURQUOI / QUI GARDE QUOI arrive ensuite, la dernière
+   part n'est révélée qu'à la fin (« 63 % du prix de ton beurre, c'est le lait. Et le reste ? »). Compatible avec la règle n°7 bis : on donne le
+   choc, pas la réponse finale.
+3. **Liste qui récompense** : de préférence 3 ou 4 étapes numérotées (agriculteur → usine → magasin → État), chacune avec sa petite révélation.
+4. **Boucle** : la dernière phrase reprend le chiffre du début, pour que la fin s'enchaîne sur la 1re image.
+5. **Abonnement : texte seul, 1,2 s, jamais lu.** Ne plus mettre de `"fin"` (≈ 3 s parlées) ; `fin_ecran` (défaut « ABONNE-TOI ») s'affiche tout seul.
+6. **Pas de blanc** : la voix attaque à 0,03 s, aucune intro musicale ni logo. Pas besoin de couper plus vite (un test publié montre moins de balayages
+   avec un plan toutes les 5-7 s qu'avec 2-4 s) : ce qui compte, c'est zéro silence.
+7. **Exception** : le quiz « Devine le prix » ouvre sur sa question + les 3 réponses dans les 4 premières secondes (le jeu remplace le chiffre).
+`scripts/short_vertical.py` affiche un ⚠ « règle n°23 » si la 1re phrase contient « ? », si le plan 1 n'a pas de `chiffre`, ou si `fin` est lue ;
+quand le plan 1 a un `chiffre`, la carte jaune n'est plus mise par-dessus. Mesure : test T9 du journal.

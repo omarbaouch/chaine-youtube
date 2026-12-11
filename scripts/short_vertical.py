@@ -6,7 +6,8 @@
 Fiche :
   id, titre (YouTube), accroche (bandeau du haut, visible tout le Short),
   plans: [{texte, recherche: [mots-clés anglais...], chiffre?: "≈ 50 €", pixabay_id?: [...]}],
-  fin (phrase d'abonnement, lue), description, commentaire, sources.
+  fin (ANCIEN : phrase d'abonnement lue ; ne plus l'utiliser, règle n°23), fin_ecran (texte d'abonnement à l'écran sur
+  la dernière 1,2 s, par défaut « ABONNE-TOI »), description, commentaire, sources.
   quiz (facultatif, format « Devine le prix ») : {"choix": ["5 €", "13 €", "30 €"], "bonne": 1, "revele_plan": 3}.
 
 Chaîne : voix Edge Vivienne lue d'un seul souffle (minutage mot à mot) → rushes Pixabay plein écran (un plan toutes
@@ -46,6 +47,18 @@ def duree(f):
 def _norm(t):
     return re.sub(r"[\W_]+", "", t.lower())
 
+
+# ---------- 0. Règle n°23 (11/12/2026) : le chiffre choc dès la 1re seconde ----------
+# La 1re phrase dit le résultat (le chiffre le plus surprenant), pas une question ni une mise en place.
+# Le titre YouTube peut rester une question, pas la vidéo. Le quiz « Devine le prix » est la seule exception.
+_p0 = fiche["plans"][0]
+if not fiche.get("quiz"):
+    if "?" in _p0["texte"]:
+        print(f"  ⚠ règle n°23 : la 1re phrase est une question (« {_p0['texte']} ») : ouvrir sur le chiffre choc", flush=True)
+    if not _p0.get("chiffre"):
+        print("  ⚠ règle n°23 : le 1er plan n'affiche pas de chiffre en gros (champ \"chiffre\")", flush=True)
+if fiche.get("fin"):
+    print("  ⚠ règle n°23 : \"fin\" lue (≈ 3 s d'appel à l'abonnement) : préférer \"fin_ecran\" (texte 1,2 s, non lu)", flush=True)
 
 # ---------- 1. Voix ----------
 morceaux = [p["texte"] for p in fiche["plans"]] + ([fiche["fin"]] if fiche.get("fin") else [])
@@ -320,7 +333,8 @@ ass = [
 # bandeau du haut : visible dès la 1re image, tout le Short
 # "carte_accroche": false (test T7-D, 30/11/2026) : pas de grande carte jaune au centre, l'objet reste dégagé dès 0 s,
 # seul le bandeau du haut porte la question
-FIN_ACCROCHE = min(1.6, fins[0] - 0.2) if fiche.get("carte_accroche", True) else 0.0
+# règle n°23 : si le 1er plan affiche son chiffre choc, pas de carte jaune par-dessus (elle le cacherait)
+FIN_ACCROCHE = min(1.6, fins[0] - 0.2) if fiche.get("carte_accroche", not fiche["plans"][0].get("chiffre")) else 0.0
 if FIN_ACCROCHE > 0:
     ass.append(f"Dialogue: 4,{ts(0)},{ts(FIN_ACCROCHE)},Accroche,,0,0,0,,"
                f"{{\\pos({W // 2},820)\\fscx118\\fscy118\\t(0,120,\\fscx100\\fscy100)}}{esc(fiche['accroche'])}")
@@ -363,10 +377,14 @@ if QUIZ:
         else:
             ass.append(f"Dialogue: 5,{ts(t_rev)},{ts(min(TOTAL, t_rev + 0.5))},Choix,,0,0,0,,"
                        f"{{\\pos({x},1400)\\alpha&H00&\\t(0,500,\\alpha&HFF&)}}{lib}")
-# fin : appel à l'abonnement
+# fin : appel à l'abonnement. Ancien format : phrase lue ("fin"). Règle n°23 : texte seul sur la dernière 1,2 s, pas lu
+# (un long « abonne-toi » parlé fait chuter le visionnage complet) ; placé en bas du centre pour ne pas cacher le chiffre.
 if fiche.get("fin"):
     ass.append(f"Dialogue: 3,{ts(bornes[-1][0])},{ts(TOTAL)},Fin,,0,0,0,,"
                f"{{\\pos({W // 2},780)\\fscx80\\fscy80\\t(0,160,\\fscx100\\fscy100)}}ABONNE-TOI 🔔".replace(" 🔔", ""))
+elif fiche.get("fin_ecran", "ABONNE-TOI"):
+    ass.append(f"Dialogue: 7,{ts(max(0, TOTAL - 1.2))},{ts(TOTAL)},Fin,,0,0,0,,"
+               f"{{\\pos({W // 2},980)\\fscx80\\fscy80\\t(0,140,\\fscx100\\fscy100)}}{esc(fiche.get('fin_ecran', 'ABONNE-TOI'))}")
 # sous-titres : 3 mots max, le mot dit en jaune, petit rebond
 coupures, n_l = set(), 0
 for tok in texte_complet.split():
