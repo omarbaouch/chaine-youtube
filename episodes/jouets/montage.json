@@ -81,64 +81,85 @@
   {
    "id": "p001",
    "format": "rush",
-   "texte": "Ce jouet, sous ton sapin, coûte trente euros.",
-   "ambiance": "tension",
-   "punch": {
-    "a": 1.8,
-    "texte": "30 €"
-   },
-   "zoom": "avant"
-  },
-  {
-   "id": "p002",
-   "format": "rush",
-   "texte": "Mais l'usine qui l'a fabriqué, elle touche combien ?",
+   "texte": "Un centime par poupée vendue trente-cinq euros.",
    "ambiance": "tension",
    "couches": [
     {
      "type": "mots",
-     "texte": "?",
+     "texte": "1 CENTIME",
      "position": "centre",
-     "a": 1.6
+     "a": 0.0,
+     "heros": "1 CENTIME"
+    },
+    {
+     "type": "etiquette",
+     "texte": "Poupée vendue 35 €",
+     "a": 0.6
+    }
+   ],
+   "sons": [
+    {
+     "nom": "impact",
+     "a": 0.03,
+     "volume": 0.45
+    }
+   ],
+   "zoom": "avant",
+   "media_ref": "pv:143327"
+  },
+  {
+   "id": "p001b",
+   "format": "rush",
+   "texte": "C'est ce que touchait une ouvrière de la ligne qui l'assemblait.",
+   "ambiance": "tension",
+   "couches": [
+    {
+     "type": "etiquette",
+     "texte": "Une ouvrière · par poupée",
+     "a": 0.4
     }
    ]
   },
   {
+   "id": "p002",
+   "format": "rush",
+   "texte": "Alors sur les trente euros d'un jouet de Noël, qui garde tout le reste ?",
+   "ambiance": "tension",
+   "couches": [
+    {
+     "type": "etiquette",
+     "texte": "30 €",
+     "a": 0.4
+    },
+    {
+     "type": "mots",
+     "texte": "QUI GARDE LE RESTE ?",
+     "position": "bas",
+     "a": 1.8,
+     "heros": "LE RESTE"
+    }
+   ],
+   "media_ref": "pv:271463"
+  },
+  {
    "id": "p003",
    "format": "rush",
-   "texte": "Dix euros, cinq euros, ou cinquante centimes ?",
+   "texte": "Pour l'usine, à ton avis : dix euros, cinq euros, ou cinquante centimes ?",
    "ambiance": "tension",
    "couches": [
     {
      "type": "mots",
      "texte": "A · 10 €   B · 5 €   C · 0,50 €",
      "position": "centre",
-     "a": 0.1
+     "a": 0.3
     }
    ],
-   "respiration": 3.2,
-   "sons": [
-    {
-     "nom": "tick",
-     "a": 3.0,
-     "volume": 0.5
-    },
-    {
-     "nom": "tick",
-     "a": 4.0,
-     "volume": 0.5
-    },
-    {
-     "nom": "tick",
-     "a": 5.0,
-     "volume": 0.5
-    }
-   ]
+   "media_ref": "pi:4695334"
   },
   {
    "id": "p004",
    "format": "mosaique",
-   "texte": "Et le jouet à trois euros,",
+   "texte": "Et ce petit jouet à trois euros, commandé sur une appli…",
    "ambiance": "tension",
    "couches": [
     {
@@ -147,134 +168,117 @@
      "a": 0.3
     }
    ],
-   "medias": []
-  },
-  {
-   "id": "p005",
-   "format": "rush",
-   "texte": "commandé sur une appli…",
-   "ambiance": "tension"
+   "medias": [
+    {
+     "media_ref": "pv:90"
+    },
+    {
+     "media_ref": "pv:112"
+    },
+    {
+     "media_ref": "pv:103"
+    }
+   ]
   },
   {
    "id": "p006",
    "format": "rush",
-   "texte": "pourquoi c'est peut-être lui",
-   "ambiance": "tension"
-  },
-  {
-   "id": "p007",
-   "format": "rush",
-   "texte": "qui te coûte le plus cher ?",
+   "texte": "pourquoi c'est peut-être lui qui te coûte le plus cher ?",
    "ambiance": "tension",
    "punch": {
-    "a": 0.6,
+    "a": 0.8,
     "texte": "LE PLUS CHER ?"
-   }
+   },
+   "media_ref": "pv:2887"
   },
   {
    "id": "p008",
    "format": "rush",
-   "texte": "Été deux mille dix-huit.",
+   "texte": "Ce centime, on le connaît grâce à une femme.",
    "ambiance": "tension",
-   "surtitre": "Heyuan, Chine · été 2018"
+   "surtitre": "Heyuan, Chine",
+   "media_ref": "wc:File:红塔集团 - 厂区 - 航拍 - 2024-10-22 01.jpg"
   },
   {
    "id": "p009",
    "format": "rush",
-   "texte": "Dans le sud de la Chine,",
-   "ambiance": "tension"
+   "texte": "Été deux mille dix-huit : elle part dans le sud de la Chine.",
+   "ambiance": "tension",
+   "surtitre": "Été 2018",
+   "media_ref": "pi:5430564"
   },
   {
    "id": "p010",
    "format": "rush",
-   "texte": "une femme se fait embaucher",
-   "ambiance": "tension"
-  },
-  {
-   "id": "p011",
-   "format": "mosaique",
-   "texte": "dans une usine de jouets.",
+   "texte": "Elle se fait embaucher dans une usine qui fabrique des poupées.",
    "ambiance": "tension",
-   "couches": [
-    {
-     "type": "etiquette",
-     "texte": "Une usine de poupées",
-     "a": 0.3
-    }
-   ],
-   "medias": []
+   "media_ref": "pv:1632"
   },
   {
    "id": "p012",
    "format": "rush",
-   "texte": "Mais elle n'est pas là pour le salaire.",
-   "ambiance": "tension"
+   "texte": "Mais elle n'est pas là pour le salaire : c'est une enquêtrice.",
+   "ambiance": "tension",
+   "media_ref": "pi:5050242"
   },
   {
    "id": "p013",
    "format": "rush",
-   "texte": "C'est une enquêtrice.",
+   "texte": "Elle enquête pour deux O N G, et va rester un mois sur la ligne.",
    "ambiance": "tension",
-   "surtitre": "Enquêtrice · Solidar Suisse et China Labor Watch"
-  },
-  {
-   "id": "p014",
-   "format": "mosaique",
-   "texte": "Elle va y rester un mois.",
-   "ambiance": "tension",
-   "medias": []
+   "surtitre": "Enquêtrice · Solidar Suisse et China Labor Watch",
+   "media_ref": "pv:262476"
   },
   {
    "id": "p015",
    "format": "rush",
-   "texte": "À la fin, je te dirai",
-   "ambiance": "tension"
+   "texte": "Ce centime, c'est son enquête qui l'a révélé, de l'intérieur.",
+   "ambiance": "tension",
+   "couches": [
+    {
+     "type": "etiquette",
+     "texte": "1 centime par poupée",
+     "a": 0.3
+    }
+   ],
+   "media_ref": "wc:File:'Gift time at Binns' (6987215941).jpg"
   },
   {
    "id": "p016",
    "format": "ecran_partage",
-   "texte": "ce qu'elle touchait, pour chaque poupée.",
+   "texte": "Et le reste de l'argent, on va le suivre jusqu'à ton sapin.",
    "ambiance": "tension",
    "schema": {
     "type": "chiffre",
-    "valeur": 0,
-    "prefixe": "? ",
-    "suffixe": "",
-    "legende": "par poupée",
-    "revele_a": 99
+    "valeur": 30,
+    "suffixe": " €",
+    "legende": "qui garde le reste ?",
+    "revele_a": 0.1
    },
-   "etiquette_schema": "Ce qu'elle touchait",
-   "pause_apres": 1.1,
-   "cote": "gauche"
+   "etiquette_schema": "La question",
+   "cote": "gauche",
+   "media_ref": "pi:3150731"
   },
   {
    "id": "p017",
    "format": "rush",
-   "texte": "Avant ça, retourne un jouet et lis l'étiquette.",
+   "texte": "D'abord, retourne un jouet et lis d'où il vient.",
    "ambiance": "suspense",
    "zoom": "avant"
-  },
-  {
-   "id": "p018t",
-   "format": "titre",
-   "type": "titre",
-   "numero": "01",
-   "titre": "Jouets fabriqués en Chine",
-   "texte": "",
-   "duree_min": 2.6,
-   "transition": "fondu",
-   "ambiance": "suspense"
   },
   {
    "id": "p018",
    "format": "rush",
    "texte": "Sur dix jouets qui arrivent en Europe…",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "surtitre": "01 · Jouets fabriqués en Chine",
+   "transition": "fondu",
+   "media_ref": "pv:59269"
   },
   {
    "id": "p019",
    "format": "schema",
-   "texte": "combien viennent de Chine ? Cinq, huit, ou neuf ?",
+   "texte": "combien viennent de Chine : cinq, huit, ou neuf ?",
    "ambiance": "suspense",
    "schema": {
     "type": "devine",
@@ -284,15 +288,9 @@
      "8",
      "9"
     ],
-    "secondes": 3
+    "secondes": 0
    },
-   "sons": [
-    {
-     "nom": "tick",
-     "a": 0.2,
-     "volume": 0.3
-    }
-   ]
+   "media_ref": "pv:23008"
   },
   {
    "id": "p020",
@@ -308,56 +306,47 @@
      "type": "source",
      "texte": "Eurostat, 2024 · part en valeur des jouets importés dans l'UE"
     }
-   ]
+   ],
+   "media_ref": "pv:129249"
   },
   {
    "id": "p021",
    "format": "mosaique",
    "texte": "Des peluches, des poupées, des petites voitures, par conteneurs entiers.",
    "ambiance": "suspense",
-   "medias": []
+   "medias": [
+    {
+     "media_ref": "pv:3722",
+     "legende": "Peluches"
+    },
+    {
+     "media_ref": "pi:869264",
+     "legende": "Poupées"
+    },
+    {
+     "media_ref": "pi:7947765",
+     "legende": "Petites voitures"
+    }
+   ]
   },
   {
    "id": "p022",
    "format": "rush",
    "texte": "Et parmi eux, il y a peut-être ceux de ton sapin.",
-   "ambiance": "suspense"
-  },
-  {
-   "id": "p023",
-   "format": "ecran_partage",
-   "texte": "Ce n'est pas nouveau : en deux mille onze, une ONG suisse disait déjà pareil.",
    "ambiance": "suspense",
-   "schema": {
-    "type": "liste",
-    "titre": "Déjà en 2011",
-    "elements": [
-     {
-      "texte": "Jouets fabriqués en Chine",
-      "valeur": "la majorité",
-      "heros": true
-     }
-    ]
-   },
-   "etiquette_schema": "Une ONG suisse",
-   "cote": "droite",
-   "couches": [
-    {
-     "type": "source",
-     "texte": "Solidar Suisse, 2011"
-    }
-   ]
+   "media_ref": "pv:3565"
   },
   {
    "id": "p024",
    "format": "rush",
    "texte": "Tu te dis : la petite brique danoise, elle, est faite au Danemark.",
    "ambiance": "suspense",
-   "surtitre": "Fabriquée au Danemark ?"
+   "surtitre": "Fabriquée au Danemark ?",
+   "media_ref": "pi:169603"
   },
   {
    "id": "p025",
-   "format": "ecran_partage",
+   "format": "schema",
    "texte": "Pas tout à fait. Lego a six usines dans le monde.",
    "ambiance": "suspense",
    "schema": {
@@ -386,8 +375,7 @@
     ],
     "source": "Groupe Lego"
    },
-   "etiquette_schema": "Où naissent les briques",
-   "cote": "gauche"
+   "etiquette_schema": "Où naissent les briques"
   },
   {
    "id": "p026",
@@ -408,24 +396,16 @@
    "format": "rush",
    "texte": "Et à l'intérieur, attends de voir la machine.",
    "ambiance": "suspense",
-   "pause_apres": 1.1
-  },
-  {
-   "id": "p028t",
-   "format": "titre",
-   "type": "titre",
-   "numero": "02",
-   "titre": "Comment on fabrique une brique Lego",
-   "texte": "",
-   "duree_min": 2.6,
-   "transition": "fondu",
-   "ambiance": "emerveillement"
+   "media_ref": "wc:File:PlasTechTN(closing) 2009June 01.jpg"
   },
   {
    "id": "p028",
    "format": "rush",
    "texte": "Au départ, il n'y a que ça : des granulés de plastique.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "surtitre": "02 · Comment on fabrique une brique Lego",
+   "transition": "fondu",
+   "media_ref": "pi:1061731"
   },
   {
    "id": "p029",
@@ -438,7 +418,8 @@
      "texte": "ABS",
      "a": 0.8
     }
-   ]
+   ],
+   "media_ref": "wc:File:Nurdles 01 gentlemanrook.jpg"
   },
   {
    "id": "p030",
@@ -454,7 +435,8 @@
      "type": "source",
      "texte": "Groupe Lego"
     }
-   ]
+   ],
+   "media_ref": "wc:File:Plastic extruder.jpg"
   },
   {
    "id": "p031",
@@ -473,7 +455,8 @@
     "actif": 2
    },
    "etiquette_schema": "Le moulage par injection",
-   "cote": "gauche"
+   "cote": "gauche",
+   "media_ref": "wc:File:PlasTechTN(closing)2009June 02.jpg"
   },
   {
    "id": "p032",
@@ -492,7 +475,8 @@
      "a": 0.8,
      "volume": 0.35
     }
-   ]
+   ],
+   "media_ref": "wc:File:Testing of cellulose materials at Hercules Plastics laboratory - DPLA - 834fa388a84cdfc7fcb4805c651275ee.jpg"
   },
   {
    "id": "p033",
@@ -507,7 +491,14 @@
      "a": 0.6
     }
    ],
-   "medias": []
+   "medias": [
+    {
+     "media_ref": "wc:File:Bell telephone magazine (1947) (14570143428).jpg"
+    },
+    {
+     "media_ref": "pi:5133292"
+    }
+   ]
   },
   {
    "id": "p034",
@@ -524,14 +515,15 @@
   {
    "id": "p036",
    "format": "rush",
-   "texte": "Devine : à combien près ?",
+   "texte": "Devine : on taille ce moule à combien de millimètres près ?",
    "ambiance": "emerveillement",
-   "zoom": "avant"
+   "zoom": "avant",
+   "media_ref": "pv:39"
   },
   {
    "id": "p037",
    "format": "schema",
-   "texte": "Quatre dixièmes de millimètre, quatre centièmes, ou quatre millièmes ?",
+   "texte": "Quatre dixièmes, quatre centièmes, ou quatre millièmes de millimètre ?",
    "ambiance": "emerveillement",
    "schema": {
     "type": "devine",
@@ -541,15 +533,8 @@
      "0,04 mm",
      "0,004 mm"
     ],
-    "secondes": 3
-   },
-   "sons": [
-    {
-     "nom": "tick",
-     "a": 0.2,
-     "volume": 0.3
-    }
-   ]
+    "secondes": 0
+   }
   },
   {
    "id": "p038",
@@ -567,7 +552,8 @@
     "source": "Groupe Lego, 2019"
    },
    "etiquette_schema": "Réponse : C",
-   "cote": "gauche"
+   "cote": "gauche",
+   "media_ref": "wc:File:Water drop on human hair.jpg"
   },
   {
    "id": "p039",
@@ -577,18 +563,11 @@
    "surtitre": "1963"
   },
   {
-   "id": "p040",
-   "format": "mosaique",
-   "texte": "",
-   "ambiance": "emerveillement",
-   "duree_min": 2.2,
-   "medias": []
-  },
-  {
    "id": "p041",
    "format": "rush",
-   "texte": "Mais une peluche, elle, passe entre des mains.",
-   "ambiance": "emerveillement"
+   "texte": "Mais une peluche ne sort pas d'un moule. Comment elle prend sa forme ?",
+   "ambiance": "emerveillement",
+   "media_ref": "pv:1111"
   },
   {
    "id": "p042",
@@ -608,7 +587,8 @@
     "actif": 0
    },
    "etiquette_schema": "Comment on fait une peluche",
-   "cote": "gauche"
+   "cote": "gauche",
+   "media_ref": "pv:115788"
   },
   {
    "id": "p043",
@@ -633,7 +613,14 @@
      "a": 0.3
     }
    ],
-   "medias": []
+   "medias": [
+    {
+     "media_ref": "wc:File:Stuffing a Teddy Bear LCCN2014681528.jpg"
+    },
+    {
+     "media_ref": "wc:File:Stuffing a Teddy Bear LCCN2014681530.jpg"
+    }
+   ]
   },
   {
    "id": "p045",
@@ -647,7 +634,8 @@
      "position": "bas",
      "a": 1.6
     }
-   ]
+   ],
+   "media_ref": "wc:File:Tiny Tim (6940242841).jpg"
   },
   {
    "id": "p046",
@@ -659,44 +647,51 @@
      "type": "source",
      "texte": "méthode de fabrication d'un fabricant de peluches (Steiff)"
     }
-   ]
+   ],
+   "media_ref": "wc:File:Butterscotch - 15-inch Alpaca Bear (25730810203).jpg"
   },
   {
    "id": "p047",
    "format": "mosaique",
    "texte": "Imagine ces gestes, dans une usine de quatre mille cinq cents personnes.",
    "ambiance": "emerveillement",
-   "pause_apres": 1.1,
-   "medias": []
-  },
-  {
-   "id": "p048t",
-   "format": "titre",
-   "type": "titre",
-   "numero": "03",
-   "titre": "Labubu : qui fabrique les peluches ?",
-   "texte": "",
-   "duree_min": 2.6,
-   "transition": "fondu",
-   "ambiance": "colere"
+   "punch": {
+    "a": 2.4,
+    "texte": "4 500"
+   },
+   "medias": [
+    {
+     "media_ref": "pv:115791"
+    },
+    {
+     "media_ref": "pv:115790"
+    },
+    {
+     "media_ref": "pi:5973744"
+    }
+   ]
   },
   {
    "id": "p048",
    "format": "rush",
    "texte": "Celle d'une peluche que tout le monde s'arrache : Labubu.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "surtitre": "03 · Labubu : qui fabrique les peluches ?",
+   "transition": "fondu",
+   "media_ref": "pi:79969"
   },
   {
    "id": "p049",
    "format": "rush",
    "texte": "En boutique, entre quinze et vingt-cinq euros.",
    "ambiance": "colere",
-   "surtitre": "15 à 25 € en boutique"
+   "surtitre": "15 à 25 € en boutique",
+   "media_ref": "pi:8276674"
   },
   {
    "id": "p050",
    "format": "ecran_partage",
-   "texte": "Une ONG, China Labor Watch, a enquêté dans une usine qui la fabrique.",
+   "texte": "Une O N G, China Labor Watch, a enquêté dans une usine qui la fabrique.",
    "ambiance": "colere",
    "schema": {
     "type": "liste",
@@ -718,7 +713,8 @@
     ]
    },
    "etiquette_schema": "Le rapport",
-   "cote": "gauche"
+   "cote": "gauche",
+   "fichier": "medias/cap05_clw_rapport_p1.png"
   },
   {
    "id": "p051",
@@ -731,7 +727,14 @@
      "texte": "China Labor Watch, janvier 2026"
     }
    ],
-   "medias": []
+   "medias": [
+    {
+     "media_ref": "pi:13550"
+    },
+    {
+     "media_ref": "pv:115792"
+    }
+   ]
   },
   {
    "id": "p052",
@@ -753,20 +756,13 @@
      "182 000",
      "1 800 000"
     ],
-    "secondes": 3
-   },
-   "sons": [
-    {
-     "nom": "tick",
-     "a": 0.2,
-     "volume": 0.3
-    }
-   ]
+    "secondes": 0
+   }
   },
   {
    "id": "p054",
    "format": "rush",
-   "texte": "Cent quatre-vingt-deux mille. Par jour, selon l'estimation de l'ONG.",
+   "texte": "Cent quatre-vingt-deux mille jouets par jour, selon l'estimation de l'O N G.",
    "ambiance": "colere",
    "punch": {
     "a": 0.8,
@@ -797,7 +793,8 @@
     "source": "China Labor Watch, 2026"
    },
    "etiquette_schema": "L'embauche",
-   "cote": "gauche"
+   "cote": "gauche",
+   "media_ref": "pi:3383064"
   },
   {
    "id": "p056",
@@ -826,7 +823,8 @@
      "position": "haut",
      "a": 2.4
     }
-   ]
+   ],
+   "media_ref": "wc:File:Corner and windows of Old Vaňkovka Factory at night in Brno, Brno-City District.jpg"
   },
   {
    "id": "p058",
@@ -841,12 +839,22 @@
      "a": 0.3
     }
    ],
-   "medias": []
+   "medias": [
+    {
+     "media_ref": "pv:197973"
+    },
+    {
+     "media_ref": "pv:197974"
+    },
+    {
+     "media_ref": "pv:9397"
+    }
+   ]
   },
   {
    "id": "p059",
    "format": "rush",
-   "texte": "Sur la ligne, l'ONG a aussi trouvé des ados de seize ans.",
+   "texte": "Sur la ligne, l'O N G a aussi trouvé des ados de seize ans.",
    "ambiance": "colere",
    "surtitre": "16 ans",
    "couches": [
@@ -854,14 +862,22 @@
      "type": "source",
      "texte": "China Labor Watch, janvier 2026"
     }
-   ]
+   ],
+   "media_ref": "pv:9398"
   },
   {
    "id": "p060",
    "format": "mosaique",
    "texte": "Mêmes horaires, mêmes cadences que les adultes.",
    "ambiance": "colere",
-   "medias": []
+   "medias": [
+    {
+     "media_ref": "pv:8686"
+    },
+    {
+     "media_ref": "pv:36042"
+    }
+   ]
   },
   {
    "id": "p061",
@@ -878,13 +894,15 @@
     "source": "China Labor Watch, 2026"
    },
    "etiquette_schema": "Les contrats",
-   "cote": "gauche"
+   "cote": "gauche",
+   "media_ref": "pi:5710164"
   },
   {
    "id": "p062",
    "format": "rush",
    "texte": "Une ouvrière raconte qu'on l'a grondée…",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "pv:20837"
   },
   {
    "id": "p063",
@@ -905,14 +923,22 @@
     ]
    },
    "etiquette_schema": "Citation",
-   "cote": "gauche"
+   "cote": "gauche",
+   "media_ref": "pi:7044396"
   },
   {
    "id": "p064",
    "format": "mosaique",
    "texte": "Une autre fait sa journée, plus trois heures supplémentaires.",
    "ambiance": "colere",
-   "medias": []
+   "medias": [
+    {
+     "media_ref": "pi:6322029"
+    },
+    {
+     "media_ref": "wc:File:Mission observation FIDH.jpg"
+    }
+   ]
   },
   {
    "id": "p065",
@@ -922,7 +948,8 @@
    "punch": {
     "a": 1.6,
     "texte": "SANS LA PAYER"
-   }
+   },
+   "media_ref": "pi:1549096"
   },
   {
    "id": "p066",
@@ -943,45 +970,39 @@
     ]
    },
    "etiquette_schema": "Pop Mart",
-   "cote": "gauche"
+   "cote": "gauche",
+   "fichier": "medias/cap04_clw_labubu.png"
   },
   {
    "id": "p067",
    "format": "rush",
    "texte": "Ça, c'est en deux mille vingt-cinq.",
    "ambiance": "colere",
-   "surtitre": "2025"
+   "surtitre": "2025",
+   "media_ref": "pi:2269059"
   },
   {
    "id": "p068",
    "format": "rush",
    "texte": "Et notre enquêtrice, sept ans plus tôt ?",
    "ambiance": "colere",
-   "pause_apres": 1.1
-  },
-  {
-   "id": "p069t",
-   "format": "titre",
-   "type": "titre",
-   "numero": "04",
-   "titre": "Poupée : combien gagne l'ouvrière ?",
-   "texte": "",
-   "duree_min": 2.6,
-   "transition": "fondu",
-   "ambiance": "tension"
+   "media_ref": "pi:6322036"
   },
   {
    "id": "p069",
    "format": "rush",
    "texte": "Sa ligne fabrique des poupées pour de grandes marques.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "surtitre": "04 · Poupée : combien gagne l'ouvrière ?",
+   "transition": "fondu"
   },
   {
    "id": "p070",
    "format": "rush",
    "texte": "Dont la poupée Ariel, vendue trente-cinq euros.",
    "ambiance": "tension",
-   "surtitre": "Poupée Ariel · 34,99 € · 2018"
+   "surtitre": "Poupée Ariel · 34,99 € · 2018",
+   "fichier": "medias/cap08b_ariel_titre.png"
   },
   {
    "id": "p071",
@@ -1003,7 +1024,8 @@
     "source": "Solidar Suisse / China Labor Watch, 2018"
    },
    "etiquette_schema": "Sur le papier",
-   "cote": "gauche"
+   "cote": "gauche",
+   "media_ref": "wc:File:20260803 134518 Wei Chuan Taichung Entrance.jpg"
   },
   {
    "id": "p072",
@@ -1018,7 +1040,14 @@
      "a": 0.3
     }
    ],
-   "medias": []
+   "medias": [
+    {
+     "media_ref": "pv:262479"
+    },
+    {
+     "media_ref": "pv:262471"
+    }
+   ]
   },
   {
    "id": "p073",
@@ -1031,20 +1060,23 @@
      "texte": "36 femmes sur sa ligne",
      "a": 0.4
     }
-   ]
+   ],
+   "media_ref": "pi:6322085"
   },
   {
    "id": "p074",
    "format": "rush",
    "texte": "En fin d'été, jusqu'à deux mille quatre cents poupées par jour.",
    "ambiance": "tension",
-   "surtitre": "jusqu'à 2 400 poupées / jour"
+   "surtitre": "jusqu'à 2 400 poupées / jour",
+   "media_ref": "wc:File:Circumcision machine conveyor belt analogy - 5.jpg"
   },
   {
    "id": "p075",
    "format": "rush",
    "texte": "Pour suivre, les heures supplémentaires s'empilent.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pv:15604"
   },
   {
    "id": "p076",
@@ -1060,12 +1092,13 @@
     "source": "droit du travail chinois"
    },
    "etiquette_schema": "La loi",
-   "cote": "gauche"
+   "cote": "gauche",
+   "media_ref": "pi:2730806"
   },
   {
    "id": "p077",
    "format": "schema",
-   "texte": "Sur cette ligne, jusqu'à combien ? Cinquante, cent, ou cent soixante-quinze heures ?",
+   "texte": "Et sur cette ligne : cinquante, cent, ou cent soixante-quinze ?",
    "ambiance": "tension",
    "schema": {
     "type": "devine",
@@ -1075,15 +1108,8 @@
      "100 h",
      "175 h"
     ],
-    "secondes": 3
-   },
-   "sons": [
-    {
-     "nom": "tick",
-     "a": 0.2,
-     "volume": 0.3
-    }
-   ]
+    "secondes": 0
+   }
   },
   {
    "id": "p078",
@@ -1099,7 +1125,8 @@
      "type": "source",
      "texte": "Solidar Suisse / China Labor Watch, 2018"
     }
-   ]
+   ],
+   "media_ref": "wc:File:Assembly Line Dance.jpg"
   },
   {
    "id": "p079",
@@ -1123,21 +1150,32 @@
     "source": "Solidar Suisse / China Labor Watch, 2018"
    },
    "etiquette_schema": "Légal ?",
-   "cote": "gauche"
+   "cote": "gauche",
+   "media_ref": "wc:File:Erwin Mills 1956 Pay Stub, Falls, North Carolina.jpg"
   },
   {
    "id": "p080",
    "format": "rush",
    "texte": "Et en août, un seul jour de repos.",
    "ambiance": "tension",
-   "pause_apres": 0.8
+   "media_ref": "pi:3485999"
   },
   {
    "id": "p081",
    "format": "mosaique",
    "texte": "Le mois où, chez nous, beaucoup partent en vacances.",
    "ambiance": "tension",
-   "medias": []
+   "medias": [
+    {
+     "media_ref": "pi:6069493"
+    },
+    {
+     "media_ref": "pi:1503257"
+    },
+    {
+     "media_ref": "pv:176303"
+    }
+   ]
   },
   {
    "id": "p082",
@@ -1156,7 +1194,8 @@
     "source": "The Guardian, 06/12/2018"
    },
    "etiquette_schema": "La suite",
-   "cote": "gauche"
+   "cote": "gauche",
+   "fichier": "medias/cap07_solidar_fairtoys_2018.png"
   },
   {
    "id": "p083",
@@ -1168,44 +1207,36 @@
      "type": "source",
      "texte": "The Guardian, 06/12/2018"
     }
-   ]
+   ],
+   "media_ref": "wc:File:Interior view of toy & confectionary aisle at B&M discount store, 134-142 High Street, Gillingham, Kent, England, showing promotional displays, board games, puzzles, dolls and toy vehicles with yellow price labels.jpg"
   },
   {
    "id": "p084",
    "format": "rush",
-   "texte": "Ce qu'elle touchait par poupée, tu le sauras à la fin.",
+   "texte": "Un centime pour une ouvrière. Et tout le reste du prix ? On y arrive.",
    "ambiance": "tension",
    "couches": [
     {
      "type": "etiquette",
-     "texte": "? € par poupée",
-     "a": 0.4
+     "texte": "1 centime · et le reste ?",
+     "a": 0.3
     }
    ]
   },
   {
    "id": "p085",
    "format": "rush",
-   "texte": "Parce que le jouet à trois euros, lui, peut faire peur.",
-   "ambiance": "tension",
-   "pause_apres": 1.1
-  },
-  {
-   "id": "p086t",
-   "format": "titre",
-   "type": "titre",
-   "numero": "05",
-   "titre": "Jouets Temu, Shein : dangereux ?",
-   "texte": "",
-   "duree_min": 2.6,
-   "transition": "fondu",
-   "ambiance": "peur"
+   "texte": "Mais d'abord, le jouet à trois euros. Lui, il peut faire peur.",
+   "ambiance": "tension"
   },
   {
    "id": "p086",
    "format": "rush",
    "texte": "Fin novembre, la D G C C R F a publié son bilan.",
-   "ambiance": "peur"
+   "ambiance": "peur",
+   "surtitre": "05 · Jouets Temu, Shein : dangereux ?",
+   "transition": "fondu",
+   "media_ref": "pv:197489"
   },
   {
    "id": "p087",
@@ -1221,13 +1252,15 @@
     "source": "DGCCRF, bilan publié en novembre 2026"
    },
    "etiquette_schema": "Le contrôle",
-   "cote": "gauche"
+   "cote": "gauche",
+   "fichier": "medias/cap09_clubic_dgccrf.png"
   },
   {
    "id": "p088",
    "format": "rush",
    "texte": "Et ils les ont envoyés au laboratoire.",
-   "ambiance": "peur"
+   "ambiance": "peur",
+   "media_ref": "pv:262464"
   },
   {
    "id": "p089",
@@ -1241,12 +1274,13 @@
      "position": "haut",
      "a": 1.2
     }
-   ]
+   ],
+   "media_ref": "pi:1949486"
   },
   {
    "id": "p090",
    "format": "schema",
-   "texte": "Combien étaient dangereux ? Un sur dix, deux sur dix, ou quatre sur dix ?",
+   "texte": "Combien étaient dangereux : un sur dix, deux sur dix, ou quatre sur dix ?",
    "ambiance": "peur",
    "schema": {
     "type": "devine",
@@ -1256,15 +1290,9 @@
      "2 sur 10",
      "4 sur 10"
     ],
-    "secondes": 3
+    "secondes": 0
    },
-   "sons": [
-    {
-     "nom": "tick",
-     "a": 0.2,
-     "volume": 0.3
-    }
-   ]
+   "media_ref": "pv:192281"
   },
   {
    "id": "p091",
@@ -1304,7 +1332,8 @@
     "source": "Commission européenne, Safety Gate"
    },
    "etiquette_schema": "En Europe",
-   "cote": "gauche"
+   "cote": "gauche",
+   "media_ref": "pv:57657"
   },
   {
    "id": "p093",
@@ -1317,7 +1346,14 @@
      "texte": "NVWA (Pays-Bas), 17/11/2026"
     }
    ],
-   "medias": []
+   "medias": [
+    {
+     "media_ref": "pi:708087"
+    },
+    {
+     "media_ref": "pi:1743645"
+    }
+   ]
   },
   {
    "id": "p094",
@@ -1332,7 +1368,8 @@
      "a": 0.4,
      "heros": "AIMANTS"
     }
-   ]
+   ],
+   "media_ref": "pi:2003494"
   },
   {
    "id": "p095",
@@ -1345,14 +1382,22 @@
      "type": "source",
      "texte": "AFP, 24/10/2025"
     }
-   ]
+   ],
+   "media_ref": "wc:File:Rare earth magnet toy.jpg"
   },
   {
    "id": "p096",
    "format": "mosaique",
    "texte": "Il a fallu l'opérer. Huit jours d'hôpital.",
    "ambiance": "peur",
-   "medias": []
+   "medias": [
+    {
+     "media_ref": "pv:136458"
+    },
+    {
+     "media_ref": "wc:File:Corridor on the second level - NÄL hospital 1.jpg"
+    }
+   ]
   },
   {
    "id": "p097",
@@ -1370,7 +1415,8 @@
      "type": "source",
      "texte": "Santé publique France"
     }
-   ]
+   ],
+   "media_ref": "pv:202987"
   },
   {
    "id": "p098",
@@ -1393,13 +1439,15 @@
     ]
    },
    "etiquette_schema": "La sanction",
-   "cote": "gauche"
+   "cote": "gauche",
+   "media_ref": "pv:1030"
   },
   {
    "id": "p099",
    "format": "rush",
    "texte": "Et sur la photo du produit, rien de tout ça ne se voit.",
-   "ambiance": "peur"
+   "ambiance": "peur",
+   "media_ref": "pv:3180"
   },
   {
    "id": "p100",
@@ -1417,43 +1465,39 @@
      "type": "source",
      "texte": "Serge Papin, ministre du Commerce · Clubic, 27/11/2026"
     }
-   ]
+   ],
+   "fichier": "medias/cap15_clubic_papin.png"
   },
   {
    "id": "p101",
    "format": "mosaique",
    "texte": "Voilà pourquoi le jouet à trois euros peut te coûter le plus cher.",
    "ambiance": "peur",
-   "medias": []
+   "medias": [
+    {
+     "media_ref": "pi:4127713"
+    }
+   ]
   },
   {
    "id": "p102",
    "format": "rush",
-   "texte": "Et aujourd'hui, il déclenche des taxes… plus chères que lui.",
-   "ambiance": "peur",
-   "pause_apres": 1.1
-  },
-  {
-   "id": "p103t",
-   "format": "titre",
-   "type": "titre",
-   "numero": "06",
-   "titre": "Taxe de 3 € sur les colis",
-   "texte": "",
-   "duree_min": 2.6,
-   "transition": "fondu",
-   "ambiance": "humour"
+   "texte": "Et aujourd'hui, il déclenche des taxes et des frais plus chers que lui.",
+   "ambiance": "peur"
   },
   {
    "id": "p103",
    "format": "rush",
-   "texte": "Chaque petit colis venu de hors d'Europe paie désormais trois euros de douane.",
-   "ambiance": "humour"
+   "texte": "Depuis juillet, un petit colis venu de hors d'Europe déclenche trois euros de douane.",
+   "ambiance": "humour",
+   "surtitre": "06 · Taxe de 3 € sur les colis",
+   "transition": "fondu",
+   "media_ref": "pi:852935"
   },
   {
    "id": "p104",
    "format": "rush",
-   "texte": "Par type d'article, depuis le premier juillet.",
+   "texte": "Trois euros de droit de douane par type d'article, pas par colis.",
    "ambiance": "humour",
    "surtitre": "depuis le 1er juillet 2026",
    "couches": [
@@ -1461,12 +1505,13 @@
      "type": "source",
      "texte": "Conseil de l'UE · douane.gouv.fr"
     }
-   ]
+   ],
+   "fichier": "medias/cap12_douane_petits_colis.png"
   },
   {
    "id": "p105",
    "format": "ecran_partage",
-   "texte": "Et depuis novembre, deux euros de frais en plus.",
+   "texte": "Et depuis le premier novembre, deux euros de frais de traitement en plus.",
    "ambiance": "humour",
    "schema": {
     "type": "liste",
@@ -1485,7 +1530,8 @@
     "source": "douane.gouv.fr"
    },
    "etiquette_schema": "La nouvelle taxe",
-   "cote": "gauche"
+   "cote": "gauche",
+   "media_ref": "wc:File:Paketaufkleber mit Zollerklärung Thailand-Deutschland 2019.jpg"
   },
   {
    "id": "p106",
@@ -1508,7 +1554,8 @@
     },
     "source": "douane.gouv.fr"
    },
-   "etiquette_schema": "Plus cher que lui"
+   "etiquette_schema": "Plus cher que lui",
+   "media_ref": "pi:4967335"
   },
   {
    "id": "p107",
@@ -1519,7 +1566,8 @@
     "a": 0.5,
     "texte": "5 € > 3 €"
    },
-   "zoom": "avant"
+   "zoom": "avant",
+   "media_ref": "wc:File:Coins Stack And Toy Plane (46141807931).jpg"
   },
   {
    "id": "p108",
@@ -1531,14 +1579,19 @@
      "type": "source",
      "texte": "douane.gouv.fr"
     }
-   ]
+   ],
+   "media_ref": "pv:154950"
   },
   {
    "id": "p109",
    "format": "mosaique",
    "texte": "Libre à elle, ensuite, de les glisser dans ton prix.",
    "ambiance": "humour",
-   "medias": []
+   "medias": [
+    {
+     "media_ref": "pi:517114"
+    }
+   ]
   },
   {
    "id": "p110",
@@ -1550,7 +1603,8 @@
      "type": "source",
      "texte": "douane.gouv.fr · 826 millions d'articles en 2025"
     }
-   ]
+   ],
+   "media_ref": "pi:17666"
   },
   {
    "id": "p111",
@@ -1575,12 +1629,13 @@
     ]
    },
    "etiquette_schema": "Par bateau",
-   "cote": "gauche"
+   "cote": "gauche",
+   "media_ref": "pv:23215"
   },
   {
    "id": "p112",
    "format": "schema",
-   "texte": "Combien de droits de douane ? Zéro, cinq, ou douze pour cent ?",
+   "texte": "Combien de droits de douane : zéro, cinq, ou douze pour cent ?",
    "ambiance": "humour",
    "schema": {
     "type": "devine",
@@ -1590,15 +1645,9 @@
      "5 %",
      "12 %"
     ],
-    "secondes": 3
+    "secondes": 0
    },
-   "sons": [
-    {
-     "nom": "tick",
-     "a": 0.2,
-     "volume": 0.3
-    }
-   ]
+   "media_ref": "pv:141056"
   },
   {
    "id": "p113",
@@ -1614,7 +1663,8 @@
      "type": "source",
      "texte": "Tarif douanier de l'UE (TARIC 9503 00 99)"
     }
-   ]
+   ],
+   "media_ref": "pi:4807715"
   },
   {
    "id": "p114",
@@ -1630,26 +1680,31 @@
      "heros": "5 €"
     }
    ],
-   "medias": []
+   "medias": [
+    {
+     "media_ref": "pi:8263464"
+    }
+   ]
   },
   {
    "id": "p115",
    "format": "rush",
    "texte": "En douane aussi, voyager en groupe coûte moins cher.",
-   "ambiance": "humour"
+   "ambiance": "humour",
+   "media_ref": "pv:32052"
   },
   {
    "id": "p116",
    "format": "rush",
-   "texte": "Bon. Tu as tous les morceaux.",
-   "ambiance": "humour"
+   "texte": "Bon, tu as maintenant tous les morceaux du puzzle.",
+   "ambiance": "humour",
+   "media_ref": "pv:132"
   },
   {
    "id": "p117",
    "format": "rush",
-   "texte": "Maintenant, la barre entière.",
+   "texte": "Alors, sur tes trente euros, qui garde tout le reste ?",
    "ambiance": "humour",
-   "pause_apres": 1.1,
    "sons": [
     {
      "nom": "riser",
@@ -1659,21 +1714,13 @@
    ]
   },
   {
-   "id": "p118t",
-   "format": "titre",
-   "type": "titre",
-   "numero": "07",
-   "titre": "Pourquoi les jouets sont si chers ?",
-   "texte": "",
-   "duree_min": 2.6,
-   "transition": "fondu",
-   "ambiance": "revelation"
-  },
-  {
    "id": "p118",
    "format": "rush",
    "texte": "Retour à ton jouet à trente euros.",
-   "ambiance": "revelation"
+   "ambiance": "revelation",
+   "surtitre": "07 · Pourquoi les jouets sont si chers ?",
+   "transition": "fondu",
+   "media_ref": "pi:1869902"
   },
   {
    "id": "p119",
@@ -1685,7 +1732,7 @@
     "titre": "Ton jouet à 30 €",
     "total": 30,
     "unite": " €",
-    "decimales": 0,
+    "decimales": 2,
     "parts": [
      {
       "label": "?",
@@ -1694,11 +1741,12 @@
     ],
     "source": "estimation Le Vrai Prix, ordres de grandeur, d'après BBC (14/10/2026) et rapports d'ONG"
    },
-   "etiquette_schema": "Estimation · ordres de grandeur"
+   "etiquette_schema": "Estimation · ordres de grandeur",
+   "media_ref": "pi:4695337"
   },
   {
    "id": "p120",
-   "format": "ecran_partage",
+   "format": "schema",
    "texte": "D'après un reportage de la B B C, et des rapports d'O N G.",
    "ambiance": "revelation",
    "schema": {
@@ -1719,8 +1767,7 @@
      }
     ]
    },
-   "etiquette_schema": "Les sources",
-   "cote": "gauche"
+   "etiquette_schema": "Les sources"
   },
   {
    "id": "p121",
@@ -1732,7 +1779,7 @@
     "titre": "Ton jouet à 30 €",
     "total": 30,
     "unite": " €",
-    "decimales": 0,
+    "decimales": 2,
     "parts": [
      {
       "label": "TVA",
@@ -1758,26 +1805,27 @@
     "titre": "Ton jouet à 30 €",
     "total": 30,
     "unite": " €",
-    "decimales": 0,
+    "decimales": 2,
     "parts": [
      {
       "label": "TVA",
       "valeur": 5
      },
      {
-      "label": "Magasin ≈",
-      "valeur": 9,
+      "label": "Magasin",
+      "valeur": 8.65,
       "heros": true
      },
      {
       "label": "?",
-      "valeur": 16
+      "valeur": 16.35
      }
     ],
     "source": "estimation Le Vrai Prix, ordres de grandeur, d'après BBC (14/10/2026) et rapports d'ONG"
    },
    "etiquette_schema": "Où partent tes 30 €",
-   "cote": "gauche"
+   "cote": "gauche",
+   "media_ref": "pi:10383557"
   },
   {
    "id": "p123",
@@ -1789,24 +1837,24 @@
     "titre": "Ton jouet à 30 €",
     "total": 30,
     "unite": " €",
-    "decimales": 0,
+    "decimales": 2,
     "parts": [
      {
       "label": "TVA",
       "valeur": 5
      },
      {
-      "label": "Magasin ≈",
-      "valeur": 9
+      "label": "Magasin",
+      "valeur": 8.65
      },
      {
-      "label": "Marque ≈",
-      "valeur": 9,
+      "label": "Marque",
+      "valeur": 8.65,
       "heros": true
      },
      {
       "label": "?",
-      "valeur": 7
+      "valeur": 7.7
      }
     ],
     "source": "estimation Le Vrai Prix, ordres de grandeur, d'après BBC (14/10/2026) et rapports d'ONG"
@@ -1821,13 +1869,23 @@
    "couches": [
     {
      "type": "mots",
-     "texte": "Transport ≈ 3 €",
+     "texte": "Transport ≈ 2,70 €",
      "position": "haut",
      "a": 1.4,
-     "heros": "≈ 3 €"
+     "heros": "≈ 2,70 €"
     }
    ],
-   "medias": []
+   "medias": [
+    {
+     "media_ref": "pv:129250"
+    },
+    {
+     "media_ref": "pv:43658"
+    },
+    {
+     "media_ref": "wc:File:DAF XF 105 in the Philippines.jpg"
+    }
+   ]
   },
   {
    "id": "p125",
@@ -1842,7 +1900,7 @@
      "5 €",
      "0,50 €"
     ],
-    "secondes": 3
+    "secondes": 0
    },
    "sons": [
     {
@@ -1855,14 +1913,14 @@
   {
    "id": "p126",
    "format": "rush",
-   "texte": "Et là…",
+   "texte": "Pour l'usine qui a fabriqué ton jouet, il reste…",
    "ambiance": "revelation",
-   "pause_apres": 1.0
+   "pause_apres": 0.4
   },
   {
    "id": "p127",
    "format": "schema",
-   "texte": "Cinq euros. Réponse B.",
+   "texte": "Cinq euros. C'était la réponse B.",
    "ambiance": "revelation",
    "schema": {
     "type": "devine",
@@ -1872,7 +1930,7 @@
      "5 €",
      "0,50 €"
     ],
-    "secondes": 3,
+    "secondes": 0,
     "bonne": 1
    },
    "sons": [
@@ -1881,8 +1939,7 @@
      "a": 0.1,
      "volume": 0.5
     }
-   ],
-   "pause_apres": 0.8
+   ]
   },
   {
    "id": "p128",
@@ -1902,20 +1959,21 @@
     "actif": 4
    },
    "etiquette_schema": "Dans la case usine",
-   "cote": "gauche"
+   "cote": "gauche",
+   "media_ref": "pv:88220"
   },
   {
    "id": "p129",
    "format": "rush",
    "texte": "Mais dans ces cinq euros, il y a aussi des mains.",
-   "ambiance": "revelation"
+   "ambiance": "revelation",
+   "fichier": "medias/cap07b_usine_jouets_2018.png"
   },
   {
    "id": "p130",
    "format": "rush",
    "texte": "Toutes les ouvrières qui l'ont assemblé se partagent…",
-   "ambiance": "revelation",
-   "pause_apres": 0.9
+   "ambiance": "revelation"
   },
   {
    "id": "p131",
@@ -1945,7 +2003,7 @@
   {
    "id": "p132",
    "format": "rush",
-   "texte": "Et notre enquêtrice ? Après son mois sur la ligne, l'ONG a fait le calcul.",
+   "texte": "Et notre enquêtrice ? Son chiffre, tu le connais déjà.",
    "ambiance": "revelation"
   },
   {
@@ -1953,13 +2011,19 @@
    "format": "mosaique",
    "texte": "Pour chaque poupée vendue trente-cinq euros, une ouvrière de sa ligne touchait…",
    "ambiance": "revelation",
-   "pause_apres": 1.0,
-   "medias": []
+   "medias": [
+    {
+     "media_ref": "pi:299992"
+    },
+    {
+     "media_ref": "pv:267359"
+    }
+   ]
   },
   {
    "id": "p134",
    "format": "schema",
-   "texte": "un centime.",
+   "texte": "à peine plus d'un centime.",
    "ambiance": "revelation",
    "schema": {
     "type": "chiffre",
@@ -1977,15 +2041,14 @@
      "a": 0.1,
      "volume": 0.55
     }
-   ],
-   "pause_apres": 0.8
+   ]
   },
   {
    "id": "p135",
    "format": "rush",
    "texte": "Même pas le prix du ruban autour du paquet.",
    "ambiance": "revelation",
-   "pause_apres": 1.1
+   "media_ref": "pv:568"
   },
   {
    "id": "p136",
@@ -2024,7 +2087,8 @@
     "source": "DGCCRF · rappel.conso.gouv.fr"
    },
    "etiquette_schema": "3 réflexes",
-   "cote": "gauche"
+   "cote": "gauche",
+   "fichier": "medias/cap14_rappelconso.png"
   },
   {
    "id": "p138",
@@ -2038,7 +2102,14 @@
    "format": "mosaique",
    "texte": "Abonne-toi : chaque semaine, le vrai prix d'un truc que tu achètes.",
    "ambiance": "espoir",
-   "medias": []
+   "medias": [
+    {
+     "media_ref": "pv:20910"
+    },
+    {
+     "media_ref": "pi:2619380"
+    }
+   ]
   },
   {
    "id": "p140",
@@ -2048,7 +2119,8 @@
    "titre": "Mardi prochain : le vrai prix du repas de Noël",
    "texte": "Mardi prochain : le vrai prix du repas de Noël.",
    "duree_min": 3.0,
-   "ambiance": "espoir"
+   "ambiance": "espoir",
+   "media_ref": "pi:1909796"
   }
  ]
 }

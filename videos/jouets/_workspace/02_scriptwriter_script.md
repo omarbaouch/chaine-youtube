@@ -313,3 +313,94 @@ Barbie 2009. Écartés : 0,002 mm, +13 %, « tuberculose », « exploitation » 
 - **Shorts** : ne jamais utiliser p121-p135 (la barre, les 60 c, le centime). Devinettes réutilisables : D2, D3, D4, D6, D7.
 - **Héroïne** : l'enquêtrice n'est jamais nommée ni montrée de face (personne réelle non identifiée) : silhouettes de dos, plans génériques.
 - **Montage** : ne jamais réutiliser un rush (p001/p117 et p015/p084 = deux plans DIFFÉRENTS de la même idée).
+
+---
+
+## Révision du 11/12/2026 — réponse d'abord, zéro temps mort (scénariste, mode automatique)
+Lus : fiche `scriptwriter`, `monteur-chaine` (1, 7 ter, 21, 22, 23), `voix-off-emotion`, `00_lecons_analytics.md` (11/12), révision du stratège
+(11/12), mise à jour du documentaliste (11/12), `02b_fact_check.md`. **Aucun nouveau chiffre** : tout vient du fact-check du 08/12 et de la
+mise à jour du 11/12. `plans.json` modifié en place (140 → 135 plans) ; `debut` recalculé à 14 caractères/s + 0,15 s par plan, sans aucune pause.
+Durée estimée : **≈ 9 min 39**. Réponse « cinq euros, réponse B » à 8:47 = **91 %**. Fin p136-p140 : **19 s**.
+
+### Décisions consignées
+1. 0:00 = « Un centime par poupée vendue trente-cinq euros. » + « 1 CENTIME » géant dès la frame 0 (poupée générique sans marque, étiquette 35 €).
+   La nuance du documentaliste (« à peine plus d'un centime, pour une ouvrière ») est dite une fois, dans la boucle finale (p134).
+2. LA question unique : « sur les trente euros d'un jouet de Noël, qui garde tout le reste ? » (p002), rappelée p016, p084, p117 (mot pour mot), tranchée p119-p131.
+3. Devinettes dites d'une traite, sans compte à rebours ; la réponse tombe au plan suivant. Seul silence de la vidéo : coupure musicale de 0,4 s
+   à la fin de p126, avant « Cinq euros ».
+4. Fragments d'une phrase sur plusieurs plans (2-3 mots) fusionnés : p004+p005, p006+p007, p008→p014 réécrits en phrases de 7 à 14 mots ;
+   p011 et p014 coupés (redites), leur image passe en mosaïque dans p013. Années : « deux mille dix-huit » dite une seule fois (p009).
+5. Cartes de chapitre p018/p028/p048/p069/p086/p118 : texte gardé (plans parlés). p103 réécrit pour la correction « droit de douane par type
+   d'article » (avec p104). « O N G » écrit comme il se dit (p013, p050, p054, p059).
+6. Fin : boucle = même cadre et même « 1 CENTIME » qu'à la frame 0 (p134, demande du stratège ; exception assumée à « jamais le même rush »).
+
+### Courbe des émotions mise à jour (règle 21)
+| Séquence | Temps | Émotion | Comment | Image + `ambiance` + voix |
+|---|---|---|---|---|
+| 00 Accroche | 0:00-1:02 | **choc / injustice → suspense** | « un centime » à la 1re seconde, LA question des 30 €, devinette usine, le jouet à 3 € « le plus cher », une femme se fait embaucher | poupée + « 1 CENTIME », peluche sous le sapin, colis ; `tension` ; voix nette sur le chiffre, intime ensuite |
+| 01 Jouets fabriqués en Chine | 1:02-1:37 | **surprise / curiosité** | devinette 8 sur 10 dite d'une traite, « la brique, elle, est danoise » renversée | ports, conteneurs ; `enquete` ; complice |
+| 02 Brique et peluche | 1:37-2:56 | **émerveillement** | 230 °C, précision « moins qu'un cheveu », puis « comment une peluche prend sa forme ? » → « comme une chaussette » ; punch 4 500 | presse, moule, couture ; `emerveillement` ; voix admirative (plus de silence de 2 s : la musique porte l'image sous p039) |
+| 03 Labubu | 2:56-4:28 | **injustice (colère juste)** | 182 000 jouets par jour, journées, ados de 16 ans, toilettes, journée non payée ; réponse de Pop Mart | ateliers, horloges, mains ; `colere` ; sèche |
+| 04 Poupée | 4:28-5:39 | **suspense + injustice**, touche brève de tristesse | retour de l'enquêtrice, « certifiée éthique », devinette 175 h, août ; relance « un centime… et tout le reste du prix ? » | ligne de poupées, calendrier, plage ; `tension` ; plus basse |
+| 05 Dangereux ? | 5:39-7:01 | **peur pour ton enfant** | devinette 4 sur 10, aimants, garçon opéré, conseil utile | labo, aimants, hôpital ; `peur` ; rapide, jamais alarmiste |
+| 06 Taxe sur les colis | 7:01-8:12 | **amusement** | 5 € de taxes et frais > jouet à 3 €, « zéro » en conteneur ; relance « qui garde tout le reste ? » | colis, conteneurs ; `humour` ; sourire |
+| 07 Où partent tes 30 € | 8:12-9:20 | **suspense → révélation → indignation (boucle)** | barre case par case, coupure 0,4 s, « Cinq euros, réponse B » (91 %), 60 centimes, retour au centime du début | schéma qui se construit ; `revelation` ; ralentie sur chaque chiffre |
+| 08 Fin | 9:20-9:39 | **pouvoir rendu / espoir** | 3 réflexes (C E + âge, Rappel Conso, vendeur européen), question en commentaire, abonnement une fois, annonce repas de Noël | mains qui vérifient la boîte ; `espoir` ; chaleureuse |
+
+### Plans modifiés, ajoutés, coupés (ancien → nouveau texte)
+| Plan | Ancien texte | Nouveau texte |
+|---|---|---|
+| p001 (0:00) | Ce jouet, sous ton sapin, coûte trente euros. | Un centime par poupée vendue trente-cinq euros. |
+| **p001b** (ajouté, 0:04) | — | C'est ce que touchait une ouvrière de la ligne qui l'assemblait. |
+| p002 (0:08) | Mais l'usine qui l'a fabriqué, elle touche combien ? | Alors sur les trente euros d'un jouet de Noël, qui garde tout le reste ? |
+| p003 (0:14) | Dix euros, cinq euros, ou cinquante centimes ? | Pour l'usine, à ton avis : dix euros, cinq euros, ou cinquante centimes ? |
+| p004 (0:19) | Et le jouet à trois euros, | Et ce petit jouet à trois euros, commandé sur une appli… |
+| p006 (0:23) | pourquoi c'est peut-être lui | pourquoi c'est peut-être lui qui te coûte le plus cher ? |
+| p008 (0:27) | Été deux mille dix-huit. | Ce centime, on le connaît grâce à une seule femme. |
+| p009 (0:31) | Dans le sud de la Chine, | Été deux mille dix-huit : elle part dans le sud de la Chine. |
+| p010 (0:35) | une femme se fait embaucher | Elle se fait embaucher dans une usine qui fabrique des poupées. |
+| p012 (0:40) | Mais elle n'est pas là pour le salaire. | Mais elle n'est pas là pour le salaire : c'est une enquêtrice. |
+| p013 (0:45) | C'est une enquêtrice. | Elle enquête pour deux O N G, et va rester un mois sur la ligne. |
+| p015 (0:49) | À la fin, je te dirai | Ce centime, c'est son enquête qui l'a révélé, de l'intérieur. |
+| p016 (0:54) | ce qu'elle touchait, pour chaque poupée. | Et le reste de l'argent, on va le suivre jusqu'à ton sapin. |
+| p017 (0:58) | Avant ça, retourne un jouet et lis l'étiquette. | D'abord, retourne un jouet et lis d'où il vient. |
+| p019 (1:05) | combien viennent de Chine ? Cinq, huit, ou neuf ? | combien viennent de Chine : cinq, huit, ou neuf ? |
+| p036 (2:10) | Devine : à combien près ? | Devine : on taille ce moule à combien de millimètre près ? |
+| p037 (2:14) | Quatre dixièmes de millimètre, quatre centièmes, ou quatre millièmes ? | Quatre dixièmes, quatre centièmes, ou quatre millièmes de millimètre ? |
+| p041 (2:29) | Mais une peluche, elle, passe entre des mains. | Mais une peluche ne sort pas d'un moule. Comment elle prend sa forme ? |
+| p050 (3:04) | Une ONG, China Labor Watch, a enquêté dans une usine qui la fabrique. | Une O N G, China Labor Watch, a enquêté dans une usine qui la fabrique. |
+| p054 (3:24) | Cent quatre-vingt-deux mille. Par jour, selon l'estimation de l'ONG. | Cent quatre-vingt-deux mille jouets par jour, selon l'estimation de l'O N G. |
+| p059 (3:47) | Sur la ligne, l'ONG a aussi trouvé des ados de seize ans. | Sur la ligne, l'O N G a aussi trouvé des ados de seize ans. |
+| p077 (4:59) | Sur cette ligne, jusqu'à combien ? Cinquante, cent, ou cent soixante-quinze heures ? | Et sur cette ligne : cinquante, cent, ou cent soixante-quinze ? |
+| p084 (5:30) | Ce qu'elle touchait par poupée, tu le sauras à la fin. | Un centime pour une ouvrière. Et tout le reste du prix ? On y arrive. |
+| p085 (5:35) | Parce que le jouet à trois euros, lui, peut faire peur. | Mais d'abord, le jouet à trois euros. Lui, il peut faire peur. |
+| p090 (5:57) | Combien étaient dangereux ? Un sur dix, deux sur dix, ou quatre sur dix ? | Combien étaient dangereux : un sur dix, deux sur dix, ou quatre sur dix ? |
+| p102 (6:56) | Et aujourd'hui, il déclenche des taxes… plus chères que lui. | Et aujourd'hui, il déclenche des taxes et des frais plus chers que lui. |
+| p103 (7:01) | Chaque petit colis venu de hors d'Europe paie désormais trois euros de douane. | Depuis juillet, un colis venu de hors d'Europe déclenche trois euros de douane. |
+| p104 (7:07) | Par type d'article, depuis le premier juillet. | Trois euros de droit de douane par type d'article, pas par colis. |
+| p105 (7:11) | Et depuis novembre, deux euros de frais en plus. | Et depuis le premier novembre, deux euros de frais de traitement en plus. |
+| p112 (7:46) | Combien de droits de douane ? Zéro, cinq, ou douze pour cent ? | Combien de droits de douane : zéro, cinq, ou douze pour cent ? |
+| p116 (8:04) | Bon. Tu as tous les morceaux. | Bon, tu as maintenant tous les morceaux du puzzle. |
+| p117 (8:08) | Maintenant, la barre entière. | Alors, sur tes trente euros, qui garde tout le reste ? |
+| p126 (8:43) | Et là… | Pour l'usine qui a fabriqué ton jouet, il reste… |
+| p127 (8:47) | Cinq euros. Réponse B. | Cinq euros. C'était la réponse B. |
+| p132 (9:05) | Et notre enquêtrice ? Après son mois sur la ligne, l'ONG a fait le calcul. | Et notre enquêtrice ? Son chiffre, tu le connais déjà. |
+| p134 (9:15) | un centime. | à peine plus d'un centime. |
+| **p005** (coupé) | commandé sur une appli… | — |
+| **p007** (coupé) | qui te coûte le plus cher ? | — |
+| **p011** (coupé) | dans une usine de jouets. | — |
+| **p014** (coupé) | Elle va y rester un mois. | — |
+| **p023** (coupé) | Ce n'est pas nouveau : en deux mille onze, une ONG suisse disait déjà pareil. | — |
+| **p040** (coupé) | (silence 2 s : la voix se tait, on regarde) | — |
+
+Couche ou visuel seuls modifiés (pauses et comptes à rebours retirés, punchs) : p027, p039, p047, p053, p068, p080, p130, p133, p135, p136.
+
+### Minutage des relances (nouvelle question ou nouveau chiffre ; écart avec la précédente)
+p001 0:00 (1 centime) · p002 0:08 (LA question) · p003 0:13 (D1) · p004 0:18 (jouet 3 €) · p006 0:23 (« le plus cher ? ») · p015 0:49 (+26) ·
+p016 0:53 · p019 1:04 (D2) · p020 1:08 (8 sur 10) · p024 1:20 · p027 1:34 · p036 2:09 (+36, D3) · p038 2:19 (0,004 mm) · p041 2:28 (question peluche) ·
+p043 2:37 · p047 2:51 (4 500) · p052 3:14 (+23, D4) · p054 3:23 (182 000) · p059 3:46 · p061 3:54 · p068 4:24 (+30) · p077 4:58 (+34, D5) ·
+p078 5:03 (175 h) · p084 5:29 (+26, rappel de LA question) · p085 5:34 · p090 5:57 (+22, D6) · p091 6:02 (4 sur 10) · p095 6:17 · p101 6:50 (+34) ·
+p102 6:55 · p106 7:16 (+21, 5 € > 3 €) · p107 7:22 · p112 7:45 (+24, D7) · p113 7:50 (0 %) · p117 8:08 (rappel de LA question) · p125 8:39 (+31) ·
+p127 8:47 (**5 €, réponse B**) · p131 9:02 (60 centimes) · p132 9:05 · p134 9:14 (**boucle : un centime**) · p138 9:28 (question en commentaire).
+**Plus grand écart : 36 s (1:34 → 2:09). Aucune fenêtre au-delà de 60 s** : pas de relance supplémentaire à ajouter.
+Chapitres (à remesurer sur le rendu) : 0:00 · 1:02 · 1:37 · 2:29 (peluche) · 2:56 · 4:28 · 5:39 · 7:01 · 8:12 · 9:20.

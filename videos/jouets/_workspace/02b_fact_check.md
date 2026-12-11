@@ -116,3 +116,43 @@ p039, p057, p058, p061, p062-p063 (citation), p066, p097, p098, p100, p102, p105
 - p130 : « Toutes les ouvrières qui l'ont assemblé se partagent… ».
 - Courbe des émotions (séquence 03) et section D (tableau des sources) mises à jour en conséquence.
 - Format du tableau inchangé ; nombres écrits comme ils se disent. Le minutage bouge de moins de 2 s au total.
+
+## Révision du 11/12/2026
+Fact-checker, mode automatique. Vérifiés **uniquement** les plans modifiés ou ajoutés le 11/12 (tableau « ancien → nouveau » de
+`02_scriptwriter_script.md`) + la barre p119-p134, contre `01b_recherche.md` (mise à jour du 11/12) et `episodes/jouets/sources.md`.
+**Aucun nouveau chiffre** dans le script révisé. **0 ROUGE, 3 ORANGE (corrigés dans `plans.json`), le reste VERT.**
+
+| Plan | Affirmation | Verdict | Source | Correction |
+|---|---|---|---|---|
+| p001, p001b | Un centime par poupée vendue 35 €, touché par une ouvrière de la ligne | VERT | [11] Guardian/Irish Times 06/12/2018 (« €35 Ariel doll earns a Chinese worker 1c », 34,99 €) ; [10] 0,011 $ par poupée | — (« une ouvrière » est dit dès p001b ; nuance « à peine plus » en p134) |
+| p002, p117 | Jouet de Noël à 30 € | VERT (exemple) | Base de la barre [1] | Remarque : on passe de la poupée à 35 € au jouet à 30 € ; le changement de visuel (peluche, étiquette 30 €) suffit |
+| p003, p125, p127 | Usine : A 10 € · **B 5 €** · C 0,50 € ; réponse B | VERT | [1] BBC : prix usine 20 % du prix hors taxe → 5 € sur 25 € HT | Choix cohérents p003 ↔ p125 ↔ p127, bonne réponse en B (pas en A) |
+| p004, p006 | Jouet à 3 € commandé sur une appli « peut-être le plus cher » | VERT | Réponse p101-p107 : 5 € de taxes et frais [33] | — |
+| p008 | « On le connaît grâce à **une seule** femme » | ORANGE | [10][11] : le centime est un calcul des deux ONG (salaires de la ligne ÷ poupées), à partir de l'enquête d'une infiltrée ; « une seule » n'est pas dans la source | « grâce à une femme » (appliqué) |
+| p009-p013 | Été 2018, sud de la Chine, embauchée dans une usine de poupées, enquêtrice pour deux ONG, un mois sur la ligne | VERT | [11] (Heyuan, Guangdong ; un mois l'été) ; [10] Solidar Suisse + China Labor Watch | — |
+| p015 | Son enquête a révélé ce centime, de l'intérieur | VERT | [10][11] | — |
+| p019-p020 | 5, 8 ou 9 sur 10 ; « huit sur dix, en valeur » | VERT | [12] Eurostat 2024 (en valeur) | Correction ROUGE du 08/12 toujours en place |
+| p036-p038 | Moule taillé à 0,004 mm près, moins qu'un cheveu | VERT | [14] Lego 2019 | « millimètre » → « millimètres » (orthographe, appliqué) |
+| p041 | Une peluche ne sort pas d'un moule | VERT | [38] Steiff (couture) | — |
+| p050, p054, p059 | O N G China Labor Watch ; 182 000 **jouets** par jour (estimation) ; ados de 16 ans | VERT | [5] ; [6] p. 8-9 | « jouets » bien repris (mise à jour du 11/12) |
+| p077-p078 | 50, 100 ou 175 (heures sup par mois, après « trente-six par mois » en p076) ; presque 5 fois | VERT | [10] p. 4, [11] ; 175 ÷ 36 = 4,9 | Unité claire grâce à p076 et à l'écran « h » |
+| p084 | Un centime pour une ouvrière | VERT | [11] | — |
+| p090-p091 | 1, 2 ou 4 sur 10 ; quatre sur dix dangereux | VERT | [42] economie.gouv.fr 26/11/2026 (332 jouets ciblés, 40 %) | « ciblés » dit en p089 |
+| p102 | Taxes et frais plus chers que lui | VERT | [33] 3 € + 2 € = 5 € > 3 € | — |
+| p103 | « Depuis juillet, un colis venu de hors d'Europe déclenche 3 € de douane » | ORANGE | [33][43] : seulement les colis de **150 € ou moins** | « un **petit** colis » (appliqué). Remarque : « hors d'Europe » = hors Union européenne (un colis suisse ou britannique est aussi concerné) ; toléré à l'oral, écrire « hors UE » à l'écran |
+| p104 | 3 € par type d'article, pas par colis | VERT | [33][43] (par catégorie d'article, depuis le 01/07/2026) | — |
+| p105 | Depuis le 1er novembre, 2 € de frais de traitement | VERT | [33][43] | — |
+| p106 | Jouet à 3 € → 5 € de taxes et de frais | VERT | [33] exemple officiel (jouet à 15 € → 5 €) | — |
+| p112-p113 | 0, 5 ou 12 % ; zéro pour la plupart des jouets | VERT | [4] TARIC 9503 00 99 | — |
+| p121-p124 | TVA 5 € ; magasin près de 9 ; marque près de 9 ; transport un peu moins de 3 | VERT (estimation) | [1] transposé au HT : 8,65 / 8,65 / 2,70 | — |
+| p126-p127 | « Il reste » 5 € pour l'usine | VERT (estimation) | **5 + 8,65 + 8,65 + 2,70 + 5 = 30,00 €** ; douane conteneur 0 € (p113) | Barre cohérente. Note : la ligne « Usine ≈ 4,40 € » du tableau de `01b_recherche.md` §1 est une coquille (le total ferait 29,40 €) ; le script a raison avec 5 € |
+| p131 | Une soixantaine de centimes pour les ouvrières | VERT (estimation) | [5] 0,70 $ ; [10] ≈ 0,75 $ | Mention « estimation » à l'écran |
+| p132-p134 | Poupée à 35 €, une ouvrière de sa ligne : à peine plus d'un centime | VERT | [11] « barely more than 1c » | Remarque : 0,011 $ ≈ 0,95 centime d'euro en 2018 ; on suit la formule du Guardian, déjà citée à l'écran |
+
+### Autres corrections appliquées dans `plans.json`
+- p101 (couche) : renvoi « (p005) » → « (p006) », p005 ayant été coupé.
+
+### Bilan
+- **Prêt pour la production : VERT.** Aucune erreur de fait ; 3 nuances ORANGE corrigées (p008, p036, p103) + 1 renvoi interne (p101).
+- Le minutage bouge de moins de 0,5 s (un mot ajouté en p103, un retiré en p008).
+- Rappel : garder « estimation, ordres de grandeur » à l'écran pendant toute la barre (p119-p131).

@@ -15,7 +15,7 @@ def est(texte, mot):
     return round(max(0.2, (i if i >= 0 else 0) / 14.0), 1)
 
 
-DEVINE = lambda q, c, bonne=None: {"type": "devine", "question": q, "choix": c, "secondes": 3, **({"bonne": bonne} if bonne is not None else {})}
+DEVINE = lambda q, c, bonne=None: {"type": "devine", "question": q, "choix": c, "secondes": 0, **({"bonne": bonne} if bonne is not None else {})}
 TIC = [{"nom": "tick", "a": 0.2, "volume": 0.3}]
 SRC = lambda t: {"type": "source", "texte": t}
 MOTS = lambda t, a=0.2, pos="centre", heros=None: {"type": "mots", "texte": t, "position": pos, "a": a, **({"heros": heros} if heros else {})}
@@ -162,11 +162,44 @@ X = {
           {"texte": "Un vendeur européen"}], "source": "DGCCRF · rappel.conso.gouv.fr"}, "etiquette_schema": "3 réflexes"},
  "p138": {"zoom": "avant"},
 }
+# ---- Révision du 11/12/2026 (nouvelle stratégie : chiffre choc à 0 s, zéro temps mort) ----
+for _k in list(X):
+    X[_k].pop("pause_apres", None); X[_k].pop("respiration", None)
+    if X[_k].get("sons") == TIC: X[_k].pop("sons")
+X["p001"] = {"couches": [MOTS("1 CENTIME", 0.0, "centre", "1 CENTIME"), {"type": "etiquette", "texte": "Poupée vendue 35 €", "a": 0.6}],
+             "sons": [{"nom": "impact", "a": 0.03, "volume": 0.45}], "zoom": "avant"}
+X["p001b"] = {"couches": [{"type": "etiquette", "texte": "Une ouvrière · par poupée", "a": 0.4}]}
+X["p002"] = {"couches": [{"type": "etiquette", "texte": "30 €", "a": 0.4}, MOTS("QUI GARDE LE RESTE ?", 1.8, "bas", "LE RESTE")]}
+X["p003"] = {"couches": [MOTS("A · 10 €   B · 5 €   C · 0,50 €", 0.3, "centre")]}
+X["p006"] = {"punch": {"a": 0.8, "texte": "LE PLUS CHER ?"}}
+X["p008"] = {"surtitre": "Heyuan, Chine"}
+X["p009"] = {"surtitre": "Été 2018"}
+X["p015"] = {"couches": [{"type": "etiquette", "texte": "1 centime par poupée", "a": 0.3}]}
+X["p016"] = {"schema": {"type": "chiffre", "valeur": 30, "suffixe": " €", "legende": "qui garde le reste ?", "revele_a": 0.1}, "etiquette_schema": "La question"}
+X["p047"] = {**X.get("p047", {}), "punch": {"a": 2.4, "texte": "4 500"}}
+X["p084"] = {"couches": [{"type": "etiquette", "texte": "1 centime · et le reste ?", "a": 0.3}]}
+X["p117"] = {"sons": [{"nom": "riser", "a": 0.2, "volume": 0.35}]}
+X["p126"] = {"pause_apres": 0.4}
+_P = lambda *v: [dict(zip(("label", "valeur", "heros"), x)) for x in v]
+X["p119"]["schema"] = BARRE([{"label": "?", "valeur": 30}]); X["p119"]["schema"]["decimales"] = 2
+X["p121"]["schema"] = {**BARRE([{"label": "TVA", "valeur": 5, "heros": True}, {"label": "?", "valeur": 25}]), "decimales": 2}
+X["p122"]["schema"] = {**BARRE([{"label": "TVA", "valeur": 5}, {"label": "Magasin", "valeur": 8.65, "heros": True}, {"label": "?", "valeur": 16.35}]), "decimales": 2}
+X["p123"]["schema"] = {**BARRE([{"label": "TVA", "valeur": 5}, {"label": "Magasin", "valeur": 8.65}, {"label": "Marque", "valeur": 8.65, "heros": True}, {"label": "?", "valeur": 7.7}]), "decimales": 2}
+X["p124"] = {"couches": [MOTS("Transport ≈ 2,70 €", 1.4, "haut", "≈ 2,70 €")]}
+X["p134"].pop("pause_apres", None)
+# Captures de sources (release captures-jouets-4), vérifiées à l'œil le 11/12
+FICHIERS = {"p050": "medias/cap05_clw_rapport_p1.png", "p066": "medias/cap04_clw_labubu.png", "p070": "medias/cap08b_ariel_titre.png",
+            "p087": "medias/cap09_clubic_dgccrf.png", "p100": "medias/cap15_clubic_papin.png", "p104": "medias/cap12_douane_petits_colis.png",
+            "p137": "medias/cap14_rappelconso.png", "p129": "medias/cap07b_usine_jouets_2018.png", "p082": "medias/cap07_solidar_fairtoys_2018.png"}
+for _k, _f in FICHIERS.items():
+    choix.setdefault(_k, {}); choix[_k].pop("media_ref", None); choix[_k]["fichier"] = _f
+SCHEMA_SEUL = {"p025", "p120"}  # pas d'image libre exacte : schéma étiqueté seul (règle 2, dernier recours)
 # Cartes de chapitre : la carte (sans voix) PUIS un plan qui porte la voix du plan de script
-CARTES = {"p018": ("01", "Jouets fabriqués en Chine"), "p028": ("02", "Comment on fabrique une brique Lego"),
+CARTES_SURTITRES = {"p018": ("01", "Jouets fabriqués en Chine"), "p028": ("02", "Comment on fabrique une brique Lego"),
           "p048": ("03", "Labubu : qui fabrique les peluches ?"), "p069": ("04", "Poupée : combien gagne l'ouvrière ?"),
           "p086": ("05", "Jouets Temu, Shein : dangereux ?"), "p103": ("06", "Taxe de 3 € sur les colis"),
           "p118": ("07", "Pourquoi les jouets sont si chers ?")}
+CARTES = {}
 AMB = {"enquete": "suspense"}
 
 scenes = []
@@ -182,6 +215,10 @@ for p in plans:
         if c.get("carte"): sc["media_ref"] = c["carte"]
         scenes.append(sc)
         fmt = "rush"
+    if sid in CARTES_SURTITRES and fmt == "titre":
+        fmt = "rush"
+    if sid in SCHEMA_SEUL:
+        fmt = "schema"
     if sid == "p140":
         sc = {"id": sid, "format": "titre", "type": "titre", "numero": "→", "titre": "Mardi prochain : le vrai prix du repas de Noël", "texte": texte,
               "duree_min": 3.0, "ambiance": amb}
@@ -189,6 +226,10 @@ for p in plans:
         scenes.append(sc); continue
     sc = {"id": sid, "format": fmt, "texte": texte, "ambiance": amb}
     sc.update({k: v for k, v in X.get(sid, {}).items() if k != "legendes"})
+    if sid in CARTES_SURTITRES:
+        num, titre = CARTES_SURTITRES[sid]
+        sc["surtitre"] = f"{num} · {titre}"
+        sc["transition"] = "fondu"
     if fmt == "mosaique":
         meds = c.get("medias") or []
         leg = X.get(sid, {}).get("legendes", [])
@@ -196,6 +237,7 @@ for p in plans:
     elif fmt == "ecran_partage":
         sc.setdefault("cote", "gauche")
         if c.get("media_ref"): sc["media_ref"] = c["media_ref"]
+        if c.get("fichier"): sc["fichier"] = c["fichier"]
         if "schema" not in sc:  # écran partagé sans schéma défini : la phrase clé en liste
             sc["schema"] = {"type": "liste", "titre": "", "elements": [{"texte": texte, "heros": True}]}
     else:

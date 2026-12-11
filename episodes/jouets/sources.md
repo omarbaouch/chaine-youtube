@@ -59,3 +59,13 @@ Consultées le 08/12/2026 par le documentaliste. Les identifiants F01… renvoie
 39. Sante.fr, sécurité des jouets, conseils d'achat (CE, âge, aimants, piles) : https://www.sante.fr/node/1268419 [F110] (lu)
 40. Service-public.gouv.fr, « Alertes produits » (RappelConso, SignalConso, Safety Gate), 27/10/2025 : https://www.service-public.gouv.fr/particuliers/actualites/A18561?lang=fr [F111] (lu)
 41. Santé publique France, « Objets contenant des billes aimantées à tenir hors de portée des enfants », 11/06/2021 : https://www.santepubliquefrance.fr/presse/objets-contenant-des-billes-aimantees-a-tenir-hors-de-portee-des-enfants [F112] (lu)
+
+## Mise à jour du 11/12/2026
+- [5] confirmé : la page CLW dit « approximately 182,000 toys » par jour (estimation) → dire « jouets », pas « peluches ». Page modifiée le 20/02/2026.
+- [11] confirmé : poupée à 34,99 €, « barely more than 1c for every doll ».
+- [33] relu le 10/12/2026 : 2 € = frais de traitement par catégorie d'article depuis le 01/11/2026, payés par plateformes/vendeurs ; pas de date de fin.
+42. Ministère de l'Économie (DGCCRF), « Noël : quels risques pour les jouets vendus sur les plateformes en ligne ? », 26/11/2026 : https://economie.gouv.fr/actualites/noel-quels-risques-pour-les-jouets-vendus-sur-les-plateformes-en-ligne [F60-F64] (lu ; source primaire des 332 jouets / 77 % / 40 %, remplace [21][22] comme référence à l'écran)
+43. Service-public.gouv.fr, « Commerce en ligne » (frais de traitement de 2 € au 1er novembre 2026) : https://www.service-public.gouv.fr/particuliers/actualites/A19120 [F80-F83] (lu)
+44. Économie Matin, rappel du jouet LG-Imports « Shooting Military Equipment », 08/12/2026 : https://www.economiematin.fr/rappel-jouet-lg-imports-shooting-military-equipment-2026-12-0068 (lu)
+45. Selectra, « Jouets IA : appel à suspendre la vente avant Noël », 04/12/2026 : https://selectra.info/telecom/actualites/marche/jouets-ia-2026-suspension-vente-noel (lu)
+46. Euronews, « Temu s'engage à revoir ses pratiques commerciales dans l'UE après enquête de la Commission », 26/11/2026 : https://fr.euronews.com/2026/11/26/temu-sengage-a-revoir-ses-pratiques-commerciales-dans-lue-apres-enquete-de-la-commission (titre seul, non lu)

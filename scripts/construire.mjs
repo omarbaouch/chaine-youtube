@@ -101,7 +101,7 @@ const scenes = montage.scenes.map((s, i) => {
     const depart = voixDebut + dVoix + Math.round(0.2 * fps);
     s.schema = {...s.schema, depart: depart / fps};
   }
-  const dureeDevine = s.schema?.type === 'devine' ? Math.round((s.schema.depart + (s.schema.secondes ?? 3) + 1.6) * fps) : 0;
+  const dureeDevine = s.schema?.type === 'devine' ? Math.round((s.schema.depart + (s.schema.secondes ?? 3) + ((s.schema.secondes ?? 3) ? 1.6 : 0.3)) * fps) : 0;
   // Témoignage : une vraie personne parle (son d'origine du clip). Durée = extrait [debut_media, fin] ; sous-titres = citation.
   const tem = s.temoignage;
   const dClip = tem ? Math.max(1, (tem.fin ?? (s.debut_media ?? 0) + 8) - (s.debut_media ?? 0)) : 0;

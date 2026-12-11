@@ -80,12 +80,12 @@ def phrases(texte):
 def pause_apres(p):
     p = p.rstrip()
     if p.endswith("…") or p.endswith("..."):
-        return 0.9
+        return 0.5
     if p.endswith("?"):
-        return 0.55
+        return 0.4
     if p.endswith(","):
         return 0.2
-    return 0.35
+    return 0.25
 
 
 if not a_moi:

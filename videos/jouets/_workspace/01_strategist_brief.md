@@ -135,3 +135,145 @@ Hors Short : 1 centime par poupée, 0,70 $ par Labubu, la décomposition (réser
 - Paris Match Belgique, +13 % (04/12/2026) : https://www.parismatch.be/lifestyle/tendances-et-loisirs/2026/12/04/vous-voulez-acheter-des-jouets-pour-noel-voici-pourquoi-vous-devriez-absolument-le-faire-rapidement-5HAXEVYOCRH2PDSV4KRY5CTVBE/
 - Allodocteurs, TIE 18 sur 19 (2024) : https://www.allodocteurs.fr/95-percent-des-jouets-vendus-sur-temu-sont-dangereux-pour-les-enfants-36606.html
 - Tribunal du Net, Lego (29/03/2026, non sourcé) : https://www.letribunaldunet.fr/argent/pourquoi-lego-si-cher-vrai-cout-fabrication.html
+
+---
+## Révision du 11/12/2026 — nouvelle stratégie
+Décision d'Omar du 11/12 (modèle « So Expensive » d'Insider Business) : série unique « Le vrai prix de… », 1 épisode par semaine, 3 Shorts
+bandes-annonces maximum, **réponse d'abord** (le chiffre choc affiché et dit à 0 s), puis une question tranchée seulement à la fin, zéro temps
+mort, titre court = la recherche tapée, miniature = objet réel + chiffre en gros. Mode automatique : décisions prises et consignées ici.
+Lus : fiche `content-strategist`, `monteur-chaine` (1, 7 ter, 16-23), `etude-marche.md`, `00_lecons_analytics.md` (mise à jour du 11/12),
+`01b_recherche.md`, `02b_fact_check.md`, `plans.json` (140 plans). Aucun nouveau chiffre : tout vient du fact-check du 08/12.
+Sortie : **vendredi 11/12/2026, 18 h**.
+
+### 1. Accroche : le chiffre de la 1re seconde, la question, la boucle
+**Chiffre choc retenu : « un centime » par poupée vendue 35 €** (Solidar Suisse / China Labor Watch, été 2018 ; Guardian / Irish Times
+06/12/2018 ; VERT au fact-check). Pourquoi lui : c'est le plus grand écart du dossier (0,03 % du prix), il se comprend en 1 s, il porte
+l'injustice (levier n°3) et il ne dévoile pas la grande réponse (la barre, l'usine à 5 €). Écartés pour l'ouverture : 182 000 / jour
+(émerveillement mais pas d'argent), 4 sur 10 (doit être dit « testés, ciblés » : trop long pour 1 s), 5 € de taxes (moins fort).
+
+**Ouverture exacte (remplace p001-p003, la voix attaque à 0,03 s, aucune carte, aucun logo) :**
+- p001, 0:00 — image : une poupée générique sans marque, tenue par une main, étiquette « 35 € » ; **« 1 CENTIME » géant dès la frame 0**
+  (même cadre que la miniature). Voix : **« Un centime par poupée vendue trente-cinq euros. »** (7 mots)
+- p001 bis — **« C'est ce que touchait l'ouvrière qui l'assemblait. »** (la date « été deux mille dix-huit » arrive à p008, 0:20 environ)
+- p002 (la grande question, avant 0:08) — image : peluche sous le sapin, étiquette « 30 € », gros « ? » :
+  **« Alors sur les trente euros d'un jouet de Noël, qui garde tout le reste ? »**
+- p003 (D1, sans compte à rebours) — « L'usine, déjà : dix euros, cinq euros, ou cinquante centimes ? » (bonne réponse B, règle n°20 OK).
+- p004-p007 (2e fossé, inchangé) : « Et le jouet à trois euros commandé sur une appli… pourquoi c'est peut-être lui qui te coûte le plus cher ? »
+
+**LA question ouverte** : « sur tes trente euros, qui garde tout le reste ? », tranchée par la barre p119-p131.
+**Cohérence vérifiée avec p119-p134** : TVA 5 € (p121) + magasin ≈ 8,65 € (p122) + marque ≈ 8,65 € (p123) + transport ≈ 2,70 € (p124)
++ usine 5 € (p127, dont ≈ 0,60 € pour toutes les mains, p131) = **30,00 €**. Le « 4,40 € » du tableau de `01b_recherche.md` est l'usine
+*hors main-d'œuvre* (4,40 + 0,60 = 5) : pas de contradiction. **Attention écran** : si la barre affiche « ≈ 9 € · ≈ 9 € · ≈ 3 € », la somme lue
+fait 31 € ; afficher les décimales (8,65 / 8,65 / 2,70) ou des largeurs exactement proportionnelles ; la voix garde « près de neuf ».
+Position : p127 (« Cinq euros. Réponse B. ») est à 8:50 sur ≈ 9:48 = **90 %** ; après suppression des temps morts (≈ 35 s, voir §6),
+≈ 8:20 sur ≈ 9:13 = **90 %** encore. OK (> 85 %).
+
+**Ce qui change à cause de l'ouverture** (à reprendre par le scénariste, sans nouveau chiffre) : la boucle « je te dirai à la fin ce qu'elle
+touchait » est désormais dévoilée à 0 s, donc :
+- p015-p016 deviennent : « Ce centime, c'est elle qui l'a mesuré. De l'intérieur. » / « Et le reste de l'argent, on va le suivre jusqu'à ton sapin. »
+- p084 devient : « Un centime pour elle. Et les trente-quatre autres euros ? On y arrive. »
+- **Fin = boucle** (p132-p135) : « Et notre enquêtrice ? Tu te souviens du début ? » → p133 « Pour chaque poupée vendue trente-cinq euros,
+  une ouvrière de sa ligne touchait… » → p134 « **un centime.** » avec **exactement le même cadre et le même « 1 CENTIME »** qu'à la frame 0
+  (même poupée, même typo) → p135 « Même pas le prix du ruban autour du paquet. » Le spectateur revient au point de départ, mais il sait
+  maintenant où sont passés les trente euros.
+
+### 2. Titre (6 mots ou moins, formulé comme la recherche)
+1. **« Prix de fabrication d'un jouet »** (5 mots, 30 caractères) — **RETENU** : c'est la requête tapée en décembre, elle promet exactement
+   la barre de la fin.
+2. « Combien coûte un jouet à fabriquer ? » (6 mots) — même intention de recherche, forme question.
+3. « Le vrai prix d'un jouet » (5 mots) — le nom de la série, moins cherché.
+Les 3 au Test & Compare (le retenu en version A). **Place dans la série « Le vrai prix de… »** : le titre reste la recherche (règle d'Omar :
+le clic d'abord) ; la série vit 1) dans la playlist « Le vrai prix de… » (épisode ajouté le jour même), 2) dans la 1re ligne de la description :
+« Le vrai prix de… un jouet de Noël. Un centime pour l'ouvrière, et le reste de tes trente euros, case par case. », 3) dans la phrase
+d'abonnement p139 (« chaque semaine, le vrai prix d'un truc que tu achètes ») et la carte de fin p140 (« Mardi : le vrai prix du repas de
+Noël »). Pas de « Le vrai prix de… » dans le titre YouTube tant que la chaîne vit de la recherche (423 vues en 28 j, 2e source).
+
+### 3. Miniature (objet réel + un chiffre en gros, ≤ 4 mots)
+Objet : **une poupée générique sans marque** (ni Barbie, ni Ariel, ni Labubu : droits), tenue par une main d'adulte, énorme, nette, détourée,
+fond vert sapin saturé ; étiquette de prix réelle accrochée. Elle doit être l'image de p001 (promesse = 30 premières secondes, E15).
+- **A (retenue)** : **« 1 CENTIME »** géant jaune + petite étiquette « 35 € » barrée sur la poupée.
+- B : **« 35 € → 1 CENTIME »** (même poupée, l'étiquette 35 € en blanc, le centime en jaune).
+- C : peluche sous le sapin, étiquette « 30 € » + **« QUI GARDE TOUT ? »** (promet la barre, sans la montrer).
+Jamais « 5 € » ni la barre sur la miniature. Mention « contenu modifié ou synthétique » si la photo est générée.
+
+### 4. Chapitres (description YouTube ; minutage à recalculer sur le rendu)
+Les cartes `titre` disparaissent (§6) : chaque chapitre commence sur un plan parlé avec le titre en surtitre.
+| Plan | Chapitre |
+|---|---|
+| p001 | Prix de fabrication d'un jouet : 1 centime pour l'ouvrière |
+| p017 | Jouets fabriqués en Chine : 8 sur 10 (en valeur) |
+| p028 | Comment on fabrique une brique Lego |
+| p041 | Comment on fabrique une peluche |
+| p048 | Labubu : qui fabrique les peluches ? |
+| p069 | Poupée : combien gagne l'ouvrière ? |
+| p086 | Jouets Temu et plateformes : sont-ils dangereux ? (sans « Shein » : seule l'étude néerlandaise le vise) |
+| p103 | Taxe de 3 € sur les colis : combien pour ton jouet ? |
+| p118 | Pourquoi les jouets sont si chers ? Où partent tes 30 € |
+| p136 | Jouet sûr : 3 réflexes avant d'acheter |
+
+### 5. Les 3 Shorts bandes-annonces (18 h ; vidéo associée = l'épisode ; règle n°23)
+**Décision sur le centime : il n'ouvre aucun Short.** Il reste l'exclusivité de l'épisode et de sa miniature (celui qui voit la miniature
+après un Short découvre un chiffre neuf). Aucun Short ne donne la barre ni les 5 € de l'usine ni les 60 centimes. Chaque Short laisse
+ouverte la question de l'épisode (« qui garde le reste de tes trente euros ? »). 25 à 40 s, la voix attaque à 0,03 s, `chiffre` sur le plan 1,
+pas de `fin` lue, `fin_ecran` « ABONNE-TOI » 1,2 s, dernière phrase = le chiffre du début (boucle). Ordre choisi : la peur d'abord
+(week-end d'achats), l'échelle au milieu, les taxes en dernier (commandes en ligne de dernière minute).
+
+**Short 1 — dimanche 13/12, 18 h — « 4 SUR 10 »** (peur pour son enfant)
+- 0 s, affiché « 4 SUR 10 » sur un jouet bon marché sorti d'un colis : **« Quatre jouets testés sur dix : dangereux. »**
+  puis « Des jouets vendus sur des plateformes, analysés par la D G C C R F. »
+- 1) « Trois cent trente-deux jouets, ciblés parmi les plus à risque, envoyés au labo. » 2) « Aux Pays-Bas : des petites pièces qui se
+  détachent, des aimants trop puissants. » 3) « En Nouvelle-Zélande, un garçon de treize ans en a avalé près de cent. Opéré. »
+  4) « Avant d'acheter : le C E, l'âge sur la boîte, et Rappel Conso. »
+- Question laissée ouverte : « Et le jouet sûr, à trente euros en magasin : qui garde l'argent ? »
+- Dernière phrase : « Case par case, c'est dans l'épisode. Sur les plateformes : quatre sur dix, dangereux. »
+
+**Short 2 — mercredi 16/12, 18 h — « 182 000 / JOUR »** (échelle → injustice)
+- 0 s, affiché « 182 000 / JOUR » sur des peluches génériques en tas (jamais une figurine Labubu) :
+  **« Cent quatre-vingt-deux mille peluches. Par jour. »** puis « Dans une seule usine, selon l'estimation de l'ONG China Labor Watch. »
+- 1) « Embauche à huit heures moins dix. Avec les heures sup, fin au moins à huit heures et demie du soir. » 2) « Sur la ligne, des ados de
+  seize ans. Mêmes cadences que les adultes. » 3) « Une ouvrière raconte qu'on l'a grondée pour deux passages aux toilettes. »
+  4) « La marque, Pop Mart, dit enquêter. » (équilibre obligatoire)
+- Question laissée ouverte : « Et sur le prix de ta peluche, combien pour toutes ces mains ? »
+- Dernière phrase : « La réponse est dans l'épisode. Cent quatre-vingt-deux mille. Chaque jour. »
+
+**Short 3 — vendredi 18/12, 18 h — « 5 € > 3 € »** (amusement + utile)
+- 0 s, affiché « 5 € DE TAXES » au-dessus d'un jouet étiqueté « 3 € » : **« Cinq euros de taxes pour un jouet à trois euros. »**
+  puis « C'est ce que déclenche un petit colis venu de hors d'Europe. »
+- 1) « Depuis le premier juillet : trois euros de douane par type d'article. » 2) « Depuis novembre : deux euros de frais en plus. »
+  3) « La plateforme ou le vendeur paie… et peut le glisser dans ton prix. » 4) « Le même jouet en conteneur, chez un grossiste : zéro euro de douane. »
+- Question laissée ouverte : « Alors sur un jouet à trente euros en magasin, qui garde l'argent ? »
+- Dernière phrase : « Case par case dans l'épisode. Et ton jouet à trois euros ? Cinq euros de taxes. »
+Ne jamais dire « tu paies cinq euros à la douane » (fact-check p108).
+**À signaler** : si l'épisode « repas de Noël » sort bien le mardi 15/12, la règle « 3 Shorts par semaine, tous bandes-annonces de l'épisode »
+voudrait que les créneaux du mer 16 et du ven 18 lui reviennent. Consigne suivie telle quelle ici (ordre du 11/12) ; à arbitrer par la session principale.
+
+### 6. Relances et temps morts (minutage `debut` de `plans.json`)
+**Fenêtres de 60 s sans relance (nouvelle question ou nouveau chiffre)** : aucune ne dépasse 60 s sur le minutage actuel, mais trois sont
+limites et une relance disparaît avec la nouvelle ouverture :
+- **0:40-0:46 (p015-p016)** : la boucle « je te dirai ce qu'elle touchait » est dévoilée à 0 s → réécrite (§1), sinon trou de 0:23 à 0:52.
+- **1:02-1:22 (p021-p024)** : seul chiffre neuf avant la liste Lego ; **p023** (« en deux mille onze, une ONG suisse disait déjà pareil ») est une
+  redite → la couper (−6 s).
+- **2:19-3:16 (p038 → p053)** : 57 s sur la fabrication (1963, peluche, « comme une chaussette »), seul chiffre « 4 500 » à 2:53. Faire de
+  p041 une question : « Mais une peluche, elle, ne sort pas d'un moule. Combien de gestes avant ton sapin ? » (réponse montrée par les étapes
+  p042-p046, sans chiffre inventé) et passer « 4 500 » en punch à p047.
+- **5:05-6:01 (p078 → p090)** : 56 s ; p084 (« tu le sauras à la fin ») est dévoilée → réécrite (§1) en relance « Et les trente-quatre autres euros ? ».
+- **6:24-7:17 (p095 → p106)** : 53 s, tient grâce à Temu (p098) et au ministre (p100) ; ne rien rallonger ici.
+**Temps morts à supprimer** (≈ 35 s gagnées, vidéo ≈ 9 min 13) :
+- **7 comptes à rebours de 3 s** (p003, p019, p037, p053, p077, p090, p112) : les 3 réponses s'affichent avec la voix, la bonne s'allume
+  dès la phrase suivante ; un simple « tic » sonore (0,3 s) au maximum. −21 s.
+- **Silence de 2 s** p040 (voix muette) : supprimer le plan ; la machine passe sous la fin de p039. −2 s.
+- **Pauses de 1,1 s en fin de séquence** p016, p027, p047, p068, p085, p102, p117, p135 : 0 s ; le changement de musique se fait sur la
+  coupe. **Pauses de 0,8-1,0 s** p080, p126, p130, p133, p134 : 0 s. **Une seule exception** : coupure nette de la musique 0,4 s avant
+  « Cinq euros. Réponse B. » (p127), la vraie révélation (règle 7 ter). −12 s environ.
+- **Cartes `titre`** p018, p028, p048, p069, p086, p103, p118 : passer en `rush` parlé avec le titre du chapitre en `surtitre` (règle du
+  00_lecons n°3). p140 (carte de fin) garde un plan parlé de 5 s pour l'écran de fin YouTube, pas plus.
+- Pas d'intro, pas de logo, pas de musique avant la voix : la voix attaque à 0,03 s sur p001.
+
+### Décisions consignées (mode automatique, 11/12/2026)
+1. Chiffre de la 1re seconde : **« Un centime par poupée vendue trente-cinq euros. »** ; question : « qui garde tout le reste des trente euros ? » ;
+   réponse = la barre (p119-p131, 90 %) ; fin = retour au même « 1 CENTIME » qu'à la frame 0.
+2. Titre : **« Prix de fabrication d'un jouet »** ; la série « Le vrai prix de… » en playlist, description, abonnement et carte de fin.
+3. Miniature A : poupée générique + **« 1 CENTIME »** ; B « 35 € → 1 CENTIME » ; C « QUI GARDE TOUT ? ».
+4. Shorts : dim 13 « 4 sur 10 », mer 16 « 182 000 / jour », ven 18 « 5 € de taxes > jouet 3 € » ; le centime n'ouvre aucun Short.
+5. Temps morts : zéro compte à rebours, zéro pause, zéro carte muette, sauf 0,4 s de coupure musicale avant p127.
+6. Barre à l'écran avec décimales (somme lue = 30 €). Aucun nouveau chiffre introduit.

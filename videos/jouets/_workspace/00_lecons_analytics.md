@@ -35,3 +35,33 @@ Source : `bmo-studio-link/stats/LEVRAIPRIX/dernier.md` du 07/12/2026 17 h 09 UTC
 5. Aucune réponse chiffrée avant sa révélation ; la grande réponse après 85 % de la vidéo, avec le plus beau moment visuel (pic de relecture du cacao).
 6. Titre = la question tapée par les parents ; chapitres = requêtes ; miniature = vrai jouet + main, ≤ 5 mots, chiffre vrai.
 7. Shorts : format « Devine le prix » (quiz A/B/C, T8), 1re phrase ≤ 8 mots, jamais la réponse principale de la vidéo ; plein écran vertical.
+
+---
+# Mise à jour du 11/12/2026 (routine épisode, stats `dernier.md` du 11/12 08 h 14 UTC) — NOUVELLE STRATÉGIE « So Expensive »
+Chaîne : 15 abonnés (+2 en 7 j), 16 342 vues, **16,1 h de vidéos longues sur 365 j** (seuil 2027 : 8 000 h). Sources 28 j : Shorts 4 310,
+**recherche YouTube 423 (2e source)**, accueil 206, suggestions 104.
+
+## Ce qui a marché
+- **Vidéos longues = 35 % des heures avec 4 % des vues** : chaque minute regardée d'un épisode vaut bien plus que 10 Shorts pour la monétisation.
+- **Cacao** reste le modèle : rétention relative 0,62, 67 % à 30 s, pic de relecture à 6:49 (la révélation finale). Il s'ouvre sur un fait (« le cacao a
+  perdu près de 60 % »), pas sur une question.
+- **Électricité** (05/12) : 47 % regardé (≈ 5 min 22 en moyenne) mais 9 vues seulement pour 255 impressions : **le clic est le goulot**.
+- **Shorts au-dessus de la moyenne** (212 vues) : tous « un achat courant + combien / qui touche quoi » (capsules 1 137, beurre 1 020, cigarettes 996,
+  Ormuz 978, planteur 748). Le seul Short ouvert sur un FAIT (Ormuz, « ton plein se joue à 5 000 km ») : Restés 50 %, le double de la moyenne.
+
+## Où les gens partent, et pourquoi
+| Moment | Vidéos | Perte | Cause probable | Règle appliquée aux jouets |
+|---|---|---|---|---|
+| 0:13-0:14 | capsules, cacao, baguette | −20 pts | fin de l'accroche-question, rien de neuf, mise en place | ouverture = LE chiffre choc dit et affiché à 0 s, puis la question qui n'est tranchée qu'à la fin ; aucun silence, aucun compte à rebours |
+| 0:40-0:59 | capsules, baguette | −6 à −12 pts | explication avant le premier rebondissement | 2e chiffre fort avant 0:45 |
+| 1:23 / 2:09 | cacao, capsules | −5 à −8 pts | même ton trop longtemps | relance (question ou chiffre neuf) au moins toutes les 60 s, vérifiée sur le minutage du rendu |
+| clic | toutes (1,8 à 3,9 %) | — | miniature et titre | titre ≤ 6 mots = la recherche tapée ; miniature = objet réel + chiffre en gros |
+| Shorts | Restés 23-30 % | 3 sur 4 balayent | ouverture-question | chiffre choc dès la 1re seconde (règle n°23), 3 Shorts bandes-annonces seulement |
+
+## Règles pour cet épisode (transmises au stratège et au scénariste)
+1. 0:00 : le chiffre le plus surprenant, en gros, dit dans la première phrase (réponse d'abord). Pas d'intro, pas de logo, pas de carte titre muette.
+2. Juste après : UNE question ouverte, tranchée après 85 % (la barre complète « où partent tes 30 € »). La fin renvoie au chiffre du début.
+3. Supprimer les temps morts : pas de compte à rebours silencieux, pas de `pause_apres`, cartes de chapitre remplacées par un surtitre sur un plan parlé.
+4. Relance toutes les ≤ 60 s.
+5. Titre ≤ 6 mots formulé comme la recherche ; chapitres = requêtes.
+6. 3 Shorts bandes-annonces (mercredi, vendredi, dimanche 18 h) : chiffre choc dans la 1re seconde, jamais la réponse principale, fin qui renvoie à l'épisode.

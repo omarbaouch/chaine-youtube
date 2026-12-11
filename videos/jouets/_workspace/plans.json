@@ -2,8 +2,36 @@
  {
   "id": "p001",
   "debut": "0:00",
-  "texte": "Ce jouet, sous ton sapin, coûte trente euros.",
-  "visuel": "Une main d'adulte pose une peluche générique (ours, sans marque) au pied d'un sapin illuminé ; une étiquette de prix pend au ruban",
+  "texte": "Un centime par poupée vendue trente-cinq euros.",
+  "visuel": "Une main d'adulte tient une poupée générique (sans marque, sans logo) devant un sapin illuminé ; étiquette de prix « 35 € » accrochée à la boîte",
+  "recherche": [
+   "hand holding doll christmas tree",
+   "doll in box price tag",
+   "girl doll toy close up christmas lights"
+  ],
+  "format": "rush",
+  "ambiance": "tension",
+  "couche": "IMAGE DE LA MINIATURE dès la frame 0 ; « 1 CENTIME » GÉANT jaune dès la frame 0 (même cadre et même typo qu'en p134) ; petite étiquette « 35 € » ; voix à 0,03 s, aucune intro, aucun logo ; source « Solidar Suisse / China Labor Watch, 2018 » [10][11]"
+ },
+ {
+  "id": "p001b",
+  "debut": "0:04",
+  "texte": "C'est ce que touchait une ouvrière de la ligne qui l'assemblait.",
+  "visuel": "Mains d'ouvrière qui assemblent des poupées génériques sur une ligne d'usine, gros plan",
+  "recherche": [
+   "workers assembling dolls factory",
+   "doll factory assembly line hands",
+   "toy factory worker hands dolls"
+  ],
+  "format": "rush",
+  "ambiance": "tension",
+  "couche": "« 1 CENTIME » reste en coin ; étiquette « une ouvrière · par poupée »"
+ },
+ {
+  "id": "p002",
+  "debut": "0:08",
+  "texte": "Alors sur les trente euros d'un jouet de Noël, qui garde tout le reste ?",
+  "visuel": "Une main d'adulte pose une peluche générique (ours, sans marque) au pied d'un sapin illuminé ; étiquette « 30 € » au ruban",
   "recherche": [
    "hand placing teddy bear under christmas tree",
    "teddy bear christmas tree lights",
@@ -11,26 +39,12 @@
   ],
   "format": "rush",
   "ambiance": "tension",
-  "couche": "IMAGE DE LA MINIATURE dès la frame 0 ; pastille orange « 30 € » posée sur l'étiquette réelle ; punch « 30 € »"
- },
- {
-  "id": "p002",
-  "debut": "0:03",
-  "texte": "Mais l'usine qui l'a fabriqué, elle touche combien ?",
-  "visuel": "Usine de jouets, plan large : une longue ligne d'ouvrières penchées sur des jouets",
-  "recherche": [
-   "toy factory assembly line workers",
-   "toy factory production line china",
-   "workers assembling toys factory"
-  ],
-  "format": "rush",
-  "ambiance": "tension",
-  "couche": "**GRANDE QUESTION** (avant 0:08) ; gros « ? » orange sur l'usine"
+  "couche": "**LA GRANDE QUESTION** (avant 0:08), tranchée par la barre p119-p131 ; pastille « 30 € » sur l'étiquette réelle + gros « ? » orange"
  },
  {
   "id": "p003",
-  "debut": "0:07",
-  "texte": "Dix euros, cinq euros, ou cinquante centimes ?",
+  "debut": "0:14",
+  "texte": "Pour l'usine, à ton avis : dix euros, cinq euros, ou cinquante centimes ?",
   "visuel": "Retour sur la même peluche, gros plan, lumières du sapin floues",
   "recherche": [
    "teddy bear close up christmas bokeh",
@@ -39,13 +53,13 @@
   ],
   "format": "rush",
   "ambiance": "tension",
-  "couche": "**D1** : trois GROS chiffres posés SUR la peluche au rythme de la voix, « A · 10 € » « B · 5 € » « C · 0,50 € » (120 px, contour noir) ; AUCUNE case allumée ; compte à rebours 3 s ; pas de panneau. Réponse p127"
+  "couche": "**D1** dite d'une traite : trois GROS chiffres posés SUR la peluche au rythme de la voix, « A · 10 € » « B · 5 € » « C · 0,50 € » (120 px, contour noir) ; AUCUNE case allumée ; pas de compte à rebours (un « tic » 0,3 s au plus) ; réponse p127"
  },
  {
   "id": "p004",
-  "debut": "0:13",
-  "texte": "Et le jouet à trois euros,",
-  "visuel": "Pouce qui fait défiler une appli d'achat (écran flou, aucun logo), petit jouet à « 3 € »",
+  "debut": "0:19",
+  "texte": "Et ce petit jouet à trois euros, commandé sur une appli…",
+  "visuel": "2 plans : pouce qui fait défiler une appli d'achat (écran flou, aucun logo), petit jouet à 3 € ; sachet de colis gris posé devant une porte",
   "recherche": [
    "scrolling shopping app phone close up",
    "online shopping smartphone toys",
@@ -56,24 +70,10 @@
   "couche": "étiquette « 3 € »"
  },
  {
-  "id": "p005",
-  "debut": "0:16",
-  "texte": "commandé sur une appli…",
-  "visuel": "Sachet de colis gris posé devant une porte",
-  "recherche": [
-   "plastic parcel bag doorstep",
-   "delivery package at front door",
-   "parcel on doormat"
-  ],
-  "format": "rush",
-  "ambiance": "tension",
-  "couche": "—"
- },
- {
   "id": "p006",
-  "debut": "0:18",
-  "texte": "pourquoi c'est peut-être lui",
-  "visuel": "Petit jouet en plastique bon marché sorti du sachet, sur une table",
+  "debut": "0:23",
+  "texte": "pourquoi c'est peut-être lui qui te coûte le plus cher ?",
+  "visuel": "Petit jouet en plastique bon marché sorti du sachet, puis ses petites pièces éparpillées, gros plan",
   "recherche": [
    "cheap plastic toy unboxing",
    "plastic toy unboxing table",
@@ -81,26 +81,12 @@
   ],
   "format": "rush",
   "ambiance": "tension",
-  "couche": "**2e fossé (0:13-0:22, pile dans le creux habituel)** ; réponse p101"
- },
- {
-  "id": "p007",
-  "debut": "0:20",
-  "texte": "qui te coûte le plus cher ?",
-  "visuel": "Petites pièces de ce jouet éparpillées, gros plan",
-  "recherche": [
-   "cheap plastic toy small parts table",
-   "small plastic toy pieces close up",
-   "tiny plastic parts macro"
-  ],
-  "format": "rush",
-  "ambiance": "tension",
-  "couche": "annotation « ? » sur une petite pièce ; punch « LE PLUS CHER ? »"
+  "couche": "**2e fossé** ; annotation « ? » sur une petite pièce ; punch « LE PLUS CHER ? » ; réponse p101"
  },
  {
   "id": "p008",
-  "debut": "0:23",
-  "texte": "Été deux mille dix-huit.",
+  "debut": "0:27",
+  "texte": "Ce centime, on le connaît grâce à une femme.",
   "visuel": "Zone industrielle chinoise, toits d'usines, plan aérien",
   "recherche": [
    "china factory district aerial",
@@ -109,12 +95,12 @@
   ],
   "format": "rush",
   "ambiance": "tension",
-  "couche": "surtitre « Heyuan, Chine · été 2018 »"
+  "couche": "surtitre « Heyuan, Chine »"
  },
  {
   "id": "p009",
-  "debut": "0:25",
-  "texte": "Dans le sud de la Chine,",
+  "debut": "0:31",
+  "texte": "Été deux mille dix-huit : elle part dans le sud de la Chine.",
   "visuel": "Rue d'une ville industrielle chinoise, ouvriers à vélo",
   "recherche": [
    "chinese industrial town street",
@@ -123,12 +109,12 @@
   ],
   "format": "rush",
   "ambiance": "tension",
-  "couche": "—"
+  "couche": "surtitre « été 2018 » (seule fois où l'année est dite)"
  },
  {
   "id": "p010",
-  "debut": "0:27",
-  "texte": "une femme se fait embaucher",
+  "debut": "0:35",
+  "texte": "Elle se fait embaucher dans une usine qui fabrique des poupées.",
   "visuel": "Silhouette de femme vue de dos qui franchit le portail d'une usine au petit matin (visage invisible)",
   "recherche": [
    "woman walking into factory gate",
@@ -137,26 +123,12 @@
   ],
   "format": "rush",
   "ambiance": "tension",
-  "couche": "**H** présentée (0:27) ; cercle bleu acier qui suit la silhouette"
- },
- {
-  "id": "p011",
-  "debut": "0:30",
-  "texte": "dans une usine de jouets.",
-  "visuel": "3 plans : mains qui assemblent des poupées génériques ; bac de têtes de poupées ; poupées alignées sur un tapis",
-  "recherche": [
-   "doll factory assembly hands",
-   "doll heads factory",
-   "dolls on conveyor belt factory"
-  ],
-  "format": "mosaique",
-  "ambiance": "tension",
-  "couche": "étiquette « une usine de poupées »"
+  "couche": "**H** présentée (≈ 0:26) ; cercle bleu acier qui suit la silhouette"
  },
  {
   "id": "p012",
-  "debut": "0:32",
-  "texte": "Mais elle n'est pas là pour le salaire.",
+  "debut": "0:40",
+  "texte": "Mais elle n'est pas là pour le salaire : c'est une enquêtrice.",
   "visuel": "Gros plan sur des mains d'ouvrière qui travaillent vite",
   "recherche": [
    "factory worker hands close up",
@@ -169,9 +141,9 @@
  },
  {
   "id": "p013",
-  "debut": "0:35",
-  "texte": "C'est une enquêtrice.",
-  "visuel": "Une ouvrière de dos sur la ligne, travelling lent qui la suit",
+  "debut": "0:45",
+  "texte": "Elle enquête pour deux O N G, et va rester un mois sur la ligne.",
+  "visuel": "2 plans : une ouvrière de dos sur la ligne, travelling lent qui la suit ; pages d'un calendrier qui tournent",
   "recherche": [
    "woman worker back view factory",
    "female factory worker walking line",
@@ -182,23 +154,9 @@
   "couche": "surtitre « Enquêtrice · Solidar Suisse et China Labor Watch » [10][11]"
  },
  {
-  "id": "p014",
-  "debut": "0:37",
-  "texte": "Elle va y rester un mois.",
-  "visuel": "2 plans : pages d'un calendrier qui tournent ; la ligne de poupées qui avance",
-  "recherche": [
-   "calendar pages turning",
-   "desk calendar close up",
-   "dolls assembly line moving"
-  ],
-  "format": "mosaique",
-  "ambiance": "tension",
-  "couche": "—"
- },
- {
   "id": "p015",
-  "debut": "0:40",
-  "texte": "À la fin, je te dirai",
+  "debut": "0:49",
+  "texte": "Ce centime, c'est son enquête qui l'a révélé, de l'intérieur.",
   "visuel": "Poupée générique dans sa boîte, en rayon de magasin",
   "recherche": [
    "doll box toy store shelf",
@@ -207,13 +165,13 @@
   ],
   "format": "rush",
   "ambiance": "tension",
-  "couche": "**Q / boucle H**"
+  "couche": "**boucle H** : pastille « 1 CENTIME » sur la poupée en boîte"
  },
  {
   "id": "p016",
-  "debut": "0:42",
-  "texte": "ce qu'elle touchait, pour chaque poupée.",
-  "visuel": "À gauche : gros plan sur l'étiquette de prix de la boîte ; à droite : grosse pastille « ? € par poupée »",
+  "debut": "0:54",
+  "texte": "Et le reste de l'argent, on va le suivre jusqu'à ton sapin.",
+  "visuel": "À gauche : gros plan sur l'étiquette de prix de la boîte ; à droite : pastille « 30 € → ? »",
   "recherche": [
    "price tag toy box close up",
    "toy price label",
@@ -221,12 +179,12 @@
   ],
   "format": "ecran_partage",
   "ambiance": "tension",
-  "couche": "pastille « ? € par poupée » ; réponse p134. Fin de séquence : pause 1,1 s, la musique change"
+  "couche": "**relance de LA question** ; pastille « 30 € → ? » ; réponse p119-p131 ; pas de pause, la musique change sur la coupe"
  },
  {
   "id": "p017",
-  "debut": "0:46",
-  "texte": "Avant ça, retourne un jouet et lis l'étiquette.",
+  "debut": "0:58",
+  "texte": "D'abord, retourne un jouet et lis d'où il vient.",
   "visuel": "Mains qui retournent une boîte de jouet et cherchent la mention d'origine",
   "recherche": [
    "hands turning toy box",
@@ -239,7 +197,7 @@
  },
  {
   "id": "p018",
-  "debut": "0:49",
+  "debut": "1:02",
   "texte": "Sur dix jouets qui arrivent en Europe…",
   "visuel": "Carte chapitre sur fond de port à conteneurs flouté",
   "recherche": [
@@ -253,8 +211,8 @@
  },
  {
   "id": "p019",
-  "debut": "0:52",
-  "texte": "combien viennent de Chine ? Cinq, huit, ou neuf ?",
+  "debut": "1:05",
+  "texte": "combien viennent de Chine : cinq, huit, ou neuf ?",
   "visuel": "Porte-conteneurs qui entre au port, flouté en fond",
   "recherche": [
    "container ship entering port",
@@ -263,11 +221,11 @@
   ],
   "format": "schema",
   "ambiance": "enquete",
-  "couche": "**D2** schéma `devine` : « 5 » · « 8 » · « 9 » sur 10, compte à rebours 3 s, aucune case allumée"
+  "couche": "**D2** dite d'une traite, schéma `devine` : « 5 » · « 8 » · « 9 » sur 10, pas de compte à rebours, aucune case allumée ; réponse au plan suivant"
  },
  {
   "id": "p020",
-  "debut": "0:59",
+  "debut": "1:08",
   "texte": "Huit. Huit sur dix, en valeur, selon Eurostat.",
   "visuel": "Grue qui décharge un conteneur au port",
   "recherche": [
@@ -281,7 +239,7 @@
  },
  {
   "id": "p021",
-  "debut": "1:02",
+  "debut": "1:12",
   "texte": "Des peluches, des poupées, des petites voitures, par conteneurs entiers.",
   "visuel": "3 plans : peluches en vrac en usine ; poupées en cartons ; petites voitures sur une ligne",
   "recherche": [
@@ -295,7 +253,7 @@
  },
  {
   "id": "p022",
-  "debut": "1:07",
+  "debut": "1:17",
   "texte": "Et parmi eux, il y a peut-être ceux de ton sapin.",
   "visuel": "Sapin de Noël avec des paquets, plan large dans un salon",
   "recherche": [
@@ -308,22 +266,8 @@
   "couche": "—"
  },
  {
-  "id": "p023",
-  "debut": "1:11",
-  "texte": "Ce n'est pas nouveau : en deux mille onze, une ONG suisse disait déjà pareil.",
-  "visuel": "À gauche : couverture du dossier « Jouets » de la Déclaration de Berne (2011) recadrée ; à droite : « 2011 : 80 % des jouets produits en Chine »",
-  "recherche": [
-   "old report document",
-   "archive document pages",
-   "printed brochure close up"
-  ],
-  "format": "ecran_partage",
-  "ambiance": "enquete",
-  "couche": "source [3]"
- },
- {
   "id": "p024",
-  "debut": "1:17",
+  "debut": "1:21",
   "texte": "Tu te dis : la petite brique danoise, elle, est faite au Danemark.",
   "visuel": "Briques de construction en plastique génériques en vrac (aucun logo visible)",
   "recherche": [
@@ -337,7 +281,7 @@
  },
  {
   "id": "p025",
-  "debut": "1:22",
+  "debut": "1:26",
   "texte": "Pas tout à fait. Lego a six usines dans le monde.",
   "visuel": "À gauche : capture de la page « From Production to Play » (avril 2025) recadrée sur le texte, sans logo ; à droite : liste",
   "recherche": [
@@ -351,7 +295,7 @@
  },
  {
   "id": "p026",
-  "debut": "1:27",
+  "debut": "1:29",
   "texte": "Dont une en Chine. Et une autre, ouverte l'an dernier, au Vietnam.",
   "visuel": "2 plans : zone industrielle en Chine ; grande usine moderne au Vietnam, vue aérienne",
   "recherche": [
@@ -365,7 +309,7 @@
  },
  {
   "id": "p027",
-  "debut": "1:32",
+  "debut": "1:34",
   "texte": "Et à l'intérieur, attends de voir la machine.",
   "visuel": "Presse à injection industrielle en marche, plan large",
   "recherche": [
@@ -375,11 +319,11 @@
   ],
   "format": "rush",
   "ambiance": "enquete",
-  "couche": "**RH** ; fin de séquence : pause 1,1 s, musique qui change"
+  "couche": "**RH** ; pas de pause, la musique change sur la coupe"
  },
  {
   "id": "p028",
-  "debut": "1:36",
+  "debut": "1:37",
   "texte": "Au départ, il n'y a que ça : des granulés de plastique.",
   "visuel": "Carte chapitre sur gros plan de granulés qui coulent",
   "recherche": [
@@ -407,7 +351,7 @@
  },
  {
   "id": "p030",
-  "debut": "1:45",
+  "debut": "1:44",
   "texte": "Ils glissent dans une machine, et fondent à deux cent trente degrés.",
   "visuel": "Trémie d'une presse à injection qui avale les granulés",
   "recherche": [
@@ -421,7 +365,7 @@
  },
  {
   "id": "p031",
-  "debut": "1:50",
+  "debut": "1:49",
   "texte": "Une presse pousse le plastique fondu dans un moule en acier.",
   "visuel": "À gauche : presse qui se referme ; à droite : schéma",
   "recherche": [
@@ -435,7 +379,7 @@
  },
  {
   "id": "p032",
-  "debut": "1:54",
+  "debut": "1:53",
   "texte": "Sous des centaines de tonnes de pression.",
   "visuel": "Gros plan sur le bloc de moule qui serre",
   "recherche": [
@@ -449,7 +393,7 @@
  },
  {
   "id": "p033",
-  "debut": "1:58",
+  "debut": "1:56",
   "texte": "Une dizaine de secondes plus tard, le moule s'ouvre…",
   "visuel": "2 plans : le moule qui s'ouvre ; les pièces éjectées",
   "recherche": [
@@ -463,7 +407,7 @@
  },
  {
   "id": "p034",
-  "debut": "2:02",
+  "debut": "2:00",
   "texte": "et les briques tombent dans un bac, toutes pareilles.",
   "visuel": "Pièces en plastique qui tombent dans un bac",
   "recherche": [
@@ -477,7 +421,7 @@
  },
  {
   "id": "p035",
-  "debut": "2:05",
+  "debut": "2:04",
   "texte": "Pour qu'elles s'emboîtent toutes, le moule doit être d'une précision folle.",
   "visuel": "Macro sur l'empreinte d'un moule en acier poli",
   "recherche": [
@@ -492,7 +436,7 @@
  {
   "id": "p036",
   "debut": "2:10",
-  "texte": "Devine : à combien près ?",
+  "texte": "Devine : on taille ce moule à combien de millimètres près ?",
   "visuel": "Machine d'usinage qui taille un moule en acier, étincelles de lubrifiant",
   "recherche": [
    "precision machining close up",
@@ -505,8 +449,8 @@
  },
  {
   "id": "p037",
-  "debut": "2:12",
-  "texte": "Quatre dixièmes de millimètre, quatre centièmes, ou quatre millièmes ?",
+  "debut": "2:14",
+  "texte": "Quatre dixièmes, quatre centièmes, ou quatre millièmes de millimètre ?",
   "visuel": "Main qui tient une brique générique, floutée en fond",
   "recherche": [
    "hand holding toy brick close up",
@@ -515,7 +459,7 @@
   ],
   "format": "schema",
   "ambiance": "emerveillement",
-  "couche": "schéma `devine` « 0,4 mm » · « 0,04 mm » · « 0,004 mm », aucune case allumée ; compte à rebours 3 s"
+  "couche": "**D3** dite d'une traite, schéma `devine` « 0,4 mm » · « 0,04 mm » · « 0,004 mm », aucune case allumée ; pas de compte à rebours ; réponse au plan suivant"
  },
  {
   "id": "p038",
@@ -543,26 +487,12 @@
   ],
   "format": "rush",
   "ambiance": "emerveillement",
-  "couche": "surtitre « 1963 » ; source [20]"
- },
- {
-  "id": "p040",
-  "debut": "2:27",
-  "texte": "(silence 2 s : la voix se tait, on regarde)",
-  "visuel": "Bras robotisé qui emporte un bac de pièces, plan large",
-  "recherche": [
-   "robotic arm factory boxes",
-   "automated factory robot",
-   "robot carrying bin factory"
-  ],
-  "format": "mosaique",
-  "ambiance": "emerveillement",
-  "couche": "silence de voix 2 s ; la musique monte"
+  "couche": "surtitre « 1963 » ; source [20] ; le bras robotisé (ancien p040) passe en 2e moitié du plan, sous la voix"
  },
  {
   "id": "p041",
-  "debut": "2:30",
-  "texte": "Mais une peluche, elle, passe entre des mains.",
+  "debut": "2:29",
+  "texte": "Mais une peluche ne sort pas d'un moule. Comment elle prend sa forme ?",
   "visuel": "Machine à coudre industrielle, mains qui guident un tissu duveteux",
   "recherche": [
    "sewing plush fabric machine",
@@ -571,11 +501,11 @@
   ],
   "format": "rush",
   "ambiance": "emerveillement",
-  "couche": "—"
+  "couche": "**relance (question)** ; réponse p043 « comme une chaussette »"
  },
  {
   "id": "p042",
-  "debut": "2:33",
+  "debut": "2:34",
   "texte": "On découpe le tissu au gabarit, dans le sens du poil.",
   "visuel": "Découpe de tissu peluche sur une table d'atelier",
   "recherche": [
@@ -645,7 +575,7 @@
  },
  {
   "id": "p047",
-  "debut": "2:53",
+  "debut": "2:51",
   "texte": "Imagine ces gestes, dans une usine de quatre mille cinq cents personnes.",
   "visuel": "Atelier immense : rangées de machines à coudre, plan large",
   "recherche": [
@@ -655,11 +585,11 @@
   ],
   "format": "mosaique",
   "ambiance": "emerveillement",
-  "couche": "**RH** ; fin de séquence : pause 1,1 s, la musique bascule (colère)"
+  "couche": "**RH** ; punch « 4 500 » ; pas de pause, la musique bascule (colère) sur la coupe"
  },
  {
   "id": "p048",
-  "debut": "2:59",
+  "debut": "2:56",
   "texte": "Celle d'une peluche que tout le monde s'arrache : Labubu.",
   "visuel": "Carte chapitre sur un tas de peluches génériques flouté",
   "recherche": [
@@ -673,7 +603,7 @@
  },
  {
   "id": "p049",
-  "debut": "3:03",
+  "debut": "3:01",
   "texte": "En boutique, entre quinze et vingt-cinq euros.",
   "visuel": "Rayon de peluches génériques en boutique, étiquettes de prix",
   "recherche": [
@@ -687,8 +617,8 @@
  },
  {
   "id": "p050",
-  "debut": "3:06",
-  "texte": "Une ONG, China Labor Watch, a enquêté dans une usine qui la fabrique.",
+  "debut": "3:04",
+  "texte": "Une O N G, China Labor Watch, a enquêté dans une usine qui la fabrique.",
   "visuel": "À gauche : couverture du rapport « Labubu, Unboxed » recadrée sur le titre et la date (sans la figurine) ; à droite : date",
   "recherche": [
    "report document close up",
@@ -701,7 +631,7 @@
  },
  {
   "id": "p051",
-  "debut": "3:11",
+  "debut": "3:09",
   "texte": "Surtout des femmes de la campagne, souvent de plus de cinquante ans.",
   "visuel": "Ouvrière d'âge mûr à sa machine à coudre, de dos ou de profil",
   "recherche": [
@@ -715,7 +645,7 @@
  },
  {
   "id": "p052",
-  "debut": "3:16",
+  "debut": "3:14",
   "texte": "Combien de jouets sortent de cette usine, chaque jour ?",
   "visuel": "Tapis roulant chargé de peluches",
   "recherche": [
@@ -729,7 +659,7 @@
  },
  {
   "id": "p053",
-  "debut": "3:21",
+  "debut": "3:18",
   "texte": "Dix-huit mille, cent quatre-vingt-deux mille, ou un million huit cent mille ?",
   "visuel": "Fond flouté de l'atelier",
   "recherche": [
@@ -739,12 +669,12 @@
   ],
   "format": "schema",
   "ambiance": "colere",
-  "couche": "schéma `devine` « 18 000 » · « 182 000 » · « 1 800 000 », aucune case allumée ; compte à rebours 3 s"
+  "couche": "**D4** dite d'une traite, schéma `devine` « 18 000 » · « 182 000 » · « 1 800 000 », aucune case allumée ; pas de compte à rebours ; réponse au plan suivant"
  },
  {
   "id": "p054",
-  "debut": "3:28",
-  "texte": "Cent quatre-vingt-deux mille. Par jour, selon l'estimation de l'ONG.",
+  "debut": "3:24",
+  "texte": "Cent quatre-vingt-deux mille jouets par jour, selon l'estimation de l'O N G.",
   "visuel": "Montagne de peluches dans un entrepôt d'usine",
   "recherche": [
    "mountain of stuffed toys factory",
@@ -753,11 +683,11 @@
   ],
   "format": "rush",
   "ambiance": "colere",
-  "couche": "**R D4** : punch « 182 000 / JOUR » ; source « estimation China Labor Watch » [5]"
+  "couche": "**R D4** : punch « 182 000 JOUETS / JOUR (estimation) » ; source « estimation China Labor Watch » [5]"
  },
  {
   "id": "p055",
-  "debut": "3:32",
+  "debut": "3:29",
   "texte": "Pour tenir ce rythme, l'embauche est à huit heures moins dix.",
   "visuel": "À gauche : horloge d'usine / pointeuse ; à droite : frise horaire",
   "recherche": [
@@ -771,7 +701,7 @@
  },
  {
   "id": "p056",
-  "debut": "3:37",
+  "debut": "3:34",
   "texte": "Avec une réunion… qui n'est pas payée.",
   "visuel": "Ouvriers alignés pour une réunion du matin dans l'atelier",
   "recherche": [
@@ -785,7 +715,7 @@
  },
  {
   "id": "p057",
-  "debut": "3:40",
+  "debut": "3:37",
   "texte": "Avec les heures sup, on finit au moins à huit heures et demie du soir.",
   "visuel": "Fenêtres d'usine éclairées dans la nuit",
   "recherche": [
@@ -799,7 +729,7 @@
  },
  {
   "id": "p058",
-  "debut": "3:44",
+  "debut": "3:42",
   "texte": "Six jours sur sept. Parfois plus de quatorze jours d'affilée.",
   "visuel": "2 plans : pages de calendrier qui tournent ; mains fatiguées sur une machine",
   "recherche": [
@@ -813,8 +743,8 @@
  },
  {
   "id": "p059",
-  "debut": "3:48",
-  "texte": "Sur la ligne, l'ONG a aussi trouvé des ados de seize ans.",
+  "debut": "3:47",
+  "texte": "Sur la ligne, l'O N G a aussi trouvé des ados de seize ans.",
   "visuel": "Jeunes mains qui cousent (mains seulement, aucun visage)",
   "recherche": [
    "young hands sewing",
@@ -827,7 +757,7 @@
  },
  {
   "id": "p060",
-  "debut": "3:53",
+  "debut": "3:51",
   "texte": "Mêmes horaires, mêmes cadences que les adultes.",
   "visuel": "2 plans : tapis roulant rapide ; mains qui suivent le rythme",
   "recherche": [
@@ -841,7 +771,7 @@
  },
  {
   "id": "p061",
-  "debut": "3:56",
+  "debut": "3:54",
   "texte": "Les contrats ? Signés en cinq minutes. Avec des cases laissées en blanc.",
   "visuel": "À gauche : main qui signe une feuille vierge ; à droite : extrait du rapport",
   "recherche": [
@@ -911,7 +841,7 @@
  },
  {
   "id": "p066",
-  "debut": "4:17",
+  "debut": "4:16",
   "texte": "Pop Mart, la marque, dit prendre très au sérieux le bien-être des ouvriers, et enquêter.",
   "visuel": "À gauche : capture de l'article (BBC, 15/01/2026) recadrée sur le titre ; à droite : réponse",
   "recherche": [
@@ -949,11 +879,11 @@
   ],
   "format": "rush",
   "ambiance": "colere",
-  "couche": "**RH + retour H** ; fin de séquence : pause 1,1 s, la musique repasse sur le thème de l'héroïne"
+  "couche": "**RH + retour H** ; pas de pause, la musique repasse sur le thème de l'héroïne sur la coupe"
  },
  {
   "id": "p069",
-  "debut": "4:29",
+  "debut": "4:28",
   "texte": "Sa ligne fabrique des poupées pour de grandes marques.",
   "visuel": "Carte chapitre sur une ligne de poupées floutée",
   "recherche": [
@@ -967,7 +897,7 @@
  },
  {
   "id": "p070",
-  "debut": "4:33",
+  "debut": "4:32",
   "texte": "Dont la poupée Ariel, vendue trente-cinq euros.",
   "visuel": "Poupée sirène générique (sans marque) dans sa boîte, en rayon",
   "recherche": [
@@ -981,7 +911,7 @@
  },
  {
   "id": "p071",
-  "debut": "4:36",
+  "debut": "4:35",
   "texte": "Et l'usine affiche un label : certifiée éthique.",
   "visuel": "À gauche : façade d'usine ; à droite : tampon « CERTIFIÉE » qui tombe",
   "recherche": [
@@ -1051,7 +981,7 @@
  },
  {
   "id": "p076",
-  "debut": "4:54",
+  "debut": "4:55",
   "texte": "La loi chinoise en autorise trente-six par mois.",
   "visuel": "À gauche : page d'un code du travail ; à droite : chiffre",
   "recherche": [
@@ -1065,8 +995,8 @@
  },
  {
   "id": "p077",
-  "debut": "4:57",
-  "texte": "Sur cette ligne, jusqu'à combien ? Cinquante, cent, ou cent soixante-quinze heures ?",
+  "debut": "4:59",
+  "texte": "Et sur cette ligne : cinquante, cent, ou cent soixante-quinze ?",
   "visuel": "Fond flouté de la ligne de poupées",
   "recherche": [
    "doll factory blurred",
@@ -1075,11 +1005,11 @@
   ],
   "format": "schema",
   "ambiance": "tension",
-  "couche": "**D5** schéma `devine` « 50 h » · « 100 h » · « 175 h », aucune case allumée ; compte à rebours 3 s"
+  "couche": "**D5** dite d'une traite, schéma `devine` « 50 h » · « 100 h » · « 175 h », aucune case allumée ; pas de compte à rebours ; réponse au plan suivant"
  },
  {
   "id": "p078",
-  "debut": "5:05",
+  "debut": "5:03",
   "texte": "Cent soixante-quinze. Presque cinq fois la limite.",
   "visuel": "Ouvrière penchée sur la ligne, lumière de nuit",
   "recherche": [
@@ -1093,7 +1023,7 @@
  },
  {
   "id": "p079",
-  "debut": "5:09",
+  "debut": "5:07",
   "texte": "Son salaire horaire est légal. Ses heures, elles, ne le sont pas.",
   "visuel": "À gauche : fiche de paie floue ; à droite : « salaire : légal ✔ · heures : non ✘ »",
   "recherche": [
@@ -1107,7 +1037,7 @@
  },
  {
   "id": "p080",
-  "debut": "5:14",
+  "debut": "5:12",
   "texte": "Et en août, un seul jour de repos.",
   "visuel": "Calendrier du mois d'août, un seul jour entouré",
   "recherche": [
@@ -1117,11 +1047,11 @@
   ],
   "format": "rush",
   "ambiance": "tension",
-  "couche": "pause 0,8 s après (touche de tristesse)"
+  "couche": "pas de pause (touche de tristesse portée par la musique)"
  },
  {
   "id": "p081",
-  "debut": "5:18",
+  "debut": "5:15",
   "texte": "Le mois où, chez nous, beaucoup partent en vacances.",
   "visuel": "2 plans : plage française en été ; valises dans un coffre de voiture",
   "recherche": [
@@ -1135,7 +1065,7 @@
  },
  {
   "id": "p082",
-  "debut": "5:22",
+  "debut": "5:18",
   "texte": "Après le rapport, l'organisme qui délivre le label a ouvert une enquête.",
   "visuel": "À gauche : capture du titre de l'article (Irish Times / Guardian, 06/12/2018) ; à droite : réponse",
   "recherche": [
@@ -1149,7 +1079,7 @@
  },
  {
   "id": "p083",
-  "debut": "5:27",
+  "debut": "5:24",
   "texte": "Disney renvoie au programme éthique du secteur. Mattel dit ne plus produire là-bas.",
   "visuel": "Rayon de poupées dans un grand magasin (aucune marque lisible)",
   "recherche": [
@@ -1163,8 +1093,8 @@
  },
  {
   "id": "p084",
-  "debut": "5:32",
-  "texte": "Ce qu'elle touchait par poupée, tu le sauras à la fin.",
+  "debut": "5:30",
+  "texte": "Un centime pour une ouvrière. Et tout le reste du prix ? On y arrive.",
   "visuel": "Retour sur la poupée en boîte, en rayon (autre plan que p015)",
   "recherche": [
    "doll box closeup store",
@@ -1173,12 +1103,12 @@
   ],
   "format": "rush",
   "ambiance": "tension",
-  "couche": "**boucle H maintenue** : pastille « ? € par poupée »"
+  "couche": "**relance de LA question** : pastille « 1 CENTIME » puis « 30 € → ? » ; réponse p119-p131"
  },
  {
   "id": "p085",
-  "debut": "5:37",
-  "texte": "Parce que le jouet à trois euros, lui, peut faire peur.",
+  "debut": "5:35",
+  "texte": "Mais d'abord, le jouet à trois euros. Lui, il peut faire peur.",
   "visuel": "Sachet de colis ouvert sur un canapé, petit jouet à côté",
   "recherche": [
    "opened parcel on sofa",
@@ -1187,11 +1117,11 @@
   ],
   "format": "rush",
   "ambiance": "tension",
-  "couche": "**RH** ; fin de séquence : pause 1,1 s, nappe grave (peur)"
+  "couche": "**RH** ; pas de pause, nappe grave (peur) sur la coupe"
  },
  {
   "id": "p086",
-  "debut": "5:42",
+  "debut": "5:39",
   "texte": "Fin novembre, la D G C C R F a publié son bilan.",
   "visuel": "Carte chapitre sur un labo de tests flouté",
   "recherche": [
@@ -1205,7 +1135,7 @@
  },
  {
   "id": "p087",
-  "debut": "5:48",
+  "debut": "5:43",
   "texte": "Ses enquêteurs ont prélevé trois cent trente-deux jouets vendus sur des plateformes.",
   "visuel": "À gauche : capture de l'article (Clubic, 27/11/2026) recadrée ; à droite : colis",
   "recherche": [
@@ -1219,7 +1149,7 @@
  },
  {
   "id": "p088",
-  "debut": "5:53",
+  "debut": "5:49",
   "texte": "Et ils les ont envoyés au laboratoire.",
   "visuel": "Technicienne en blouse qui teste un petit jouet",
   "recherche": [
@@ -1233,7 +1163,7 @@
  },
  {
   "id": "p089",
-  "debut": "5:56",
+  "debut": "5:52",
   "texte": "Pas n'importe lesquels : des jouets ciblés, parmi les plus à risque.",
   "visuel": "Pince qui tire sur une petite pièce de jouet",
   "recherche": [
@@ -1247,8 +1177,8 @@
  },
  {
   "id": "p090",
-  "debut": "6:01",
-  "texte": "Combien étaient dangereux ? Un sur dix, deux sur dix, ou quatre sur dix ?",
+  "debut": "5:57",
+  "texte": "Combien étaient dangereux : un sur dix, deux sur dix, ou quatre sur dix ?",
   "visuel": "Fond flouté du labo",
   "recherche": [
    "laboratory blurred",
@@ -1257,11 +1187,11 @@
   ],
   "format": "schema",
   "ambiance": "peur",
-  "couche": "**D6** schéma `devine` « 1/10 » · « 2/10 » · « 4/10 », aucune case allumée ; compte à rebours 3 s"
+  "couche": "**D6** dite d'une traite, schéma `devine` « 1/10 » · « 2/10 » · « 4/10 », aucune case allumée ; pas de compte à rebours ; réponse au plan suivant"
  },
  {
   "id": "p091",
-  "debut": "6:09",
+  "debut": "6:02",
   "texte": "Quatre sur dix. Dangereux.",
   "visuel": "Petit jouet bon marché cassé, pièces à côté, éclairage dur",
   "recherche": [
@@ -1275,7 +1205,7 @@
  },
  {
   "id": "p092",
-  "debut": "6:11",
+  "debut": "6:04",
   "texte": "Partout en Europe, l'an dernier, les alertes ont battu leur record.",
   "visuel": "À gauche : capture de la page Safety Gate de la Commission (09/03/2026) recadrée sur le titre ; à droite : jouets et cosmétiques en tête",
   "recherche": [
@@ -1289,7 +1219,7 @@
  },
  {
   "id": "p093",
-  "debut": "6:16",
+  "debut": "6:09",
   "texte": "Aux Pays-Bas, les contrôleurs ont trouvé des petites pièces qui se détachent…",
   "visuel": "2 plans : petite pièce qui se détache d'un jouet ; pièces dans une paume",
   "recherche": [
@@ -1303,7 +1233,7 @@
  },
  {
   "id": "p094",
-  "debut": "6:21",
+  "debut": "6:15",
   "texte": "et des aimants trop puissants.",
   "visuel": "Billes aimantées qui s'assemblent, macro",
   "recherche": [
@@ -1317,7 +1247,7 @@
  },
  {
   "id": "p095",
-  "debut": "6:24",
+  "debut": "6:17",
   "texte": "En Nouvelle-Zélande, un garçon de treize ans en a avalé près de cent.",
   "visuel": "Poignée de billes aimantées dans une main",
   "recherche": [
@@ -1331,7 +1261,7 @@
  },
  {
   "id": "p096",
-  "debut": "6:29",
+  "debut": "6:22",
   "texte": "Il a fallu l'opérer. Huit jours d'hôpital.",
   "visuel": "2 plans : couloir d'hôpital, chariot qui passe ; bloc opératoire, lampe qui s'allume",
   "recherche": [
@@ -1345,7 +1275,7 @@
  },
  {
   "id": "p097",
-  "debut": "6:32",
+  "debut": "6:26",
   "texte": "Si un enfant avale un aimant : appelle tout de suite un centre antipoison. En urgence, le quinze.",
   "visuel": "Main qui compose un numéro sur un téléphone",
   "recherche": [
@@ -1359,7 +1289,7 @@
  },
  {
   "id": "p098",
-  "debut": "6:38",
+  "debut": "6:33",
   "texte": "En mai, la Commission européenne a sanctionné Temu. En cause, notamment : des jouets pour bébés.",
   "visuel": "À gauche : capture du communiqué de la Commission (28/05/2026) recadrée sur le titre ; à droite : jouet de bébé",
   "recherche": [
@@ -1373,7 +1303,7 @@
  },
  {
   "id": "p099",
-  "debut": "6:43",
+  "debut": "6:40",
   "texte": "Et sur la photo du produit, rien de tout ça ne se voit.",
   "visuel": "Pouce qui fait défiler des photos de jouets sur un téléphone (flou, aucun logo)",
   "recherche": [
@@ -1387,7 +1317,7 @@
  },
  {
   "id": "p100",
-  "debut": "6:48",
+  "debut": "6:44",
   "texte": "Le ministre du Commerce, Serge Papin, le dit lui-même : tournez-vous vers les commerces physiques.",
   "visuel": "Vitrine de magasin de jouets dans une rue française",
   "recherche": [
@@ -1401,7 +1331,7 @@
  },
  {
   "id": "p101",
-  "debut": "6:53",
+  "debut": "6:51",
   "texte": "Voilà pourquoi le jouet à trois euros peut te coûter le plus cher.",
   "visuel": "Petit jouet bon marché dans une main d'adulte",
   "recherche": [
@@ -1411,12 +1341,12 @@
   ],
   "format": "mosaique",
   "ambiance": "peur",
-  "couche": "**R du 2e fossé** (p005)"
+  "couche": "**R du 2e fossé** (p006)"
  },
  {
   "id": "p102",
-  "debut": "6:59",
-  "texte": "Et aujourd'hui, il déclenche des taxes… plus chères que lui.",
+  "debut": "6:56",
+  "texte": "Et aujourd'hui, il déclenche des taxes et des frais plus chers que lui.",
   "visuel": "Colis qui défilent sur un tapis de tri",
   "recherche": [
    "parcels conveyor sorting",
@@ -1425,12 +1355,12 @@
   ],
   "format": "rush",
   "ambiance": "peur",
-  "couche": "**RH** ; fin de séquence : pause 1,1 s, la musique devient légère"
+  "couche": "**RH** ; pas de pause, la musique devient légère sur la coupe"
  },
  {
   "id": "p103",
-  "debut": "7:04",
-  "texte": "Chaque petit colis venu de hors d'Europe paie désormais trois euros de douane.",
+  "debut": "7:01",
+  "texte": "Depuis juillet, un petit colis venu de hors d'Europe déclenche trois euros de douane.",
   "visuel": "Carte chapitre sur un centre de tri flouté",
   "recherche": [
    "parcel sorting warehouse",
@@ -1439,12 +1369,12 @@
   ],
   "format": "titre",
   "ambiance": "humour",
-  "couche": "CARTE 06 « Taxe de 3 € sur les colis : combien pour ton jouet ? » ; source [32]"
+  "couche": "titre du chapitre en surtitre ; source [32]"
  },
  {
   "id": "p104",
-  "debut": "7:10",
-  "texte": "Par type d'article, depuis le premier juillet.",
+  "debut": "7:07",
+  "texte": "Trois euros de droit de douane par type d'article, pas par colis.",
   "visuel": "Agent qui scanne un colis",
   "recherche": [
    "scanning parcel barcode",
@@ -1453,12 +1383,12 @@
   ],
   "format": "rush",
   "ambiance": "humour",
-  "couche": "surtitre « depuis le 1er juillet 2026 » ; source [32][34]"
+  "couche": "surtitre « 3 € par type d'article · depuis le 1er juillet 2026 » ; source [32][33][34]"
  },
  {
   "id": "p105",
-  "debut": "7:13",
-  "texte": "Et depuis novembre, deux euros de frais en plus.",
+  "debut": "7:11",
+  "texte": "Et depuis le premier novembre, deux euros de frais de traitement en plus.",
   "visuel": "À gauche : capture du tableau d'exemples de douane.gouv.fr ; à droite : « 3 € + 2 € »",
   "recherche": [
    "customs documents",
@@ -1485,7 +1415,7 @@
  },
  {
   "id": "p107",
-  "debut": "7:23",
+  "debut": "7:22",
   "texte": "Plus que le jouet lui-même.",
   "visuel": "Petit jouet posé à côté de pièces d'euros (vrais euros)",
   "recherche": [
@@ -1499,7 +1429,7 @@
  },
  {
   "id": "p108",
-  "debut": "7:25",
+  "debut": "7:24",
   "texte": "Rassure-toi, la douane ne te les demande pas : c'est la plateforme ou le vendeur qui paie.",
   "visuel": "Entrepôt logistique, chariots de colis",
   "recherche": [
@@ -1555,8 +1485,8 @@
  },
  {
   "id": "p112",
-  "debut": "7:45",
-  "texte": "Combien de droits de douane ? Zéro, cinq, ou douze pour cent ?",
+  "debut": "7:46",
+  "texte": "Combien de droits de douane : zéro, cinq, ou douze pour cent ?",
   "visuel": "Fond flouté du conteneur",
   "recherche": [
    "container blurred",
@@ -1565,11 +1495,11 @@
   ],
   "format": "schema",
   "ambiance": "humour",
-  "couche": "**D7** schéma `devine` « 0 % » · « 5 % » · « 12 % », aucune case allumée ; compte à rebours 3 s"
+  "couche": "**D7** dite d'une traite, schéma `devine` « 0 % » · « 5 % » · « 12 % », aucune case allumée ; pas de compte à rebours ; réponse au plan suivant"
  },
  {
   "id": "p113",
-  "debut": "7:53",
+  "debut": "7:50",
   "texte": "Zéro. Pour la plupart des jouets, c'est zéro pour cent.",
   "visuel": "Cartons de jouets empilés sur palettes",
   "recherche": [
@@ -1583,7 +1513,7 @@
  },
  {
   "id": "p114",
-  "debut": "7:57",
+  "debut": "7:54",
   "texte": "Seul dans un sachet : cinq euros. Avec des milliers d'autres dans un conteneur : rien.",
   "visuel": "2 plans : un sachet seul sur un tapis ; un porte-conteneurs chargé",
   "recherche": [
@@ -1597,7 +1527,7 @@
  },
  {
   "id": "p115",
-  "debut": "8:03",
+  "debut": "8:01",
   "texte": "En douane aussi, voyager en groupe coûte moins cher.",
   "visuel": "Porte-conteneurs en mer, plan aérien",
   "recherche": [
@@ -1611,8 +1541,8 @@
  },
  {
   "id": "p116",
-  "debut": "8:07",
-  "texte": "Bon. Tu as tous les morceaux.",
+  "debut": "8:04",
+  "texte": "Bon, tu as maintenant tous les morceaux du puzzle.",
   "visuel": "Mains qui posent des pièces de puzzle sur une table (jouet générique)",
   "recherche": [
    "hands putting puzzle pieces",
@@ -1625,9 +1555,9 @@
  },
  {
   "id": "p117",
-  "debut": "8:10",
-  "texte": "Maintenant, la barre entière.",
-  "visuel": "Retour sur la peluche sous le sapin (autre plan que p001)",
+  "debut": "8:08",
+  "texte": "Alors, sur tes trente euros, qui garde tout le reste ?",
+  "visuel": "Retour sur la peluche sous le sapin (autre plan que p002)",
   "recherche": [
    "teddy bear under christmas tree",
    "plush toy gifts tree",
@@ -1635,11 +1565,11 @@
   ],
   "format": "rush",
   "ambiance": "humour",
-  "couche": "**RH** ; fin de séquence : riser, pause 1,1 s"
+  "couche": "**relance de LA question** (mot pour mot celle de p002) ; riser, pas de pause"
  },
  {
   "id": "p118",
-  "debut": "8:13",
+  "debut": "8:12",
   "texte": "Retour à ton jouet à trente euros.",
   "visuel": "Carte chapitre sur la peluche floutée",
   "recherche": [
@@ -1653,7 +1583,7 @@
  },
  {
   "id": "p119",
-  "debut": "8:16",
+  "debut": "8:15",
   "texte": "Voilà où partent tes trente euros, en ordres de grandeur.",
   "visuel": "Peluche floutée en fond",
   "recherche": [
@@ -1667,7 +1597,7 @@
  },
  {
   "id": "p120",
-  "debut": "8:20",
+  "debut": "8:19",
   "texte": "D'après un reportage de la B B C, et des rapports d'O N G.",
   "visuel": "À gauche : captures des sources (BBC 14/10/2026, China Labor Watch, Solidar Suisse) ; à droite : la barre vide",
   "recherche": [
@@ -1681,7 +1611,7 @@
  },
  {
   "id": "p121",
-  "debut": "8:26",
+  "debut": "8:23",
   "texte": "D'abord, l'État : cinq euros de T V A.",
   "visuel": "Barre plein écran, 1re case",
   "recherche": [
@@ -1693,7 +1623,7 @@
  },
  {
   "id": "p122",
-  "debut": "8:29",
+  "debut": "8:26",
   "texte": "Le magasin qui te le vend : près de neuf euros.",
   "visuel": "À gauche : caisse d'un magasin de jouets, client qui paie ; à droite : la barre",
   "recherche": [
@@ -1707,7 +1637,7 @@
  },
  {
   "id": "p123",
-  "debut": "8:34",
+  "debut": "8:30",
   "texte": "La marque, pour le design, la licence et la pub : près de neuf aussi.",
   "visuel": "Barre, 3e case",
   "recherche": [
@@ -1719,7 +1649,7 @@
  },
  {
   "id": "p124",
-  "debut": "8:40",
+  "debut": "8:35",
   "texte": "Le bateau, les entrepôts, la livraison : un peu moins de trois.",
   "visuel": "3 plans au rythme des mots : porte-conteneurs à quai ; entrepôt ; camionnette de livraison",
   "recherche": [
@@ -1733,7 +1663,7 @@
  },
  {
   "id": "p125",
-  "debut": "8:44",
+  "debut": "8:39",
   "texte": "Reste la case de l'usine. Toi, tu avais dit combien ?",
   "visuel": "Barre, dernière case « ? » qui pulse ; rappel des 3 choix A/B/C de p003",
   "recherche": [
@@ -1745,8 +1675,8 @@
  },
  {
   "id": "p126",
-  "debut": "8:49",
-  "texte": "Et là…",
+  "debut": "8:43",
+  "texte": "Pour l'usine qui a fabriqué ton jouet, il reste…",
   "visuel": "Ouvrière qui pose un jouet fini dans un carton (plan neuf)",
   "recherche": [
    "worker packing toy box",
@@ -1755,23 +1685,23 @@
   ],
   "format": "rush",
   "ambiance": "revelation",
-  "couche": "musique coupée net à la fin du mot ; pause 1,0 s"
+  "couche": "musique coupée net 0,4 s à la fin de la phrase (seule coupure de la vidéo)"
  },
  {
   "id": "p127",
-  "debut": "8:50",
-  "texte": "Cinq euros. Réponse B.",
+  "debut": "8:47",
+  "texte": "Cinq euros. C'était la réponse B.",
   "visuel": "Barre complète, case usine en orange",
   "recherche": [
    "—"
   ],
   "format": "schema",
   "ambiance": "revelation",
-  "couche": "**R D1** : « 5 € » géant + case « B » allumée (`bonne: 1`) ; impact ; pause 0,8 s"
+  "couche": "**R D1 / LA RÉPONSE (≈ 90 %)** : « 5 € » géant + case « B » allumée (`bonne: 1`) ; impact ; barre complète avec décimales (TVA 5 · magasin 8,65 · marque 8,65 · transport 2,70 · usine 5 = 30 €) ; pas de pause"
  },
  {
   "id": "p128",
-  "debut": "8:53",
+  "debut": "8:49",
   "texte": "Avec ça, l'usine paie la matière, l'énergie, les machines… et garde son bénéfice.",
   "visuel": "À gauche : presse et ateliers ; à droite : zoom sur la case usine",
   "recherche": [
@@ -1785,7 +1715,7 @@
  },
  {
   "id": "p129",
-  "debut": "8:58",
+  "debut": "8:55",
   "texte": "Mais dans ces cinq euros, il y a aussi des mains.",
   "visuel": "Gros plan de mains qui assemblent un jouet",
   "recherche": [
@@ -1799,7 +1729,7 @@
  },
  {
   "id": "p130",
-  "debut": "9:03",
+  "debut": "8:59",
   "texte": "Toutes les ouvrières qui l'ont assemblé se partagent…",
   "visuel": "Rangées d'ouvrières, plan large en lent travelling",
   "recherche": [
@@ -1809,11 +1739,11 @@
   ],
   "format": "rush",
   "ambiance": "revelation",
-  "couche": "pause 0,9 s"
+  "couche": "pas de pause"
  },
  {
   "id": "p131",
-  "debut": "9:08",
+  "debut": "9:03",
   "texte": "une soixantaine de centimes.",
   "visuel": "Case usine zoomée, un mince trait orange à l'intérieur",
   "recherche": [
@@ -1825,8 +1755,8 @@
  },
  {
   "id": "p132",
-  "debut": "9:09",
-  "texte": "Et notre enquêtrice ? Après son mois sur la ligne, l'ONG a fait le calcul.",
+  "debut": "9:05",
+  "texte": "Et notre enquêtrice ? Son chiffre, tu le connais déjà.",
   "visuel": "Silhouette de dos qui sort de l'usine au crépuscule",
   "recherche": [
    "woman leaving factory dusk",
@@ -1835,11 +1765,11 @@
   ],
   "format": "rush",
   "ambiance": "revelation",
-  "couche": "**retour H (fin)**"
+  "couche": "**retour H (fin)** ; la boucle se referme sur le chiffre du début"
  },
  {
   "id": "p133",
-  "debut": "9:15",
+  "debut": "9:09",
   "texte": "Pour chaque poupée vendue trente-cinq euros, une ouvrière de sa ligne touchait…",
   "visuel": "Main qui prend une poupée en boîte dans un rayon",
   "recherche": [
@@ -1849,23 +1779,23 @@
   ],
   "format": "mosaique",
   "ambiance": "revelation",
-  "couche": "musique coupée ; pause 1,0 s"
+  "couche": "pas de pause ; musique coupée sur « touchait »"
  },
  {
   "id": "p134",
-  "debut": "9:21",
-  "texte": "un centime.",
-  "visuel": "Chiffre géant sur la poupée en boîte floutée",
+  "debut": "9:15",
+  "texte": "à peine plus d'un centime.",
+  "visuel": "Le même cadre qu'à la frame 0 (p001) : la poupée générique tenue devant le sapin, étiquette « 35 € »",
   "recherche": [
    "—"
   ],
   "format": "schema",
   "ambiance": "revelation",
-  "couche": "**PIC** : « 1 centime » géant orange, comparaison « sur 35 € » ; source « Solidar Suisse / China Labor Watch, 2018 ; Guardian 06/12/2018 » [10][11] ; impact ; pause 0,8 s"
+  "couche": "**BOUCLE / PIC** : exactement le même « 1 CENTIME » géant jaune qu'en p001 (même typo, même place) ; source « Solidar Suisse / China Labor Watch, 2018 ; Guardian 06/12/2018 » [10][11] ; impact"
  },
  {
   "id": "p135",
-  "debut": "9:23",
+  "debut": "9:17",
   "texte": "Même pas le prix du ruban autour du paquet.",
   "visuel": "Ruban doré qu'on noue sur un cadeau, gros plan",
   "recherche": [
@@ -1875,11 +1805,11 @@
   ],
   "format": "rush",
   "ambiance": "revelation",
-  "couche": "**R boucle H** ; fin de séquence : pause 1,1 s"
+  "couche": "**R boucle H** ; pas de pause"
  },
  {
   "id": "p136",
-  "debut": "9:27",
+  "debut": "9:20",
   "texte": "Avant d'offrir, cherche le C E et l'âge sur la boîte.",
   "visuel": "Mains qui inspectent l'arrière d'une boîte de jouet, logo CE visible",
   "recherche": [
@@ -1889,11 +1819,11 @@
   ],
   "format": "rush",
   "ambiance": "espoir",
-  "couche": "réflexe 01 ; source [39]"
+  "couche": "réflexe 01 ; source [39] ; fin ≤ 20 s (p136-p140)"
  },
  {
   "id": "p137",
-  "debut": "9:32",
+  "debut": "9:24",
   "texte": "Tape son nom sur Rappel Conso. Préfère un vendeur européen.",
   "visuel": "À gauche : capture de rappel.conso.gouv.fr ; à droite : réflexes 02 et 03",
   "recherche": [
@@ -1907,7 +1837,7 @@
  },
  {
   "id": "p138",
-  "debut": "9:36",
+  "debut": "9:28",
   "texte": "Et toi, ton jouet, il vient d'où ?",
   "visuel": "Mains d'enfant qui déballent un cadeau sous le sapin (aucun visage)",
   "recherche": [
@@ -1921,7 +1851,7 @@
  },
  {
   "id": "p139",
-  "debut": "9:40",
+  "debut": "9:31",
   "texte": "Abonne-toi : chaque semaine, le vrai prix d'un truc que tu achètes.",
   "visuel": "3 plans : rayon de supermarché, ticket de caisse, pièces d'euros",
   "recherche": [
@@ -1935,7 +1865,7 @@
  },
  {
   "id": "p140",
-  "debut": "9:44",
+  "debut": "9:36",
   "texte": "Mardi prochain : le vrai prix du repas de Noël.",
   "visuel": "Table de Noël dressée, plats fumants",
   "recherche": [
