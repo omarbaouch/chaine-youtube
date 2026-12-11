@@ -1,0 +1,81 @@
+{
+ "titre": "videos/jouets-rep-25",
+ "scenes": [
+  {
+   "id": "p056",
+   "texte": "Avec une réunion… qui n'est pas payée.",
+   "recherche": [
+    "factory workers morning meeting standing in rows",
+    "asian factory workers briefing before shift",
+    "workers lined up on factory floor meeting",
+    "shift supervisor talking to workers factory"
+   ]
+  },
+  {
+   "id": "p085",
+   "texte": "Mais d'abord, le jouet à trois euros. Lui, il peut faire peur.",
+   "recherche": [
+    "opened plastic parcel bag small cheap toy",
+    "cheap plastic toy unboxing on couch",
+    "small plastic toy from mail package",
+    "unpacking online order cheap toy"
+   ]
+  },
+  {
+   "id": "p091",
+   "texte": "Quatre sur dix. Dangereux.",
+   "recherche": [
+    "broken cheap plastic toy pieces close up",
+    "snapped plastic toy small parts table",
+    "cracked toy dangerous small parts",
+    "broken toy car pieces macro"
+   ]
+  },
+  {
+   "id": "p132",
+   "texte": "Et notre enquêtrice ? Son chiffre, tu le connais déjà.",
+   "recherche": [
+    "woman silhouette walking out of factory gate at dusk",
+    "factory workers leaving shift at night from behind",
+    "lone worker walking away from factory sunset"
+   ]
+  },
+  {
+   "id": "p136",
+   "texte": "Avant d'offrir, cherche le C E et l'âge sur la boîte.",
+   "recherche": [
+    "CE marking on toy box close up",
+    "hands turning toy box reading label",
+    "toy packaging age warning label 3+ close up",
+    "parent checking toy box label in shop"
+   ]
+  },
+  {
+   "id": "p001",
+   "texte": "Un centime par poupée vendue trente-cinq euros.",
+   "recherche": [
+    "doll close up face",
+    "baby doll toy close up",
+    "toy doll on table"
+   ]
+  },
+  {
+   "id": "p129",
+   "texte": "Mais dans ces cinq euros, il y a aussi des mains.",
+   "recherche": [
+    "hands assembling toys factory",
+    "worker hands assembling plastic toy",
+    "assembly line hands small parts"
+   ]
+  },
+  {
+   "id": "p021",
+   "texte": "Des peluches, des poupées, des petites voitures, par conteneurs entiers.",
+   "recherche": [
+    "toy cars pile",
+    "many dolls shelf",
+    "teddy bears pile"
+   ]
+  }
+ ]
+}
