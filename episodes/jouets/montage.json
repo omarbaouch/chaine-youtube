@@ -105,7 +105,7 @@
     }
    ],
    "zoom": "avant",
-   "media_ref": "pv:143327"
+   "media_ref": "pi:1091702"
   },
   {
    "id": "p001b",
@@ -118,7 +118,8 @@
      "texte": "Une ouvrière · par poupée",
      "a": 0.4
     }
-   ]
+   ],
+   "media_ref": "pi:6322029"
   },
   {
    "id": "p002",
@@ -264,7 +265,8 @@
    "format": "rush",
    "texte": "D'abord, retourne un jouet et lis d'où il vient.",
    "ambiance": "suspense",
-   "zoom": "avant"
+   "zoom": "avant",
+   "media_ref": "pi:1976725"
   },
   {
    "id": "p018",
@@ -389,7 +391,14 @@
      "texte": "Groupe Lego, 2025"
     }
    ],
-   "medias": []
+   "medias": [
+    {
+     "media_ref": "pv:155411"
+    },
+    {
+     "media_ref": "pi:4796858"
+    }
+   ]
   },
   {
    "id": "p027",
@@ -502,15 +511,35 @@
   },
   {
    "id": "p034",
-   "format": "rush",
+   "format": "schema",
    "texte": "et les briques tombent dans un bac, toutes pareilles.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "schema": {
+    "type": "liste",
+    "titre": "",
+    "elements": [
+     {
+      "texte": "et les briques tombent dans un bac, toutes pareilles.",
+      "heros": true
+     }
+    ]
+   }
   },
   {
    "id": "p035",
-   "format": "rush",
+   "format": "schema",
    "texte": "Pour qu'elles s'emboîtent toutes, le moule doit être d'une précision folle.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "schema": {
+    "type": "liste",
+    "titre": "",
+    "elements": [
+     {
+      "texte": "Pour qu'elles s'emboîtent toutes, le moule doit être d'une précision folle.",
+      "heros": true
+     }
+    ]
+   }
   },
   {
    "id": "p036",
@@ -557,10 +586,20 @@
   },
   {
    "id": "p039",
-   "format": "rush",
+   "format": "schema",
    "texte": "Déjà en mille neuf cent soixante-trois, la marque moulait à cinq millièmes près.",
    "ambiance": "emerveillement",
-   "surtitre": "1963"
+   "surtitre": "1963",
+   "schema": {
+    "type": "liste",
+    "titre": "",
+    "elements": [
+     {
+      "texte": "Déjà en mille neuf cent soixante-trois, la marque moulait à cinq millièmes près.",
+      "heros": true
+     }
+    ]
+   }
   },
   {
    "id": "p041",
@@ -592,12 +631,22 @@
   },
   {
    "id": "p043",
-   "format": "rush",
+   "format": "schema",
    "texte": "On la coud à l'envers… puis on la retourne, comme une chaussette.",
    "ambiance": "emerveillement",
    "punch": {
     "a": 2.6,
     "texte": "COMME UNE CHAUSSETTE"
+   },
+   "schema": {
+    "type": "liste",
+    "titre": "",
+    "elements": [
+     {
+      "texte": "On la coud à l'envers… puis on la retourne, comme une chaussette.",
+      "heros": true
+     }
+    ]
    }
   },
   {
@@ -738,10 +787,20 @@
   },
   {
    "id": "p052",
-   "format": "rush",
+   "format": "schema",
    "texte": "Combien de jouets sortent de cette usine, chaque jour ?",
    "ambiance": "colere",
-   "zoom": "avant"
+   "zoom": "avant",
+   "schema": {
+    "type": "liste",
+    "titre": "",
+    "elements": [
+     {
+      "texte": "Combien de jouets sortent de cette usine, chaque jour ?",
+      "heros": true
+     }
+    ]
+   }
   },
   {
    "id": "p053",
@@ -761,7 +820,7 @@
   },
   {
    "id": "p054",
-   "format": "rush",
+   "format": "schema",
    "texte": "Cent quatre-vingt-deux mille jouets par jour, selon l'estimation de l'O N G.",
    "ambiance": "colere",
    "punch": {
@@ -773,7 +832,17 @@
      "type": "source",
      "texte": "estimation de China Labor Watch, janvier 2026"
     }
-   ]
+   ],
+   "schema": {
+    "type": "liste",
+    "titre": "",
+    "elements": [
+     {
+      "texte": "Cent quatre-vingt-deux mille jouets par jour, selon l'estimation de l'O N G.",
+      "heros": true
+     }
+    ]
+   }
   },
   {
    "id": "p055",
@@ -798,7 +867,7 @@
   },
   {
    "id": "p056",
-   "format": "rush",
+   "format": "schema",
    "texte": "Avec une réunion… qui n'est pas payée.",
    "ambiance": "colere",
    "couches": [
@@ -809,7 +878,17 @@
      "a": 1.2,
      "heros": "NON PAYÉE"
     }
-   ]
+   ],
+   "schema": {
+    "type": "liste",
+    "titre": "",
+    "elements": [
+     {
+      "texte": "Avec une réunion… qui n'est pas payée.",
+      "heros": true
+     }
+    ]
+   }
   },
   {
    "id": "p057",
@@ -933,9 +1012,6 @@
    "ambiance": "colere",
    "medias": [
     {
-     "media_ref": "pi:6322029"
-    },
-    {
      "media_ref": "wc:File:Mission observation FIDH.jpg"
     }
    ]
@@ -994,7 +1070,8 @@
    "texte": "Sa ligne fabrique des poupées pour de grandes marques.",
    "ambiance": "tension",
    "surtitre": "04 · Poupée : combien gagne l'ouvrière ?",
-   "transition": "fondu"
+   "transition": "fondu",
+   "media_ref": "pi:3604066"
   },
   {
    "id": "p070",
@@ -1221,13 +1298,15 @@
      "texte": "1 centime · et le reste ?",
      "a": 0.3
     }
-   ]
+   ],
+   "media_ref": "pi:1267663"
   },
   {
    "id": "p085",
    "format": "rush",
    "texte": "Mais d'abord, le jouet à trois euros. Lui, il peut faire peur.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pv:119400"
   },
   {
    "id": "p086",
@@ -1296,7 +1375,7 @@
   },
   {
    "id": "p091",
-   "format": "rush",
+   "format": "schema",
    "texte": "Quatre sur dix. Dangereux.",
    "ambiance": "peur",
    "punch": {
@@ -1308,7 +1387,17 @@
      "type": "source",
      "texte": "DGCCRF, bilan 2025 publié en novembre 2026 · 332 jouets ciblés"
     }
-   ]
+   ],
+   "schema": {
+    "type": "liste",
+    "titre": "",
+    "elements": [
+     {
+      "texte": "Quatre sur dix. Dangereux.",
+      "heros": true
+     }
+    ]
+   }
   },
   {
    "id": "p092",
@@ -1476,6 +1565,12 @@
    "medias": [
     {
      "media_ref": "pi:4127713"
+    },
+    {
+     "media_ref": "pi:1744790"
+    },
+    {
+     "media_ref": "pi:5916708"
     }
    ]
   },
@@ -1483,7 +1578,8 @@
    "id": "p102",
    "format": "rush",
    "texte": "Et aujourd'hui, il déclenche des taxes et des frais plus chers que lui.",
-   "ambiance": "peur"
+   "ambiance": "peur",
+   "media_ref": "pi:852936"
   },
   {
    "id": "p103",
@@ -1590,6 +1686,9 @@
    "medias": [
     {
      "media_ref": "pi:517114"
+    },
+    {
+     "media_ref": "pv:10853"
     }
    ]
   },
@@ -1682,6 +1781,9 @@
    ],
    "medias": [
     {
+     "media_ref": "pi:1137993"
+    },
+    {
      "media_ref": "pi:8263464"
     }
    ]
@@ -1711,7 +1813,8 @@
      "a": 0.2,
      "volume": 0.35
     }
-   ]
+   ],
+   "media_ref": "wc:File:HK TST Silvercord Centre Christmas tree Santa Claus in art Ornaments Dec-2012.jpg"
   },
   {
    "id": "p118",
@@ -1915,7 +2018,8 @@
    "format": "rush",
    "texte": "Pour l'usine qui a fabriqué ton jouet, il reste…",
    "ambiance": "revelation",
-   "pause_apres": 0.4
+   "pause_apres": 0.4,
+   "media_ref": "pv:271466"
   },
   {
    "id": "p127",
@@ -1973,7 +2077,8 @@
    "id": "p130",
    "format": "rush",
    "texte": "Toutes les ouvrières qui l'ont assemblé se partagent…",
-   "ambiance": "revelation"
+   "ambiance": "revelation",
+   "media_ref": "pv:262484"
   },
   {
    "id": "p131",
@@ -2004,7 +2109,8 @@
    "id": "p132",
    "format": "rush",
    "texte": "Et notre enquêtrice ? Son chiffre, tu le connais déjà.",
-   "ambiance": "revelation"
+   "ambiance": "revelation",
+   "media_ref": "pv:84973"
   },
   {
    "id": "p133",
@@ -2052,7 +2158,7 @@
   },
   {
    "id": "p136",
-   "format": "rush",
+   "format": "schema",
    "texte": "Avant d'offrir, cherche le C E et l'âge sur la boîte.",
    "ambiance": "espoir",
    "couches": [
@@ -2062,7 +2168,17 @@
      "texte": "Le CE et l'âge",
      "a": 0.3
     }
-   ]
+   ],
+   "schema": {
+    "type": "liste",
+    "titre": "",
+    "elements": [
+     {
+      "texte": "Avant d'offrir, cherche le C E et l'âge sur la boîte.",
+      "heros": true
+     }
+    ]
+   }
   },
   {
    "id": "p137",
@@ -2095,7 +2211,8 @@
    "format": "rush",
    "texte": "Et toi, ton jouet, il vient d'où ?",
    "ambiance": "espoir",
-   "zoom": "avant"
+   "zoom": "avant",
+   "media_ref": "pi:402199"
   },
   {
    "id": "p139",

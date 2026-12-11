@@ -1,0 +1,65 @@
+{
+ "id": "j2-182000",
+ "titre": "182 000 jouets par jour dans une usine #shorts",
+ "accroche": "182 000 JOUETS PAR JOUR",
+ "plans": [
+  {
+   "texte": "Cent quatre-vingt-deux mille jouets. Par jour.",
+   "chiffre": "182 000 / JOUR",
+   "chiffre_mot": "cent",
+   "medias": [
+    "pi:79969",
+    "pv:115791"
+   ]
+  },
+  {
+   "texte": "Dans une seule usine chinoise, selon l'estimation de l'O N G China Labor Watch.",
+   "chiffre": "1 USINE",
+   "chiffre_mot": "seule",
+   "medias": [
+    "pi:13550",
+    "pv:115792"
+   ]
+  },
+  {
+   "texte": "Embauche à huit heures moins dix. Fin au moins à huit heures et demie du soir.",
+   "chiffre": "7 H 50 → 20 H 30",
+   "chiffre_mot": "huit",
+   "medias": [
+    "pi:3383064",
+    "wc:File:Corner and windows of Old Vaňkovka Factory at night in Brno, Brno-City District.jpg"
+   ]
+  },
+  {
+   "texte": "Sur la ligne, des ados de seize ans. La marque, Pop Mart, dit enquêter.",
+   "chiffre": "16 ANS",
+   "chiffre_mot": "seize",
+   "medias": [
+    "pv:9398",
+    "pv:115790"
+   ]
+  },
+  {
+   "texte": "Et toutes ces mains, combien sur le prix de ton jouet ? Réponse dans l'épisode. Cent quatre-vingt-deux mille, chaque jour.",
+   "chiffre": "182 000 / JOUR",
+   "chiffre_mot": "cent",
+   "medias": [
+    "pi:5973744",
+    "pv:262479"
+   ]
+  }
+ ],
+ "sources": [
+  "China Labor Watch, « Labubu, Unboxed », 17/01/2026 : 182 000 jouets par jour (estimation), horaires, ouvriers de 16 ans, réponse de Pop Mart"
+ ],
+ "commentaire": "Tu aurais dit combien par jour ? 👇 L'épisode complet : lien dans la description.",
+ "voix_moteur": "qwen",
+ "carte_accroche": false,
+ "test": "T9",
+ "tags": [
+  "prix de fabrication jouet",
+  "jouets Noël 2026",
+  "le vrai prix",
+  "jouets fabriqués en Chine"
+ ]
+}

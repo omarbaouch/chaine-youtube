@@ -1,0 +1,129 @@
+{
+ "p001": {
+  "media_ref": "pi:1091702",
+  "note": "Poupée mannequin blonde, sans marque, gros plan net (aucune vidéo de poupée exploitable)"
+ },
+ "p017": {
+  "media_ref": "pi:1976725",
+  "note": "Mains d'adulte qui tournent un jouet (cube) entre les doigts"
+ },
+ "p026": {
+  "medias": [
+   {
+    "media_ref": "pv:155411",
+    "legende": "Chine"
+   },
+   {
+    "media_ref": "pi:4796858",
+    "legende": "Vietnam"
+   }
+  ],
+  "note": "Vue aérienne d'une zone industrielle (canaux, entrepôts) + vue aérienne d'une grande usine"
+ },
+ "p034": {
+  "aucun": true
+ },
+ "p035": {
+  "aucun": true
+ },
+ "p039": {
+  "aucun": true
+ },
+ "p043": {
+  "aucun": true
+ },
+ "p052": {
+  "aucun": true
+ },
+ "p054": {
+  "aucun": true
+ },
+ "p056": {
+  "aucun": true,
+  "note": "aucune image de réunion d'atelier"
+ },
+ "p085": {
+  "media_ref": "pv:119400",
+  "note": "Moulin à vent en plastique bon marché qui tourne (vidéo)"
+ },
+ "p091": {
+  "aucun": true
+ },
+ "p132": {
+  "media_ref": "pv:84973",
+  "note": "Silhouettes qui marchent le long d'une grille au coucher du soleil (vidéo)"
+ },
+ "p136": {
+  "aucun": true
+ },
+ "p069": {
+  "media_ref": "pi:3604066",
+  "note": "Visage de poupée moderne (fond de carte chapitre flouté)"
+ },
+ "p084": {
+  "media_ref": "pi:1267663",
+  "note": "Gros plan visage de poupée moderne, sans marque"
+ },
+ "p102": {
+  "media_ref": "pi:852936",
+  "note": "Colis en carton alignés sur des tapis de tri"
+ },
+ "p117": {
+  "media_ref": "wc:File:HK TST Silvercord Centre Christmas tree Santa Claus in art Ornaments Dec-2012.jpg",
+  "note": "Ours en peluche et Père Noël en peluche dans un sapin décoré"
+ },
+ "p126": {
+  "media_ref": "pv:271466",
+  "note": "Ouvrière qui empile des pièces finies à son poste, atelier (vidéo)"
+ },
+ "p130": {
+  "media_ref": "pv:262484",
+  "note": "Longue allée d'usine, ouvrière en blouse, rangées de machines (vidéo)"
+ },
+ "p138": {
+  "media_ref": "pi:402199",
+  "note": "Mains qui ouvrent le ruban d'un cadeau, aucun visage"
+ },
+ "p101": {
+  "medias": [
+   {
+    "media_ref": "pi:4127713"
+   },
+   {
+    "media_ref": "pi:1744790"
+   },
+   {
+    "media_ref": "pi:5916708"
+   }
+  ],
+  "note": "Canards en plastique + petites figurines bon marché + pièces de jouet en plastique"
+ },
+ "p109": {
+  "medias": [
+   {
+    "media_ref": "pi:517114"
+   },
+   {
+    "media_ref": "pv:10853"
+   }
+  ],
+  "note": "Pièce en euro dans la main + compteur dont les chiffres défilent (prix qui change)"
+ },
+ "p114": {
+  "medias": [
+   {
+    "media_ref": "pi:1137993",
+    "legende": "Seul : 5 €"
+   },
+   {
+    "media_ref": "pi:8263464",
+    "legende": "En conteneur : rien"
+   }
+  ],
+  "note": "Tapis convoyeur avec un colis + porte-conteneurs vu du ciel"
+ },
+ "p001b": {
+  "media_ref": "pi:6322029",
+  "note": "ouvrières alignées sur une ligne d'usine"
+ }
+}

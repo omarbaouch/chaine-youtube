@@ -1,0 +1,66 @@
+{
+ "id": "j1-dangereux",
+ "titre": "Jouets en ligne : 4 sur 10 dangereux ? #shorts",
+ "accroche": "JOUETS EN LIGNE : 4 SUR 10 DANGEREUX",
+ "plans": [
+  {
+   "texte": "Quatre jouets testés sur dix : dangereux.",
+   "chiffre": "4 SUR 10",
+   "chiffre_mot": "quatre",
+   "medias": [
+    "pv:2887",
+    "pi:5916708"
+   ]
+  },
+  {
+   "texte": "Trois cent trente-deux jouets de plateformes, ciblés parmi les plus à risque, envoyés au labo.",
+   "chiffre": "332 JOUETS",
+   "chiffre_mot": "trois",
+   "medias": [
+    "pv:262464",
+    "pv:197489"
+   ]
+  },
+  {
+   "texte": "Des petites pièces qui se détachent. Des aimants trop puissants.",
+   "chiffre": "AIMANTS",
+   "chiffre_mot": "aimants",
+   "medias": [
+    "pi:2003494",
+    "wc:File:Rare earth magnet toy.jpg"
+   ]
+  },
+  {
+   "texte": "En Nouvelle-Zélande, un garçon en a avalé près de cent.",
+   "chiffre": "≈ 100",
+   "chiffre_mot": "cent",
+   "medias": [
+    "pv:136458"
+   ]
+  },
+  {
+   "texte": "Et ton jouet à trente euros, qui garde l'argent ? Réponse dans l'épisode. Sur les plateformes : quatre sur dix.",
+   "chiffre": "4 SUR 10",
+   "chiffre_mot": "quatre",
+   "medias": [
+    "pi:1869902",
+    "pv:3565"
+   ]
+  }
+ ],
+ "sources": [
+  "DGCCRF, bilan jouets sur les plateformes, economie.gouv.fr, 26/11/2026 (332 jouets ciblés, 4 sur 10 dangereux, non extrapolable)",
+  "NVWA (Pays-Bas), 17/11/2026 : petites pièces et aimants (nltimes.nl)",
+  "Garçon de 13 ans, près de 100 aimants avalés, Nouvelle-Zélande (voir episodes/jouets/sources.md)"
+ ],
+ "commentaire": "Tu achètes tes jouets en ligne ou en magasin ? 👇 L'épisode complet : lien dans la description.",
+ "voix_moteur": "qwen",
+ "carte_accroche": false,
+ "test": "T9",
+ "tags": [
+  "prix de fabrication jouet",
+  "jouets Noël 2026",
+  "le vrai prix",
+  "jouets fabriqués en Chine"
+ ]
+}

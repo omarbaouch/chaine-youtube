@@ -193,7 +193,7 @@ FICHIERS = {"p050": "medias/cap05_clw_rapport_p1.png", "p066": "medias/cap04_clw
             "p137": "medias/cap14_rappelconso.png", "p129": "medias/cap07b_usine_jouets_2018.png", "p082": "medias/cap07_solidar_fairtoys_2018.png"}
 for _k, _f in FICHIERS.items():
     choix.setdefault(_k, {}); choix[_k].pop("media_ref", None); choix[_k]["fichier"] = _f
-SCHEMA_SEUL = {"p025", "p120"}  # pas d'image libre exacte : schéma étiqueté seul (règle 2, dernier recours)
+SCHEMA_SEUL = {"p025", "p120", "p034", "p035", "p039", "p043", "p052", "p054", "p056", "p091", "p136"}  # pas d'image libre exacte : schéma étiqueté seul (règle 2, dernier recours)
 # Cartes de chapitre : la carte (sans voix) PUIS un plan qui porte la voix du plan de script
 CARTES_SURTITRES = {"p018": ("01", "Jouets fabriqués en Chine"), "p028": ("02", "Comment on fabrique une brique Lego"),
           "p048": ("03", "Labubu : qui fabrique les peluches ?"), "p069": ("04", "Poupée : combien gagne l'ouvrière ?"),

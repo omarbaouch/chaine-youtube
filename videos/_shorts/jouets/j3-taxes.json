@@ -1,0 +1,66 @@
+{
+ "id": "j3-taxes",
+ "titre": "Jouet à 3 € : 5 € de taxes et frais ? #shorts",
+ "accroche": "JOUET À 3 € : 5 € DE TAXES ET FRAIS",
+ "plans": [
+  {
+   "texte": "Cinq euros de taxes et de frais, pour un jouet à trois euros.",
+   "chiffre": "5 € > 3 €",
+   "chiffre_mot": "cinq",
+   "medias": [
+    "pi:4967335",
+    "pi:1744790"
+   ]
+  },
+  {
+   "texte": "Depuis juillet, un petit colis venu de hors de l'Union paie trois euros de douane par type d'article.",
+   "chiffre": "3 €",
+   "chiffre_mot": "trois",
+   "medias": [
+    "wc:File:Paketaufkleber mit Zollerklärung Thailand-Deutschland 2019.jpg",
+    "pi:852935"
+   ]
+  },
+  {
+   "texte": "Depuis novembre, deux euros de frais de traitement en plus. La plateforme paie, et peut le glisser dans ton prix.",
+   "chiffre": "+ 2 €",
+   "chiffre_mot": "deux",
+   "medias": [
+    "pi:5983143",
+    "pi:852936"
+   ]
+  },
+  {
+   "texte": "Le même jouet, en conteneur chez un grossiste : zéro euro de douane.",
+   "chiffre": "0 €",
+   "chiffre_mot": "zéro",
+   "medias": [
+    "pv:23215",
+    "pv:141056"
+   ]
+  },
+  {
+   "texte": "Et ton jouet à trente euros, qui garde l'argent ? Réponse dans l'épisode. Trois euros le jouet, cinq de taxes et frais.",
+   "chiffre": "5 € > 3 €",
+   "chiffre_mot": "cinq",
+   "medias": [
+    "pv:568",
+    "pi:4695334"
+   ]
+  }
+ ],
+ "sources": [
+  "douane.gouv.fr « Petits colis : ce qui change » et service-public.gouv.fr A19120 : 3 € de droit par type d'article depuis le 01/07/2026, 2 € de frais de traitement depuis le 01/11/2026",
+  "Tarif douanier commun de l'UE, TARIC 9503 : 0 % pour la plupart des jouets"
+ ],
+ "commentaire": "Tu commandes encore des jouets sur les applis ? 👇 L'épisode complet : lien dans la description.",
+ "voix_moteur": "qwen",
+ "carte_accroche": false,
+ "test": "T9",
+ "tags": [
+  "prix de fabrication jouet",
+  "jouets Noël 2026",
+  "le vrai prix",
+  "jouets fabriqués en Chine"
+ ]
+}
