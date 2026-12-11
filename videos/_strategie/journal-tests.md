@@ -495,3 +495,21 @@ Relevé du 10/12 9 h 15 Paris (Statistiques run du 10/12 8 h 14 UTC, réussi ; P
 - Correction : aucune. Pas de variante clairement perdante (1 Short contre 1, sans Restés) : aucune inversion d'horaires. Toutes les fiches de
   `publications/fait/` ont réussi (Navigo et e4 commentaire « ok » ; mutuelles, e5-e7, vin, péages en privé programmé, commentaires « en attente » = normal).
   Doublons listés par les stats = même identifiant deux fois (bug d'affichage), rien à faire.
+
+Relevé du 11/12 9 h 15 Paris (Statistiques run du 11/12 8 h 14 UTC, réussi ; Publier : dernier passage 11/12 3 h 36 UTC réussi) :
+**15 abonnés (+2 depuis le relevé du 10/12 au matin : premiers abonnés depuis le 17/11)**, 16 342 vues (+771 depuis le relevé du 10/12 ; +1 557 sur 7 j ;
+vues Shorts 90 j 15 103). Heures vidéos longues : 16,1 / 4 000. Les 2 abonnés ne sont encore attribués à aucun Short (Analytics en retard, abonnés + = 0 partout).
+- Meilleur Short d'hier (publiés le 10/12) : **mutuelles « combien de plus » xfoZY5w8nq4 (T8, A), 279 vues à ~21 h** (meilleur départ du lot 5) ;
+  électricité e5 Tempo 9ZQBdVlyzOA 61 vues à ~15 h. Gaz 9d0j0U4EDmM (A) 216 à ~69 h · **Restés 16,5 %** · 56 % regardé · 0 abonné ;
+  Navigo _GJb-yXTVFs (B) 225 → 234 à ~45 h (s'arrête), Restés pas encore calculé (1 seule vue dans l'Analytics) ; e4 démarchage jEo0IzzaZWw 72 → 109 à ~39 h.
+  Les « 100 % » de Restés affichés pour Navigo, mutuelles, Tempo, vin, péages portent sur 1 vue : à ignorer.
+- **T7-D (ouverture sans carte jaune) : clos, non gagnant.** 3e Short B valable : e3 4 000 € z0qf6868Tjg 130 vues · **Restés 19,4 %** · 55 % regardé · 0 abonné.
+  B = beurre 30,6 % + e1 12,7 % + e3 19,4 % = **20,9 % de moyenne**, contre ≈ 23 % pour A (avec carte) et 33 % visés. **Décision** : enlever la carte ne fait pas
+  gagner de rétention ; ce n'est pas l'ouverture visuelle qui bloque. On n'en fait plus un test : la carte reste au choix du format (quiz, actu) ; e4-e7 sont relevés
+  pour mémoire seulement.
+- **T8** (« Ça augmente » A contre « Devine le prix » B) : A = gaz 16,5 % (valable) + mutuelles (279 vues, Restés attendu) ; B = Navigo (234 vues, Restés attendu),
+  vin P03g3U6irKM sort aujourd'hui 12 h 30, péages (A) demain. Vues à ~21 h : A 115 et 279, B 225 → égalité. **À confirmer** (1 Restés sur 6 nécessaires).
+  Sapin (B, 13/12) : toujours **aucune fiche dans `bmo-studio-link/publications/`** : B n'aura que 2 Shorts si la routine Shorts ne le programme pas.
+- Correction : aucune. T8 : pas de variante clairement perdante. T7-D : B un peu sous A mais aucun Short A programmé à échanger (e6 aujourd'hui, e7 demain, 18 h).
+  Toutes les fiches de `publications/fait/` ont réussi (mutuelles et e5 commentaire « ok » ; vin, e6, péages, e7 en privé programmé, commentaires
+  « en attente » = normal avant l'heure). Doublons listés par les stats = même identifiant deux fois (bug d'affichage), rien à faire.
