@@ -526,3 +526,26 @@ T7-D carte : aucune n'a bougé la rétention).
 - **Test T9** (une variable : la 1re phrase) : A = ouverture question (tous les Shorts jusqu'au lot 5, Restés ≈ 23-25 %) ; B = chiffre choc dit et affiché
   dès 0 s + boucle + abonnement écrit. Démarre au **prochain lot** (après la fin de T8, pour ne pas mélanger les deux tests). Mesure : Restés à 48 h
   (≥ 100 vues). Décision à 3 Shorts : ≥ 33 % (+8 pts) → règle par défaut ; ≥ 40 % → refaire aussi les meilleurs anciens sujets en version B.
+
+Relevé du 12/12 9 h 15 Paris (Statistiques run du 12/12 8 h 14 UTC, réussi ; Publier : dernier passage 11/12 21 h 01 UTC réussi) :
+**15 abonnés (+0 en 24 h, +2 sur 7 j)**, 16 508 vues (+128 en 24 h ; +1 703 sur 7 j ; vues Shorts 90 j 15 505).
+**Heures de vidéos longues (365 j) : 16,1 / 8 000 (0,2 %), +0,0 depuis hier** ; rythme ≈ 0,07 h/jour (15,9 le 09/12 → 16,1). À ce rythme, le seuil
+de 8 000 h n'est pas atteignable : tout dépend des épisodes de la série « Le vrai prix de… » (stratégie du 11/12).
+- Épisode le plus récent, électricité ekpOSolGdnQ (11:21) : 10 vues, durée moyenne 4:30 (40 % regardé), **287 impressions sur 7 j, 0 clic mesuré (CTR 0,0 %)**.
+  Vues : recherche 4, suggestions 2, liens externes 2. Miniature/titre ne déclenchent pas le clic : à retravailler pour l'épisode jouets.
+- Shorts de moins de 7 jours (vues ~24 h → ~72 h · Restés · abonnés +) :
+  e1 100 € OMzVTofaFZw ~446 à 62 h → 451 · 12,7 % · 0 ; e2 remise RKIREia0lAA 33 à 38 h → 34 · 5,9 % (< 100 vues) · 0 ;
+  gaz 9d0j0U4EDmM (T8 A) 115 → 216 · **19,2 %** · 0 ; e3 4 000 € z0qf6868Tjg 101 → 130 · 19,2 % · 0 ;
+  Navigo _GJb-yXTVFs (T8 B) 225 → 235 · **17,8 %** · 0 ; e4 démarchage jEo0IzzaZWw 72 → 113 · 21,9 % · 0 ;
+  mutuelles xfoZY5w8nq4 (T8 A) 279 à 21 h, 284 à 45 h · Restés pas encore calculé ; e5 Tempo 9ZQBdVlyzOA 61 à 15 h, 60 à 39 h ;
+  vin P03g3U6irKM (T8 B) **38 à ~21 h** ; e6 vieux contrat G-BzxHVlTO4 77 à ~15 h (meilleur Short d'hier). « 100 % » de Restés sur 1 vue : à ignorer.
+- **T8** (« Ça augmente » A contre « Devine le prix » B) : Restés A gaz 19,2 % contre B Navigo 17,8 % (écart nul) ; vues à ~21 h : A 115 et 279 (moy. 197),
+  B 225 et 38 (moy. 131). 2 A / 2 B, aucune variante à 3 Shorts : **à confirmer**. Péages (3e A) reprogrammé (ci-dessous), sapin (3e B) jamais programmé :
+  T8 ne pourra pas atteindre 3 Shorts par variante avant fin janvier. Avec la série (3 bandes-annonces par semaine), T8 n'a plus de suite prévue :
+  à clore sur les Restés de mutuelles et vin (attendus 13-14/12).
+- **Correction (règle des 3 Shorts par semaine, stratégie du 11/12)** : semaine du 07 au 13/12 = 9 Shorts publiés + 2 programmés aujourd'hui.
+  **Péages q-dEa9luPU8 reprogrammé du 12/12 12 h 30 au mardi 26/01/2027 12 h 30** (fiche `2026-12-12-z1-reprog-peages.json`) : chiffres officiels du 01/12
+  valables jusqu'à la hausse du 1er février, donc Short encore juste et d'actualité 6 jours avant ; mardi = jour d'épisode, pas un jour de bande-annonce.
+  **e7 dynamique W95iMIIMCFk (18 h aujourd'hui) laissé** : CLAUDE.md, consigne d'Omar « Shorts électricité : ne pas reprogrammer ».
+  Toutes les autres fiches de `publications/fait/` ont réussi (vin et e6 commentaire « ok »). Doublons listés par les stats = même identifiant deux fois
+  (bug d'affichage), rien à faire.
