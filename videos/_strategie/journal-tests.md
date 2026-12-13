@@ -549,3 +549,26 @@ de 8 000 h n'est pas atteignable : tout dépend des épisodes de la série « Le
   **e7 dynamique W95iMIIMCFk (18 h aujourd'hui) laissé** : CLAUDE.md, consigne d'Omar « Shorts électricité : ne pas reprogrammer ».
   Toutes les autres fiches de `publications/fait/` ont réussi (vin et e6 commentaire « ok »). Doublons listés par les stats = même identifiant deux fois
   (bug d'affichage), rien à faire.
+
+Relevé du 13/12 9 h 15 Paris (Statistiques run du 13/12 8 h 14 UTC, réussi ; Publier : dernier passage 13/12 3 h 00 UTC réussi) :
+**15 abonnés (+0 en 24 h, +2 sur 7 j)**, 16 595 vues (+78 en 24 h ; +1 781 sur 7 j ; vues Shorts 90 j 15 906).
+**Heures de vidéos longues (365 j) : 16,2 / 8 000 (0,2 %), +0,1 depuis hier** ; rythme ≈ 0,07 h/jour (15,9 le 09/12 → 16,2) : seuil hors d'atteinte sans les épisodes de la série.
+- Épisode le plus récent, électricité ekpOSolGdnQ (11:21) : 11 vues, durée moyenne 4:11 (37 % regardé), **299 impressions sur 7 j, CTR 0,33 %** (1 clic).
+  Vues : recherche 4, liens externes 3, suggestions 2. Le clic reste le point bloquant : miniature/titre à soigner pour l'épisode suivant.
+- **Les 2 abonnés du 10-11/12 viennent de mutuelles xfoZY5w8nq4 (T8 A, « Ça augmente »)** : seul Short à avoir apporté des abonnés depuis le 08/11.
+- Shorts de moins de 7 jours (vues ~24 h → ~72 h · Restés · abonnés +) :
+  e1 100 € OMzVTofaFZw 451 · 12,7 % · 0 ; e2 remise RKIREia0lAA 34 · 5,9 % (< 100 vues) · 0 ;
+  gaz 9d0j0U4EDmM (T8 A) 115 → 216 · 19,4 % · 0 ; e3 4 000 € z0qf6868Tjg 101 → 130 · 19,7 % · 0 ;
+  Navigo _GJb-yXTVFs (T8 B) 225 → 235 · 18,3 % · 0 ; e4 démarchage jEo0IzzaZWw 72 → 113 · 19,6 % · 0 ;
+  **mutuelles xfoZY5w8nq4 (T8 A) 279 → 284 · 14,9 % · 2** ; e5 Tempo 9ZQBdVlyzOA 61 → 60 · 11,5 % (< 100 vues) · 0 ;
+  vin P03g3U6irKM (T8 B) 38 à ~21 h → 40 à ~45 h (s'arrête, Restés sur 1 vue) ; e6 vieux contrat G-BzxHVlTO4 77 à ~15 h → 77 à ~39 h ;
+  e7 dynamique W95iMIIMCFk (seul Short d'hier) 68 à ~15 h. « 100 % » de Restés sur 1 vue : à ignorer.
+- **T8 (« Ça augmente » A contre « Devine le prix » B) : clos, sans gagnant sur la rétention.** A = gaz 19,4 % + mutuelles 14,9 % = **17,2 %** ;
+  B = Navigo 18,3 % (vin bloqué à 40 vues, jamais valable ; sapin jamais programmé). Les deux sous le témoin ≈ 23 % et loin des 33 % visés.
+  Vues à ~21 h : A 115 et 279 (moy. 197), B 225 et 38 (moy. 131). **Décision** : aucun des deux formats ne règle les Restés ; seul signal net,
+  **l'actu « Ça augmente » a apporté les 2 seuls abonnés** (mutuelles), comme en novembre (essence, Ormuz). Pour les bandes-annonces de la série :
+  préférer un angle « hausse de prix / actu » quand le sujet s'y prête ; la variable d'ouverture se teste maintenant avec **T9** (chiffre choc dès 0 s),
+  au prochain lot. Péages q-dEa9luPU8 (programmé le 26/01/2027) relevé pour mémoire seulement.
+- Correction : aucune. Semaine du 14 au 20/12 : 0 Short programmé (péages = 26/01) : pas de dépassement des 3 par semaine.
+  Toutes les fiches de `publications/fait/` ont réussi (e7 commentaire « ok » ; reprogrammation péages envoyée le 12/12). Doublons listés par les stats
+  = même identifiant deux fois (bug d'affichage), rien à faire.
