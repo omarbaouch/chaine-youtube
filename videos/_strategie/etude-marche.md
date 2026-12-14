@@ -3,6 +3,23 @@
 À lire par le stratège (`content-strategist`) et le scénariste avant chaque vidéo. Omar veut viser la monétisation
 (1 000 abonnés + 4 000 h ou 10 M vues de Shorts en 90 j).
 
+## Stratégie au 11/12/2026 (décision d'Omar, prioritaire sur tout ce qui suit)
+Monétisation dès le 01/02/2027 : 1 000 abonnés + 8 000 h de visionnage sur 365 j (les heures des Shorts ne comptent pas) ou 20 M de vues
+Shorts en 90 j. **La seule route réaliste est celle des vidéos longues.** Au 14/12 : 15 abonnés, 16,2 h / 8 000.
+- **Modèle : la série « So Expensive » d'Insider Business.** Une série unique, « Le vrai prix de… », un épisode long par semaine à jour fixe
+  (mardi 18 h), 8 à 12 min, sur un produit du quotidien décortiqué « qui touche quoi ».
+- **Shorts : 3 par semaine au maximum sur toute la chaîne** (études : 2 à 4/semaine = meilleur résultat par Short ; au-delà de 35/mois, les Shorts
+  n'aident plus les vidéos longues). Ce sont les bandes-annonces de l'épisode de la semaine (mercredi, vendredi, dimanche 18 h), fabriqués par
+  la tâche du mardi. Le lundi ne fabrique aucun Short.
+- **Pas de séries de Shorts sur un même thème : un sujet = un Short** (au 11/12 : chocolat 9 Shorts, médiane 185 vues ; baguette 9, médiane 176 ;
+  sujets uniques jusqu'à 1 000 vues).
+- **Accroche** : le chiffre le plus surprenant s'affiche en gros ET se dit dès la 1re seconde (réponse d'abord, pas de question en ouverture,
+  pas d'intro). Titre : peut rester une question. Fin : invitation à s'abonner à l'écran, 1 à 2 s maximum.
+- Choix du sujet (tâche du lundi) : un produit du quotidien dont un Short a dépassé 400 vues et sans vidéo longue (ordre au 11/12 : beurre,
+  cigarettes, café en capsule, livre, steak haché, Doliprane, eau en bouteille, iPhone ; capsules déjà publiée le 07/11), sinon `sujets-50.md`.
+- **Remplacé par cette section** : §6.1 (3 Shorts par jour, 1re seconde = question), §7.2 et §7.4 (1re phrase = question, jamais la réponse avant
+  la fin), §9 (deux formats de Shorts autonomes, 12 h 30 + 18 h, jusqu'à 2 par jour), règle « un Short par jour » du 12/11 et « 7 Shorts par vidéo ».
+
 ## 1. Le marché existe et il est gros
 - Baromètre Écran Total S1 2026 (103 créateurs français, 872 M de vues) : les **enquêtes conso** sont le **3e thème**
   de YouTube France (30 M de vues), derrière les explications d'actualité (42 M, HugoDécrypte) et les jeux (40 M).
@@ -51,7 +68,7 @@ Réserve : eau en bouteille, capsules de café, jean, iPhone, canette, cigarette
   Source : https://bourseinside.fr/economie/prix-du-gazole-leclerc-revele-les-centimes-caches-par-litre-qui-font-vraiment-flamber-votre-plein-a-la-pompe/
 
 ## 6. Règles qui en découlent (à appliquer dès l'essence)
-1. **Shorts = recrutement d'abonnés** : 3 par jour (8 h, 12 h 30, 18 h), 20–40 s, chiffre + argent dans le titre,
+1. *(remplacé le 11/12 : 3 Shorts par semaine, chiffre d'abord)* **Shorts = recrutement d'abonnés** : 3 par jour (8 h, 12 h 30, 18 h), 20–40 s, chiffre + argent dans le titre,
    1re seconde = l'objet + la question. Fin : boucle ouverte + « Abonne-toi : chaque semaine, le vrai prix d'un truc que tu achètes. »
 2. **Série visible** : même début de titre (« Le vrai prix de… »), même habillage, numéro d'épisode dans la vidéo longue.
 3. **Bouton d'abonnement** (filigrane) sur toutes les vidéos.
@@ -64,9 +81,9 @@ Mesure de YouTube Studio : « ont continué de regarder » contre « ont balayé
 format découpé de la vidéo longue). Repère Galloway : sous 60 %, un Short ne décolle presque jamais ; les meilleurs font 70–90 %.
 Objectif : **60 % minimum**. Règles :
 1. 1re image = la question en très gros au centre + l'objet + un impact sonore (carte d'accroche automatique dans `short_vertical.py`).
-2. La voix démarre à 0 s (silence de tête coupé). 1re phrase : 8 mots max, une question d'argent.
+2. La voix démarre à 0 s (silence de tête coupé). 1re phrase : 8 mots max, ~~une question d'argent~~ le chiffre choc (11/12).
 3. Durée 15–25 s. Un chiffre choc toutes les 3–5 s, un plan toutes les ~3 s.
-4. Jamais la réponse avant la fin ; la dernière phrase relance (boucle).
+4. ~~Jamais la réponse avant la fin~~ (remplacé le 11/12 : le chiffre le plus fort d'abord) ; la dernière phrase relance (boucle).
 5. Chaque lundi : relever le % par Short (Studio → Contenu → Short → « ont continué de regarder ») et garder les sujets au-dessus de 60 %.
 6. **(09/11, bilan semaine 1)** Famille gagnante confirmée : la **décomposition du prix d'un achat courant** (« qui prend combien sur ton X »,
    « tu le paies combien au kilo ») — capsules 1 132 vues · 97 %, cigarettes 952 · +3 abonnés, Ormuz 972. Les Shorts « filière » (négociant,
@@ -99,7 +116,7 @@ Détail et plan sur 30 jours : `videos/_strategie/audit-2026-11-15.md` (skill `y
    dans le bandeau du haut seulement ; `"carte_accroche": false`). Témoin : Restés ≈ 23 % (lot 2 + Black Friday).
 4. **Monétisation** : au 01/02/2027 le seuil passe à 8 000 h ou 20 M de vues Shorts (blog officiel YouTube). Objectif réaliste : 1 000 abonnés d'abord.
 
-## 9. Changement de format (05/12/2026, décision d'Omar : « le type de vidéo, faut le changer »)
+## 9. Changement de format (05/12/2026, décision d'Omar : « le type de vidéo, faut le changer ») — *remplacé par la stratégie du 11/12 (en tête)*
 **Constat** (stats du 05/12) : 13 abonnés, 0 depuis le 08/11. Restés des Shorts 23-30 % quel que soit le réglage testé (carte jaune T2/T7-D,
 voix d'Omar T7-B, sujets T5) : c'est le format (rushes d'archives + voix de synthèse + question) qui plafonne, pas un détail.
 Seule période avec des abonnés : 05-08/11 (+6), **actu chaude (essence, Ormuz) + plusieurs Shorts par jour**. Les « intemporels » à 1/jour : 0.

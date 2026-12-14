@@ -572,3 +572,25 @@ Relevé du 13/12 9 h 15 Paris (Statistiques run du 13/12 8 h 14 UTC, réussi ; P
 - Correction : aucune. Semaine du 14 au 20/12 : 0 Short programmé (péages = 26/01) : pas de dépassement des 3 par semaine.
   Toutes les fiches de `publications/fait/` ont réussi (e7 commentaire « ok » ; reprogrammation péages envoyée le 12/12). Doublons listés par les stats
   = même identifiant deux fois (bug d'affichage), rien à faire.
+
+## Bilan du lundi 14/12 (tâche du lundi, stats du 14/12 6 h 39 UTC, run réussi) — 1re semaine de la stratégie du 11/12
+Chaîne : **15 abonnés (+2 en 7 j, tous deux du Short mutuelles)**, 16 618 vues (+1 724 en 7 j ; Shorts 90 j 16 038).
+**Heures de vidéos longues (365 j) : 16,2 / 8 000 (0,2 %), +0,7 h sur la semaine** (15,5 le 07/12). Il en faudrait ~170 par semaine d'ici le 01/02.
+- Vidéos longues : seule nouvelle = électricité ekpOSolGdnQ (11:21) : 11 vues, durée moyenne 3:55 (35 %), 136 impressions sur 7 j, **clic 0,74 %**.
+  Historique des clics : baguette 1,3 %, électricité 0,74 % ; cacao 4,68 % (171 impr.) reste la seule à avoir eu des suggestions (120 vues).
+  Toutes les vidéos longues mesurées perdent **~20 points vers 0:13-0:14** (baguette, cacao, capsules) : l'intro est la fuite n°1 après le clic.
+- Shorts publiés du 07 au 13/12 (vues · Restés · abonnés) : mutuelles 285 · 15,8 % · **+2** ; Navigo 235 · 18,3 % · 0 ; gaz 217 · 19,4 % · 0 ;
+  e3 4 000 € 130 · 20,0 % · 0 ; e4 démarchage 113 · 20,9 % · 0 ; e7 dynamique 79 ; e6 vieux contrat 77 ; Tempo 60 ; vin 44 ; e2 remise 34.
+  Moyenne Restés de la chaîne : 23,8 % (15 Shorts ≥ 50 vues). Meilleur Short de la semaine : **mutuelles** (seul à recruter).
+- **Tests clos ce lundi** : T7-D et T8 déjà clos (11 et 13/12). **T9 (chiffre choc dès 0 s) : clos sans mesure, devenu règle** : la stratégie du 11/12
+  l'impose à tous les Shorts et à la 1re minute des épisodes ; il n'y a plus de variante A possible. On le suivra contre le témoin (Restés 23,8 %,
+  ouverture question) sur les 3 bandes-annonces du beurre, pour mémoire. T6, T7-B, T5 clos plus haut. T7-C (objet filmé par Omar) abandonné
+  (Omar n'a pas d'ordinateur, Shorts réduits à 3/semaine). Plus aucun test Shorts en cours.
+- **Test de la semaine : T10, la miniature de l'épisode** (une seule variable ; titre déjà « requête tapée » depuis l'électricité, inchangé).
+  Hypothèse : une vraie plaquette de beurre en gros plan + UN seul chiffre (≤ 3 mots), 30-40 % de vide, sans texte ni décor en plus, fait cliquer.
+  Témoin : clic à 7 j des épisodes précédents (électricité 0,74 %, baguette 1,3 % ; repère Éducation 4,5 %). Mesure : taux de clic à 7 j (≥ 100 impressions),
+  relevé lundi 21/12. Décision : ≥ 3 % → règle pour tous les épisodes ; < 2 % → la semaine suivante on teste le titre.
+  Observation (pas une variable) : rétention à 30 s et creux à 0:14 de l'épisode beurre, contre 65-68 % à 30 s pour baguette/cacao/capsules.
+- **Sujet de l'épisode du mardi 15/12 : le beurre** (1er de la liste d'Omar ; Short mT5YXzhaL9A 1 021 vues, 30,7 %). Accroche « 63 % » (part de la matière
+  grasse du lait dans le prix hors taxes, OFPM 2026). Détail dans CLAUDE.md « Prochaine vidéo ». Jouets mis en pause (périmés après Noël, hors règle).
+- Doublons listés par les stats = même identifiant deux fois (bug d'affichage), rien à faire. Aucun Short programmé du 14 au 20/12 hors bandes-annonces à venir.

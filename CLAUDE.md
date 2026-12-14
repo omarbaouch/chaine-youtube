@@ -40,6 +40,20 @@ en mode autonome : on décide, on journalise la décision, on continue. Exceptio
   Voix = **n°2, Qwen3-TTS clonée** (choix d'Omar du 06/12/2026, skill `voix-off-emotion`, remplace Edge Vivienne) ; tout gratuit
   (budget 0 $) ; ce qu'on voit = ce qu'on dit.
 
+## Stratégie au 11/12/2026 (décision d'Omar, prioritaire sur tout le reste du dépôt)
+- Modèle : la série « So Expensive » d'Insider Business. **UNE série unique, « Le vrai prix de… »**, un épisode long par semaine,
+  le **mardi à 18 h**, 8 à 12 min, un produit du quotidien décortiqué « qui touche quoi » (producteur, transformateur, marque, magasin, État).
+- Monétisation dès le 01/02/2027 : 1 000 abonnés + **8 000 h de vidéos longues** sur 365 j (les Shorts ne comptent pas) ou 20 M de vues Shorts
+  en 90 j. Seule route réaliste : les vidéos longues.
+- **Shorts : 3 par semaine au maximum sur toute la chaîne**, tous bandes-annonces de l'épisode (mercredi, vendredi, dimanche 18 h), fabriqués
+  par la tâche du mardi. Le lundi n'en fabrique aucun. Fini « un Short par jour », « 3 par jour » et « 7 Shorts par vidéo ».
+- **Un sujet = un Short** : plus de séries de Shorts sur un même thème (chocolat 9 Shorts, médiane 185 vues ; baguette 9, médiane 176 ;
+  sujets uniques jusqu'à 1 000 vues).
+- **Accroche** : le chiffre le plus surprenant affiché en gros ET dit dès la 1re seconde ; pas de question en ouverture, pas d'intro.
+  Fin des Shorts : « abonne-toi » écrit à l'écran, 1 à 2 s maximum.
+- Les formats « Devine le prix » et « Ça augmente » (05/12) ne sont plus des Shorts autonomes ; l'angle « hausse / actu » reste bon pour
+  une bande-annonce quand le sujet s'y prête (seuls abonnés récents : Short mutuelles).
+
 ## Thème et ton de la chaîne
 - Thème : **« Comment c'est fait, et combien ça coûte vraiment »** — l'ingénierie cachée des objets du quotidien, angle argent
   (coût de fabrication, prix payé, qui gagne quoi). Consigne d'Omar du 29/10/2026.
@@ -126,7 +140,8 @@ Couche `source` : `{"type": "source", "texte": "…"}`. Musique : `scripts/musiq
 - La durée d'une scène = durée de sa voix + respiration (`respiration`, 0.4 s par défaut), au minimum `duree_min`.
 
 ## Règles d'écriture (la voix est lue par une IA)
-- **Hook dans les 5 premières secondes** : une promesse, une question ou une image forte. Jamais « Bonjour à tous ».
+- **Accroche (stratégie du 11/12/2026)** : le chiffre le plus surprenant s'affiche en gros ET se dit dès la 1re seconde (réponse d'abord).
+  Pas de question en ouverture, pas d'intro ni de logo. Ensuite on ouvre une question tranchée à la fin. Le titre peut rester une question.
 - Une idée par phrase. Phrases de 6 à 18 mots. Ponctuation soignée = intonation naturelle.
 - Écrire les nombres, sigles et dates **comme ils se prononcent** (« mille huit cent quatre-vingt-neuf »,
   « la S N C F ») pour éviter les erreurs de lecture.
@@ -176,20 +191,27 @@ dans chaque fiche → `scripts/voix_omar_entier.py` (workflow Shorts) : nettoyag
 coupe au milieu, sous-titres calés. L'ancien mode « tout d'un coup avec reprises » (`decoupe.json`, `scripts/voix_omar.py`) coupait des fins
 de mots : ne plus l'utiliser sans passer par la méthode du skill `cut-video`.
 
-## Prochaine vidéo (mise à jour du 05/12/2026)
-**Black Friday : FAIT** (11/11, https://youtu.be/4tQfKevyzCM, 6 min 56). Ne pas la refaire.
-**Électricité : PUBLIÉE le 05/12 à 23 h 24** (https://youtu.be/ekpOSolGdnQ, miniature, playlist et commentaire OK). 7 Shorts programmés un par jour
-à 18 h du 06/12 au 12/12 (`bmo-studio-link/publications/`). Ne pas la refaire, ne pas reprogrammer.
-**NOUVEAUX FORMATS (décision d'Omar du 05/12/2026, « change le type de vidéo »)** : l'ancien Short (rushes d'archives + voix + question) plafonne
-à 23-30 % de Restés quoi qu'on change, et 0 abonné depuis le 08/11. Détail : `videos/_strategie/etude-marche.md` §9. À partir de maintenant,
-les Shorts autonomes alternent **« Devine le prix »** (quiz A/B/C, champ `quiz` de `scripts/short_vertical.py`) et **« Ça augmente »**
-(actu des prix de la semaine). Les Shorts électricité déjà programmés (18 h) restent ; les nouveaux formats prennent le créneau 12 h 30.
-**ÉMOTION D'ABORD (demande d'Omar du 05/12)** : vidéos jugées « trop informatives, pas assez d'émotions » → règle n°21 de `monteur-chaine`
-(courbe des émotions écrite avant le script, 6 leviers, 1 chiffre fort par séquence). Voix : **n°2 choisie le 06/12** (Qwen3-TTS clonée depuis
-`assets/voix/narratrice-ref.wav`) ; Omar ne veut PAS enregistrer sa voix. Écriture, pauses, musique : skill **`voix-off-emotion`** (à charger
-avec `monteur-chaine`). Maquette d'écoute : workflow « Maquette sonore ». À brancher dans `scripts/voix.py` avant la vidéo des jouets.
-**Vidéo suivante (mardi 08/12) : les jouets de Noël, ce qu'ils coûtent vraiment à fabriquer** (annoncée à la fin de l'électricité),
-avec ses Shorts au format « Devine le prix ».
+## Prochaine vidéo (mise à jour du lundi 14/12/2026)
+**Épisode du mardi 15/12, 18 h : « Le vrai prix du beurre »** (choisi par la tâche du lundi selon la stratégie du 11/12).
+- Pourquoi : 1er de la liste d'Omar ; Short beurre mT5YXzhaL9A = 1 021 vues et 30,7 % de Restés (2e Short de la chaîne), pas encore de vidéo longue.
+  Recherches des gens : « pourquoi le beurre est si cher », « prix du beurre », flambée et records de 2024-2025, ventes au plus bas en 2025 (Réussir).
+- Angle « qui touche quoi » sur une plaquette de 250 g (~2,60 €) : la matière grasse du lait (et ce qu'en touche vraiment l'éleveur, payé au litre
+  de lait entier), la laiterie / la marque, le magasin, l'État (TVA 5,5 %). Fil rouge : pourquoi le beurre a flambé quand le lait, lui, n'a pas suivi.
+  Attention (recherche du lot 2) : « matière première » ≠ part de l'éleveur ; le 45,2 % de 2024 (Réussir) ne se raccorde pas au 63 % : ne pas mélanger.
+- Chiffre d'accroche (0 s, dit et affiché) : **« 63 % »** — hors taxes, 63 % du prix de ta plaquette paie la seule matière grasse du lait
+  (57 % en 2021 ; OFPM, synthèse 2026, graphique 19). Kilo à 10,34 € en 2025 (9,83 € en 2024). Le documentaliste vérifie s'il y a plus récent.
+- 3 titres (recherche YouTube) : « Pourquoi le beurre est si cher ? » · « Le vrai prix du beurre » · « Prix du beurre : qui touche quoi ? »
+- Miniature (test T10 du journal) : une vraie plaquette de beurre en gros plan + UN chiffre (≤ 3 mots), 30-40 % de vide, rien d'autre.
+- Sources de départ : `videos/_shorts/lot2_recherche.md` §5 et `lot2_fact_check.md`, https://observatoire-prixmarges.franceagrimer.fr/sites/default/files/pictures/2026_ofpm_synthese.pdf,
+  https://observatoire-prixmarges.franceagrimer.fr/sites/default/files/pictures/10_2026_section_5_lait_de_vache_v5.pdf
+- Bandes-annonces : 3 Shorts max (mer., ven., dim. 18 h), un angle différent chacun, jamais la réponse principale de l'épisode.
+- Après publication : Omar met « Vidéo associée » vers l'épisode sur le Short beurre mT5YXzhaL9A et sur les 3 bandes-annonces.
+
+**Jouets de Noël : EN PAUSE.** Préparés jusqu'aux rushes choisis (`videos/jouets/`, 11/12), jamais rendus ni publiés ; hors règle « Short > 400 vues »
+et périmés après Noël. À reprendre seulement si Omar le demande (ou en novembre 2027).
+Déjà publiés en vidéo longue (ne pas refaire) : baguette, cacao/chocolat, essence, café en capsule, Black Friday (https://youtu.be/4tQfKevyzCM),
+électricité (https://youtu.be/ekpOSolGdnQ). Ordre suivant au 11/12 : cigarettes, livre, steak haché, Doliprane, eau en bouteille, iPhone.
+
 (Historique) **Vidéo du mardi 17/11 : l'électricité, 1re vidéo au format classement** (décision du 15/11, audit `videos/_strategie/audit-2026-11-15.md`) :
 - Angle : « Les offres d'électricité : lesquelles éviter, lesquelles prendre » + la promesse annoncée à la fin de Black Friday
   (« sur 100 € de ta facture, combien paient vraiment le courant ? ») comme accroche et 1er chapitre. Classement tiré UNIQUEMENT de sources
