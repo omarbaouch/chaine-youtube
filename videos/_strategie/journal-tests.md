@@ -594,3 +594,15 @@ Chaîne : **15 abonnés (+2 en 7 j, tous deux du Short mutuelles)**, 16 618 vues
 - **Sujet de l'épisode du mardi 15/12 : le beurre** (1er de la liste d'Omar ; Short mT5YXzhaL9A 1 021 vues, 30,7 %). Accroche « 63 % » (part de la matière
   grasse du lait dans le prix hors taxes, OFPM 2026). Détail dans CLAUDE.md « Prochaine vidéo ». Jouets mis en pause (périmés après Noël, hors règle).
 - Doublons listés par les stats = même identifiant deux fois (bug d'affichage), rien à faire. Aucun Short programmé du 14 au 20/12 hors bandes-annonces à venir.
+
+Relevé du 14/12 9 h 15 Paris (Statistiques run du 14/12 8 h 14 UTC, réussi ; Publier : dernier passage 14/12 8 h 01 UTC réussi) :
+**15 abonnés (+0 en 24 h, +2 sur 7 j)**, 16 618 vues (+16 en 24 h ; +1 724 sur 7 j ; vues Shorts 90 j 16 038).
+**Heures de vidéos longues (365 j) : 16,2 / 8 000 (0,2 %), +0,0 depuis hier** ; rythme ≈ 0,06 h/jour (15,9 le 09/12 → 16,2) : tout repose sur l'épisode beurre de demain.
+- Épisode le plus récent, électricité ekpOSolGdnQ (11:21) : 11 vues, durée moyenne 3:55 (35 % regardé), 136 impressions sur 7 j, clic 0,74 %.
+- Aucun Short publié le 13/12 (1er jour du rythme 3/semaine). Shorts de moins de 7 jours (vues · Restés · abonnés +, chiffres quasi figés) :
+  e7 dynamique W95iMIIMCFk 68 à ~15 h → 79 à ~39 h (Restés pas encore calculé) ; e6 vieux contrat G-BzxHVlTO4 77 · 14,3 % (< 100 vues) · 0 ;
+  vin P03g3U6irKM 44 · 16,2 % (< 100 vues) · 0 ; Tempo 9ZQBdVlyzOA 60 · 11,5 % · 0 ; mutuelles xfoZY5w8nq4 285 · 15,8 % · 2 ;
+  e4 démarchage 113 · 20,9 % · 0 ; Navigo 235 · 18,3 % · 0 ; e3 4 000 € 130 · 20,0 % · 0 ; gaz 217 · 19,4 % · 0 ; e2 remise 34 · 5,9 % · 0.
+- **T10** (miniature de l'épisode) : épisode beurre pas encore en ligne (mardi 15/12 18 h) : **à confirmer**, relevé du clic à 7 j le 21-22/12.
+- Correction : aucune. Toutes les fiches de `publications/fait/` ont réussi (péages q-dEa9luPU8 : commentaire « en attente », normal, mise en ligne le 26/01/2027).
+  Semaine du 14 au 20/12 : 0 Short programmé (les 3 bandes-annonces du beurre viendront de la tâche du mardi) : pas de dépassement. Doublons des stats = bug d'affichage.
