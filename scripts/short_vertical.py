@@ -95,6 +95,14 @@ if mots and mots[0]["debut"] > 0.06:
     for w in mots:
         w["debut"] -= decal; w["fin"] -= decal
 duree_voix = duree(voix_mp3)
+# « ? », « ! », « : » isolés : collés au mot précédent (sinon la ponctuation s'affiche seule en sous-titre)
+_m = []
+for w in mots:
+    if _m and not _norm(w["texte"]):
+        _m[-1]["texte"] += "\u00a0" + w["texte"]; _m[-1]["fin"] = w["fin"]
+    else:
+        _m.append(w)
+mots = _m
 
 # bornes de chaque morceau (par le compte des lettres, comme scripts/voix.py)
 cibles, acc = [], 0

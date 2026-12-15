@@ -165,7 +165,7 @@
    "ambiance": "tension",
    "medias": [
     {
-     "media_ref": "pv:159164"
+     "media_ref": "pi:10383557"
     },
     {
      "media_ref": "pv:166483"
@@ -206,7 +206,7 @@
    "format": "rush",
    "texte": "Mets-toi devant le rayon frais, la main sur une plaquette de deux cent cinquante grammes.",
    "ambiance": "tension",
-   "media_ref": "wc:File:Fett-supermarkt.jpg",
+   "media_ref": "pi:4052658",
    "surtitre": "Une plaquette de 250 g",
    "avant_voix": 0.06,
    "respiration": 0.34
@@ -809,7 +809,7 @@
    "format": "rush",
    "texte": "Et toi, pendant ce temps, tu pousses ton chariot.",
    "ambiance": "tension",
-   "media_ref": "pv:47601",
+   "media_ref": "pv:20910",
    "avant_voix": 0.06,
    "respiration": 0.34
   },
@@ -818,7 +818,7 @@
    "format": "rush",
    "texte": "Sur l'année, les Français ont acheté moins de plaquettes de beurre doux.",
    "ambiance": "tension",
-   "media_ref": "pi:4052658",
+   "media_ref": "pi:2725235",
    "punch": {
     "a": 1.71,
     "texte": "− 5,6 %"
@@ -1233,7 +1233,7 @@
    "format": "rush",
    "texte": "Je parie que tu montres déjà le magasin du doigt.",
    "ambiance": "humour",
-   "media_ref": "pv:47600",
+   "media_ref": "pi:2613984",
    "avant_voix": 0.06,
    "respiration": 0.8
   },

@@ -4,20 +4,30 @@
  "accroche": "5,5 LITRES DE LAIT POUR 1 BEURRE",
  "plans": [
   {
-   "texte": "Cinq litres et demi de lait. Pour une seule plaquette de beurre.",
+   "texte": "Cinq litres et demi de lait.",
    "chiffre": "5,5 L",
    "chiffre_mot": "cinq",
    "medias": [
-    "pi:1223800",
+    "pi:1223800"
+   ]
+  },
+  {
+   "texte": "Pour une seule plaquette de beurre.",
+   "chiffre": "250 G",
+   "chiffre_mot": "seule",
+   "medias": [
     "pi:3411126"
    ]
   },
   {
-   "texte": "D'un côté, la crème. Elle devient ton beurre.",
-   "chiffre": "250 G",
-   "chiffre_mot": "devient",
+   "texte": "D'un côté, la crème.",
    "medias": [
-    "wc:File:Vegan whipped cream.jpg",
+    "wc:File:Vegan whipped cream.jpg"
+   ]
+  },
+  {
+   "texte": "Elle devient ton beurre.",
+   "medias": [
     "pi:7317384"
    ]
   },
