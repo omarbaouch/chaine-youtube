@@ -1,0 +1,64 @@
+{
+ "id": "b3-divise",
+ "titre": "Le beurre en gros divisé par 2 #shorts",
+ "accroche": "LE BEURRE EN GROS : ÷ 2",
+ "plans": [
+  {
+   "texte": "Divisé par deux. C'est la chute du beurre en gros, en sept mois.",
+   "chiffre": "÷ 2",
+   "chiffre_mot": "divisé",
+   "medias": [
+    "wc:File:Butter and Knive.jpg",
+    "pv:72930"
+   ]
+  },
+  {
+   "texte": "Juillet deux mille vingt-cinq : sept mille six cent quarante euros la tonne.",
+   "chiffre": "7 640 €",
+   "chiffre_mot": "sept",
+   "medias": [
+    "wc:File:Butter at the Borough Market.jpg",
+    "wc:File:Butter - Israel.JPG"
+   ]
+  },
+  {
+   "texte": "Début février deux mille vingt-six : trois mille huit cents.",
+   "chiffre": "3 800 €",
+   "chiffre_mot": "trois",
+   "medias": [
+    "pv:208160",
+    "pi:5003297"
+   ]
+  },
+  {
+   "texte": "Pas aussi bas depuis cinq ans. En cause : plus de lait, plus de beurre, et du beurre américain à bas prix.",
+   "chiffre": "5 ANS",
+   "chiffre_mot": "cinq",
+   "medias": [
+    "pv:93181",
+    "pv:32052"
+   ]
+  },
+  {
+   "texte": "Et l'éleveur, il a perdu combien ? Réponse dans l'épisode. Parce que chez lui, ça n'a pas été divisé par deux.",
+   "chiffre": "? €",
+   "chiffre_mot": "combien",
+   "medias": [
+    "pv:8367",
+    "pi:4334052"
+   ]
+  }
+ ],
+ "sources": [
+  "Réussir, 05/02/2026 (cotation Atla : 7 640 €/t en juillet 2025, 3 800 €/t début février 2026)"
+ ],
+ "commentaire": "Et ton beurre en magasin, il a baissé ? 👇",
+ "voix_moteur": "qwen",
+ "carte_accroche": false,
+ "tags": [
+  "prix du beurre",
+  "pourquoi le beurre est si cher",
+  "beurre",
+  "le vrai prix"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "b1-litres",
+ "titre": "5,5 litres de lait pour ton beurre #shorts",
+ "accroche": "5,5 LITRES DE LAIT POUR 1 BEURRE",
+ "plans": [
+  {
+   "texte": "Cinq litres et demi de lait. Pour une seule plaquette de beurre.",
+   "chiffre": "5,5 L",
+   "chiffre_mot": "cinq",
+   "medias": [
+    "pi:1223800",
+    "pi:3411126"
+   ]
+  },
+  {
+   "texte": "D'un côté, la crème. Elle devient ton beurre.",
+   "chiffre": "250 G",
+   "chiffre_mot": "devient",
+   "medias": [
+    "wc:File:Vegan whipped cream.jpg",
+    "pi:7317384"
+   ]
+  },
+  {
+   "texte": "De l'autre, environ un demi-kilo de poudre de lait. Deux fois le poids de ta plaquette !",
+   "chiffre": "+ 500 G",
+   "chiffre_mot": "demi",
+   "medias": [
+    "wc:File:Milk powder.jpg",
+    "wc:File:Scale and Weights.JPG"
+   ]
+  },
+  {
+   "texte": "Une seule traite. Deux produits. Deux prix.",
+   "chiffre": "2 PRIX",
+   "chiffre_mot": "produits",
+   "medias": [
+    "pi:3455395",
+    "pi:3455394"
+   ]
+  },
+  {
+   "texte": "Et l'éleveur, il touche combien ? Réponse dans l'épisode. Tu verras, pour ces cinq litres et demi.",
+   "chiffre": "? €",
+   "chiffre_mot": "combien",
+   "medias": [
+    "pi:9777788",
+    "pi:3231772"
+   ]
+  }
+ ],
+ "sources": [
+  "Calcul d'après OFPM 2026 (1 000 L = 45 kg de beurre + 92 kg de poudre) et INRAE STLO Rennes"
+ ],
+ "commentaire": "Tu aurais dit combien de litres ? 👇",
+ "voix_moteur": "qwen",
+ "carte_accroche": false,
+ "tags": [
+  "prix du beurre",
+  "pourquoi le beurre est si cher",
+  "beurre",
+  "le vrai prix"
+ ]
+}

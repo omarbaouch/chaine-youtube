@@ -99,7 +99,9 @@
      "volume": 0.45
     }
    ],
-   "zoom": "avant"
+   "zoom": "avant",
+   "avant_voix": 0.03,
+   "respiration": 0.06
   },
   {
    "id": "p002",
@@ -114,7 +116,9 @@
      "texte": "OFPM, rapport 2026",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p003",
@@ -129,7 +133,9 @@
      "texte": "Réussir, 05/02/2026 (cotation Atla)",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.06
   },
   {
    "id": "p004",
@@ -147,7 +153,9 @@
      "texte": "Réussir, 05/02/2026 (cotation Atla)",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p005",
@@ -161,7 +169,9 @@
     {
      "media_ref": "pv:166483"
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p006",
@@ -177,14 +187,18 @@
      "a": 1.4,
      "heros": "L'ARGENT"
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p007",
    "format": "rush",
    "texte": "Attention : la réponse facile est fausse. Et la vraie paraît presque absurde.",
    "ambiance": "tension",
-   "media_ref": "pv:8367"
+   "media_ref": "pv:8367",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p008",
@@ -192,7 +206,9 @@
    "texte": "Mets-toi devant le rayon frais, la main sur une plaquette de deux cent cinquante grammes.",
    "ambiance": "tension",
    "media_ref": "wc:File:Fett-supermarkt.jpg",
-   "surtitre": "Une plaquette de 250 g"
+   "surtitre": "Une plaquette de 250 g",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p009",
@@ -210,7 +226,9 @@
      "texte": "OFPM, rapport 2026",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p010",
@@ -238,14 +256,18 @@
     ],
     "source": "Calcul d’après OFPM 2026"
    },
-   "cote": "gauche"
+   "cote": "gauche",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p011",
    "format": "rush",
    "texte": "Plus de la moitié de ton argent, pour une matière que tu ne vois même pas.",
    "ambiance": "tension",
-   "media_ref": "pi:518067"
+   "media_ref": "pi:518067",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p012",
@@ -253,7 +275,9 @@
    "texte": "Tu te dis : cette somme, c'est ce que gagne l'éleveur.",
    "ambiance": "tension",
    "media_ref": "pi:657332",
-   "surtitre": "L'éleveur gagne tout ça ?"
+   "surtitre": "L'éleveur gagne tout ça ?",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p013",
@@ -261,7 +285,9 @@
    "texte": "C'est le piège. Lui, il ne vend pas du gras. Il vend du lait entier.",
    "ambiance": "suspense",
    "media_ref": "pv:113330",
-   "surtitre": "Il vend du lait entier"
+   "surtitre": "Il vend du lait entier",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p014",
@@ -282,14 +308,18 @@
      "texte": "FranceAgriMer, consommation 2025",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p015",
    "format": "rush",
    "texte": "Pour comprendre le piège, un petit jeu.",
    "ambiance": "suspense",
-   "media_ref": "wc:File:2023 Maselniczka.jpg"
+   "media_ref": "wc:File:2023 Maselniczka.jpg",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p016",
@@ -305,7 +335,9 @@
      "a": 0.3,
      "heros": "LITRES"
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p017",
@@ -322,14 +354,18 @@
      "Plus de 5"
     ],
     "secondes": 0
-   }
+   },
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p018",
    "format": "rush",
    "texte": "Choisis vite. Parce que tout le reste de l'enquête tient dans ces bouteilles.",
    "ambiance": "suspense",
-   "media_ref": "pi:3231772"
+   "media_ref": "pi:3231772",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p019",
@@ -348,7 +384,9 @@
     "revele_a": 0.1,
     "source": "Calcul d’après OFPM 2026 et INRAE"
    },
-   "cote": "gauche"
+   "cote": "gauche",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p020",
@@ -356,7 +394,9 @@
    "texte": "Où est passé tout le reste ? Suis le lait.",
    "ambiance": "emerveillement",
    "media_ref": "pi:3455394",
-   "surtitre": "Dans la salle de traite"
+   "surtitre": "Dans la salle de traite",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p021",
@@ -379,7 +419,9 @@
      "texte": "INRAE, STLO Rennes",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p022",
@@ -405,7 +447,9 @@
      "texte": "INRAE, STLO Rennes",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p023",
@@ -428,7 +472,9 @@
      "texte": "INRAE, STLO Rennes",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p024",
@@ -446,14 +492,16 @@
      "texte": "Calcul d’après INRAE, STLO Rennes",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p025",
    "format": "ecran_partage",
    "texte": "On la pasteurise. Puis on y met des ferments lactiques, un peu comme pour un yaourt.",
    "ambiance": "emerveillement",
-   "media_ref": "pi:5055929",
+   "media_ref": "wc:File:Cooperative Laitiere Centrale de Paris - DPLA - d96c0818e593ccc26190f82236fcf656.jpg",
    "etiquette_schema": "La fabrication",
    "schema": {
     "type": "processus",
@@ -472,7 +520,9 @@
      "texte": "INRAE, STLO Rennes",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p026",
@@ -495,14 +545,18 @@
      "texte": "INRAE, STLO Rennes",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p027",
    "format": "rush",
    "texte": "Et là, sous tes yeux, la crème change de vie.",
    "ambiance": "emerveillement",
-   "media_ref": "wc:File:Churning butter.jpg"
+   "media_ref": "wc:File:Churning butter.jpg",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p028",
@@ -527,14 +581,18 @@
     ],
     "source": "INRAE, STLO Rennes"
    },
-   "cote": "gauche"
+   "cote": "gauche",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p029",
    "format": "rush",
    "texte": "Ce qui reste est jaune, ferme, brillant. C'est du beurre.",
    "ambiance": "emerveillement",
-   "media_ref": "pi:7317387"
+   "media_ref": "pi:7317387",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p030",
@@ -552,14 +610,18 @@
     "revele_a": 0.1,
     "source": "INRAE, STLO Rennes"
    },
-   "cote": "droite"
+   "cote": "droite",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p031",
    "format": "rush",
    "texte": "C'est beau. Sauf qu'on a oublié quelque chose dans la cuve d'à côté.",
    "ambiance": "suspense",
-   "media_ref": "pv:2361"
+   "media_ref": "pv:2361",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p032",
@@ -567,7 +629,9 @@
    "texte": "Le lait écrémé. Presque tout le liquide du départ, et on n'y pense jamais.",
    "ambiance": "suspense",
    "media_ref": "pv:129723",
-   "surtitre": "Le lait écrémé"
+   "surtitre": "Le lait écrémé",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p033",
@@ -582,7 +646,9 @@
      "texte": "OFPM, rapport 2026",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p034",
@@ -605,7 +671,9 @@
      "valeur": 510
     },
     "source": "Calcul d’après OFPM 2026 et INRAE"
-   }
+   },
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p035",
@@ -623,7 +691,9 @@
      "texte": "Calcul d’après OFPM 2026 et INRAE",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p036",
@@ -636,7 +706,7 @@
      "legende": "Le beurre"
     },
     {
-     "media_ref": "pi:4402671",
+     "media_ref": "wc:File:Milk powder cropped.jpg",
      "legende": "La poudre"
     }
    ],
@@ -646,21 +716,27 @@
      "texte": "OFPM, rapport 2026",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p037",
    "format": "rush",
    "texte": "Retiens bien cette poudre. Elle n'a l'air de rien, mais elle va tout renverser.",
    "ambiance": "suspense",
-   "media_ref": "wc:File:Powdered egg and milk, United States, 1939-1945 Wellcome L0059407.jpg"
+   "media_ref": "wc:File:Powdered egg and milk, United States, 1939-1945 Wellcome L0059407.jpg",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p038",
    "format": "rush",
    "texte": "Et pendant que tu la surveilles, le prix du beurre, lui, s'emballe.",
    "ambiance": "suspense",
-   "media_ref": "pv:197209"
+   "media_ref": "pv:197209",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p039",
@@ -675,7 +751,9 @@
      "texte": "Réussir, 05/02/2026 (cotation Atla)",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p040",
@@ -691,7 +769,9 @@
     "suffixe": " €",
     "revele_a": 0.2,
     "source": "Réussir, 05/02/2026 (cotation Atla)"
-   }
+   },
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p041",
@@ -709,7 +789,9 @@
     "revele_a": 2.9,
     "source": "Calcul d’après Réussir, 05/02/2026 (cotation Atla)"
    },
-   "cote": "gauche"
+   "cote": "gauche",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p042",
@@ -717,14 +799,18 @@
    "texte": "Pour un morceau de beurre nu. Sans marque, sans magasin, sans taxe.",
    "ambiance": "tension",
    "media_ref": "wc:File:2023 Masło w maselniczce.jpg",
-   "surtitre": "Sans marque · sans magasin · sans taxe"
+   "surtitre": "Sans marque · sans magasin · sans taxe",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p043",
    "format": "rush",
    "texte": "Et toi, pendant ce temps, tu pousses ton chariot.",
    "ambiance": "tension",
-   "media_ref": "pv:47601"
+   "media_ref": "pv:47601",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p044",
@@ -743,7 +829,9 @@
      "texte": "FranceAgriMer, consommation 2025",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p045",
@@ -757,7 +845,9 @@
     {
      "media_ref": "wc:File:Shopping cart in supermarket - Tokyo area Japan - Nov 24 2018.jpeg"
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p046",
@@ -775,7 +865,9 @@
     "revele_a": 3.6,
     "source": "Calcul d’après WikiAgri (OFPM 2026)"
    },
-   "cote": "gauche"
+   "cote": "gauche",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p047",
@@ -798,21 +890,27 @@
      "valeur": 0.7
     },
     "source": "Calcul d’après WikiAgri (OFPM 2026)"
-   }
+   },
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p048",
    "format": "rush",
    "texte": "Ce que tu as vu grimper sur ton ticket, c'était donc surtout du gras.",
    "ambiance": "tension",
-   "media_ref": "pv:72930"
+   "media_ref": "pv:72930",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p049",
    "format": "rush",
    "texte": "Et puis, l'ascenseur redescend. Très vite.",
    "ambiance": "suspense",
-   "media_ref": "pi:5979722"
+   "media_ref": "wc:File:Melted butter 1 2021-02-13.webm",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p050",
@@ -835,7 +933,9 @@
      "a": 0.2
     }
    ],
-   "pause_apres": 0.6
+   "pause_apres": 0.6,
+   "avant_voix": 0.06,
+   "respiration": 0.06
   },
   {
    "id": "p051",
@@ -854,7 +954,9 @@
     "revele_a": 0.1,
     "source": "Calcul d’après Réussir, 05/02/2026 (cotation Atla)"
    },
-   "cote": "gauche"
+   "cote": "gauche",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p052",
@@ -869,7 +971,9 @@
      "texte": "Réussir, 05/02/2026 (cotation Atla)",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p053",
@@ -892,7 +996,9 @@
      "texte": "Réussir, 05/02/2026 (cotation Atla)",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p054",
@@ -907,14 +1013,18 @@
      "texte": "Réussir, 05/02/2026 (cotation Atla)",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p055",
    "format": "rush",
    "texte": "Tu te rends compte ? Du beurre américain peut peser jusque sur le marché européen.",
    "ambiance": "suspense",
-   "media_ref": "pv:93181"
+   "media_ref": "pv:93181",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p056",
@@ -929,14 +1039,18 @@
      "texte": "Pleinchamp, conjoncture août 2026",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p057",
    "format": "rush",
    "texte": "Seulement, entre ce morceau nu et ton panier, il y a du monde à payer.",
    "ambiance": "suspense",
-   "media_ref": "wc:File:EMPLOYEE OF THE DONALD DANNHEIM FAMILY WHO OPERATE A DAIRY AND ICE CREAM STORE. BOTTLING MILK IS THE MAJOR PART OF... - NARA - 558353.jpg"
+   "media_ref": "wc:File:EMPLOYEE OF THE DONALD DANNHEIM FAMILY WHO OPERATE A DAIRY AND ICE CREAM STORE. BOTTLING MILK IS THE MAJOR PART OF... - NARA - 558353.jpg",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p058",
@@ -964,7 +1078,9 @@
     ],
     "source": "OFPM, rapport 2026"
    },
-   "cote": "gauche"
+   "cote": "gauche",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p059",
@@ -972,7 +1088,9 @@
    "texte": "Premier suspect : l'État. À ton avis, il prend combien ?",
    "ambiance": "humour",
    "media_ref": "wc:File:Paris - Ministère de l'Économie et des Finances & Pont de Bercy (23219016895).jpg",
-   "surtitre": "Suspect n° 1 : l'État"
+   "surtitre": "Suspect n° 1 : l'État",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p060",
@@ -989,14 +1107,18 @@
      "1 €"
     ],
     "secondes": 0
-   }
+   },
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p061",
    "format": "rush",
    "texte": "Allez, avoue. Tu as choisi la réponse qui énerve.",
    "ambiance": "humour",
-   "media_ref": "pi:10606846"
+   "media_ref": "pi:10606846",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p062",
@@ -1014,14 +1136,18 @@
     "revele_a": 0.4,
     "source": "Calcul d’après OFPM 2026"
    },
-   "cote": "gauche"
+   "cote": "gauche",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p063",
    "format": "rush",
    "texte": "Pour une fois, l'État repart avec les miettes. Et même pas beurrées.",
    "ambiance": "humour",
-   "media_ref": "pv:14239"
+   "media_ref": "pv:14239",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p064",
@@ -1034,10 +1160,12 @@
      "legende": "Suspect n° 2 : le magasin"
     },
     {
-     "media_ref": "pi:218148",
+     "media_ref": "wc:File:Westland Milk Products dairy processing plant.jpg",
      "legende": "N° 3 : la laiterie"
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p065",
@@ -1055,7 +1183,9 @@
     "revele_a": 2.5,
     "source": "Calcul d’après OFPM 2026"
    },
-   "cote": "gauche"
+   "cote": "gauche",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p066",
@@ -1075,7 +1205,9 @@
      "media_ref": "pi:1388933",
      "legende": "Les camions"
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p067",
@@ -1091,14 +1223,18 @@
      "a": 0.6,
      "heros": "LE PLUS"
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p068",
    "format": "rush",
    "texte": "Je parie que tu montres déjà le magasin du doigt.",
    "ambiance": "humour",
-   "media_ref": "pv:47600"
+   "media_ref": "pv:47600",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p069",
@@ -1106,7 +1242,9 @@
    "texte": "Pour deux mille vingt-cinq, je n'ai pas trouvé le détail. Autant te le dire.",
    "ambiance": "colere",
    "media_ref": "pi:2110452",
-   "surtitre": "Partage 2025 : non trouvé"
+   "surtitre": "Partage 2025 : non trouvé",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p070",
@@ -1114,7 +1252,9 @@
    "texte": "Mais pour deux mille vingt-trois, on l'a. Et ce n'est pas celui que tu crois.",
    "ambiance": "colere",
    "media_ref": "pv:215751",
-   "surtitre": "Dernier partage trouvé : 2023"
+   "surtitre": "Dernier partage trouvé : 2023",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p071",
@@ -1137,28 +1277,34 @@
      "valeur": 0.36
     },
     "source": "Calcul d’après OFPM 2024 (année 2023)"
-   }
+   },
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p072",
    "format": "rush",
    "texte": "Presque le double pour celle qui fabrique. Affaire classée ? Non.",
    "ambiance": "colere",
-   "media_ref": "pi:8253284"
+   "media_ref": "wc:File:Coopérative Laitière Centrale Paris - Ivry-sur-Seine (FR94) - 2021-01-17 - 1.jpg",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p073",
    "format": "rush",
    "texte": "Parce qu'il faut regarder dans quel sens ça bouge.",
    "ambiance": "colere",
-   "media_ref": "pi:2759820"
+   "media_ref": "pi:2759820",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p074",
    "format": "ecran_partage",
    "texte": "Depuis deux mille vingt et un, la marge brute des laiteries a perdu environ quinze centimes.",
    "ambiance": "colere",
-   "media_ref": "pi:2809780",
+   "media_ref": "pi:1097524",
    "etiquette_schema": "Marge brute depuis 2021",
    "schema": {
     "type": "chiffre",
@@ -1170,7 +1316,9 @@
     "revele_a": 4.5,
     "source": "Calcul d’après WikiAgri (OFPM 2026)"
    },
-   "cote": "gauche"
+   "cote": "gauche",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p075",
@@ -1189,7 +1337,9 @@
      "texte": "Calcul d’après WikiAgri (OFPM 2026)",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p076",
@@ -1212,7 +1362,9 @@
      }
     ],
     "source": "WikiAgri, d’après OFPM 2026"
-   }
+   },
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p077",
@@ -1220,14 +1372,18 @@
    "texte": "Attention, marge brute, ce n'est pas de l'argent de poche. Les frais sortent de là.",
    "ambiance": "colere",
    "media_ref": "wc:File:Meny supermarket Tønsberg Norway melk melkeprodukter Tine Q Styrk lettmelk i kjøleskap med glassdør glass door refrigerator chiller showcase 2017-09-20 01.jpg",
-   "surtitre": "Marge brute : avant les frais"
+   "surtitre": "Marge brute : avant les frais",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p078",
    "format": "rush",
    "texte": "Mais avoue que ça pique un peu. Et il reste la question qui fâche.",
    "ambiance": "colere",
-   "media_ref": "wc:File:Supermarket (6187061040).jpg"
+   "media_ref": "wc:File:Supermarket (6187061040).jpg",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p079",
@@ -1243,14 +1399,18 @@
      "a": 1.6,
      "heros": "TICKET"
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p080",
    "format": "rush",
    "texte": "J'ai cherché longtemps. Et je vais être très honnête avec toi.",
    "ambiance": "suspense",
-   "media_ref": "pv:215188"
+   "media_ref": "pv:215188",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p081",
@@ -1258,14 +1418,18 @@
    "texte": "Pour deux mille vingt-six, je n'ai trouvé aucun relevé public du prix de la plaquette.",
    "ambiance": "suspense",
    "media_ref": "wc:File:ESL Price Tag.JPG",
-   "surtitre": "Rayon 2026 : aucun relevé public trouvé"
+   "surtitre": "Rayon 2026 : aucun relevé public trouvé",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p082",
    "format": "rush",
    "texte": "Donc je n'accuse personne. Ce serait facile, mais ce serait malhonnête.",
    "ambiance": "suspense",
-   "media_ref": "pi:2619380"
+   "media_ref": "pi:2619380",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p083",
@@ -1279,7 +1443,9 @@
     {
      "media_ref": "wc:File:Block of butter 2020-09-28 2949b.jpg"
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p084",
@@ -1287,7 +1453,9 @@
    "texte": "Ce qu'on connaît bien, c'est l'année deux mille vingt-cinq.",
    "ambiance": "suspense",
    "media_ref": "pi:660670",
-   "surtitre": "2025 contre 2024"
+   "surtitre": "2025 contre 2024",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p085",
@@ -1305,7 +1473,9 @@
      "texte": "OFPM, rapport 2026",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p086",
@@ -1330,14 +1500,18 @@
     },
     "source": "FranceAgriMer, consommation 2025"
    },
-   "cote": "gauche"
+   "cote": "gauche",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p087",
    "format": "rush",
    "texte": "Trois fois moins. Comme si quelqu'un avait glissé un coussin au milieu.",
    "ambiance": "suspense",
-   "media_ref": "pi:5003297"
+   "media_ref": "pi:5003297",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p088",
@@ -1353,28 +1527,36 @@
      "a": 1.8,
      "heros": "L'ÉLEVEUR"
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p089",
    "format": "rush",
    "texte": "Remonte la route jusqu'à la salle de traite.",
    "ambiance": "emerveillement",
-   "media_ref": "pv:134908"
+   "media_ref": "pv:134908",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p090",
    "format": "rush",
    "texte": "Imagine : il est tôt, les vaches attendent, et le lait n'attend pas.",
    "ambiance": "emerveillement",
-   "media_ref": "wc:File:Wanner's Farm Narvon Pennsylvania milking parlour cows waiting.jpg"
+   "media_ref": "wc:File:Wanner's Farm Narvon Pennsylvania milking parlour cows waiting.jpg",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p091",
    "format": "rush",
    "texte": "Dernier jeu. Le beurre en gros prend dix-huit pour cent. Et le lait payé à l'éleveur ?",
    "ambiance": "emerveillement",
-   "media_ref": "wc:File:MILKING THE COWS (4043005709).jpg"
+   "media_ref": "wc:File:Automatic cow milking system at work in Bronów.webm",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p092",
@@ -1391,7 +1573,9 @@
      "+ 5 %"
     ],
     "secondes": 0
-   }
+   },
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p093",
@@ -1399,7 +1583,9 @@
    "texte": "Avant de répondre, ressors la poudre. Je t'avais prévenu.",
    "ambiance": "emerveillement",
    "media_ref": "wc:File:Milk powder Incolac.jpg",
-   "surtitre": "La poudre de lait"
+   "surtitre": "La poudre de lait",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p094",
@@ -1424,7 +1610,9 @@
     ],
     "source": "OFPM, rapport 2026"
    },
-   "cote": "gauche"
+   "cote": "gauche",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p095",
@@ -1439,7 +1627,9 @@
      "texte": "OFPM, rapport 2026",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p096",
@@ -1447,7 +1637,9 @@
    "texte": "Et cet été, il s'est passé un truc incroyable.",
    "ambiance": "emerveillement",
    "media_ref": "pv:172915",
-   "surtitre": "Juillet 2026"
+   "surtitre": "Juillet 2026",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p097",
@@ -1465,14 +1657,16 @@
     "revele_a": 3.0,
     "source": "Calcul d’après OFPM 2026 et Atla, juillet 2026"
    },
-   "cote": "gauche"
+   "cote": "gauche",
+   "avant_voix": 0.06,
+   "respiration": 0.06
   },
   {
    "id": "p098",
    "format": "rush",
    "texte": "et environ deux cent cinquante-trois euros de poudre.",
    "ambiance": "emerveillement",
-   "media_ref": "pi:1154356",
+   "media_ref": "wc:File:Powdered whole milk, Heino, 1940s.JPG",
    "punch": {
     "a": 0.7,
     "texte": "≈ 253 € DE POUDRE"
@@ -1483,7 +1677,9 @@
      "texte": "Calcul d’après OFPM 2026 et Atla, juillet 2026",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p099",
@@ -1506,7 +1702,9 @@
      "valeur": 253
     },
     "source": "Calcul d’après OFPM 2026 et Atla, juillet 2026"
-   }
+   },
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p100",
@@ -1523,7 +1721,9 @@
      "heros": "?"
     }
    ],
-   "pause_apres": 0.5
+   "pause_apres": 0.5,
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p101",
@@ -1541,7 +1741,9 @@
      "a": 0.1,
      "volume": 0.45
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p102",
@@ -1564,14 +1766,18 @@
      "valeur": 5.3
     },
     "source": "OFPM, rapport 2026"
-   }
+   },
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p103",
    "format": "rush",
    "texte": "Au large, c'est une vague. Quand elle arrive à la ferme, elle mouille les chevilles.",
    "ambiance": "revelation",
-   "media_ref": "pv:43637"
+   "media_ref": "pv:43637",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p104",
@@ -1588,7 +1794,9 @@
     "revele_a": 4.1,
     "source": "Réussir, 05/02/2026 (cotation Atla)"
    },
-   "cote": "gauche"
+   "cote": "gauche",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p105",
@@ -1607,7 +1815,9 @@
      "texte": "Calcul d’après FranceAgriMer, lait standard 38/32",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p106",
@@ -1615,7 +1825,9 @@
    "texte": "Le plus étrange ? Reprends les cinq litres et demi de ta plaquette.",
    "ambiance": "revelation",
    "media_ref": "pi:1587258",
-   "surtitre": "5,5 litres pour une plaquette"
+   "surtitre": "5,5 litres pour une plaquette",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p107",
@@ -1632,7 +1844,9 @@
      "heros": "? €"
     }
    ],
-   "pause_apres": 0.6
+   "pause_apres": 0.6,
+   "avant_voix": 0.06,
+   "respiration": 0.06
   },
   {
    "id": "p108",
@@ -1655,37 +1869,35 @@
      "valeur": 2.86
     },
     "source": "Calcul d’après OFPM 2026"
-   }
+   },
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p109",
-   "format": "mosaique",
+   "format": "rush",
    "texte": "Ce n'est pas une erreur : ces litres ont aussi donné un demi-kilo de poudre.",
    "ambiance": "revelation",
-   "medias": [
-    {
-     "media_ref": "wc:File:Block of butter 2020-09-28 2949.jpg",
-     "legende": "1 plaquette"
-    },
-    {
-     "media_ref": "wc:File:Milk powder cropped.jpg",
-     "legende": "+ 500 g de poudre"
-    }
-   ],
+   "media_ref": "wc:File:Block of butter 2020-09-28 2949.jpg",
+   "surtitre": "1 plaquette + 500 g de poudre",
    "couches": [
     {
      "type": "source",
      "texte": "Calcul d’après OFPM 2026 et INRAE",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p110",
    "format": "rush",
    "texte": "Donc, il s'en sort très bien ? Attends.",
    "ambiance": "revelation",
-   "media_ref": "pi:3794604"
+   "media_ref": "wc:File:Dairy Cows (20220209-FPAC-RockHillDairy021).webm",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p111",
@@ -1704,7 +1916,9 @@
      "texte": "Pleinchamp, 22/09/2026",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p112",
@@ -1723,7 +1937,9 @@
      "texte": "CNIEL, via Pleinchamp, 22/09/2026",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p113",
@@ -1748,7 +1964,9 @@
     },
     "source": "Calcul d’après CNIEL et Pleinchamp, 22/09/2026"
    },
-   "cote": "gauche"
+   "cote": "gauche",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p114",
@@ -1762,7 +1980,9 @@
      "texte": "CNIEL, via Pleinchamp, 22/09/2026",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p115",
@@ -1770,7 +1990,9 @@
    "texte": "Toi, regarde le prix au kilo, avant la marque.",
    "ambiance": "espoir",
    "media_ref": "wc:File:Delhaize crunchy muesli price and Nutri-Score.jpg",
-   "surtitre": "1 · Le prix au kilo"
+   "surtitre": "1 · Le prix au kilo",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p116",
@@ -1789,7 +2011,9 @@
      "texte": "INRAE, STLO Rennes",
      "a": 0.2
     }
-   ]
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p117",
@@ -1818,7 +2042,9 @@
     ],
     "source": "FranceAgriMer, consommation 2025"
    },
-   "cote": "gauche"
+   "cote": "gauche",
+   "avant_voix": 0.06,
+   "respiration": 0.2
   },
   {
    "id": "p118",
@@ -1841,7 +2067,8 @@
     }
    ],
    "surtitre": "Abonne-toi",
-   "respiration": 1.2
+   "respiration": 1.2,
+   "avant_voix": 0.06
   }
  ]
 }

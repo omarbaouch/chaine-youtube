@@ -1,0 +1,64 @@
+{
+ "id": "b2-treize",
+ "titre": "Beurre : l'État prend 13 centimes. Et les autres ? #shorts",
+ "accroche": "TON BEURRE : QUI PREND QUOI ?",
+ "plans": [
+  {
+   "texte": "Treize centimes. C'est la TVA sur ta plaquette de beurre.",
+   "chiffre": "13 C",
+   "chiffre_mot": "treize",
+   "medias": [
+    "wc:File:Block of butter 20200928 080207.jpg",
+    "pi:5885620"
+   ]
+  },
+  {
+   "texte": "Une plaquette à deux euros cinquante-neuf, en moyenne, en deux mille vingt-cinq.",
+   "chiffre": "2,59 €",
+   "chiffre_mot": "deux",
+   "medias": [
+    "wc:File:Fett-supermarkt.jpg",
+    "wc:File:Butter and Knive.jpg"
+   ]
+  },
+  {
+   "texte": "Le gras du lait, à lui seul : un euro cinquante-quatre.",
+   "chiffre": "1,54 €",
+   "chiffre_mot": "un",
+   "medias": [
+    "pi:518067",
+    "wc:File:Block of butter 2020-09-28 2949c.jpg"
+   ]
+  },
+  {
+   "texte": "La laiterie et le magasin, à eux deux : quatre-vingt-onze centimes.",
+   "chiffre": "0,91 €",
+   "chiffre_mot": "quatre",
+   "medias": [
+    "pi:1097524",
+    "pi:4052658"
+   ]
+  },
+  {
+   "texte": "Lequel des deux gagne du terrain ? Réponse dans l'épisode. Un indice : il prend bien plus que treize centimes.",
+   "chiffre": "?",
+   "chiffre_mot": "lequel",
+   "medias": [
+    "pv:47601",
+    "wc:File:2023 Masło w maselniczce.jpg"
+   ]
+  }
+ ],
+ "sources": [
+  "OFPM, rapport 2026 (année 2025) ; calculs Le Vrai Prix pour 250 g"
+ ],
+ "commentaire": "Tu pensais que l'État prenait combien ? 👇",
+ "voix_moteur": "qwen",
+ "carte_accroche": false,
+ "tags": [
+  "prix du beurre",
+  "pourquoi le beurre est si cher",
+  "beurre",
+  "le vrai prix"
+ ]
+}
