@@ -131,7 +131,7 @@ export const PlanEcranPartage: React.FC<{scene: Scene}> = ({scene}) => {
           <MediaReel m={m} duree={scene.duree} flou={30} lumiere={0.35} />
         </AbsoluteFill>
       ) : null}
-      {m ? <CarteMedia m={m} x={xMedia} y={110} l={840} h={660} duree={scene.duree} sens={gauche ? 1 : -1} debut={scene.debutMedia ? 0 : 0} /> : null}
+      {m ? <CarteMedia m={m} x={xMedia} y={110} l={840} h={660} duree={scene.duree} sens={gauche ? 1 : -1} debut={-14} /> : null}
       <div style={{position: 'absolute', left: xSchema, top: 110, width: 840, height: 660, borderRadius: 26, overflow: 'hidden',
         background: 'rgba(11,14,20,0.62)', backdropFilter: 'blur(20px)', border: '1px solid rgba(255,255,255,0.12)',
         opacity: p, transform: `translateY(${interpolate(p, [0, 1], [30, 0])}px)`, display: 'flex', flexDirection: 'column', padding: '30px 50px'}}>
@@ -162,7 +162,7 @@ export const PlanMosaique: React.FC<{scene: Scene}> = ({scene}) => {
       <FondVivant />
       {scene.medias.slice(0, 4).map((m, i) => {
         const [x, y, l, h] = cases[i];
-        return <CarteMedia key={i} m={m} x={x} y={y} l={l} h={h} debut={i * ecart} duree={scene.duree} sens={i % 2 ? -1 : 1} k={i} />;
+        return <CarteMedia key={i} m={m} x={x} y={y} l={l} h={h} debut={i === 0 ? -14 : i * ecart} /* 1re carte déjà là à la coupe : jamais de plan vide */ duree={scene.duree} sens={i % 2 ? -1 : 1} k={i} />;
       })}
     </AbsoluteFill>
   );

@@ -162,17 +162,10 @@
   },
   {
    "id": "p005",
-   "format": "mosaique",
+   "format": "rush",
    "texte": "Toi, tu paies à la caisse. Mais au départ, il y a une vache.",
    "ambiance": "tension",
-   "medias": [
-    {
-     "media_ref": "pi:10383557"
-    },
-    {
-     "media_ref": "pv:166483"
-    }
-   ],
+   "media_ref": "pv:166483",
    "avant_voix": 0.06,
    "respiration": 0.34
   },
@@ -826,7 +819,7 @@
    "format": "rush",
    "texte": "Sur l'année, les Français ont acheté moins de plaquettes de beurre doux.",
    "ambiance": "tension",
-   "media_ref": "wc:File:Butter in supermarket, Bonn Germany.jpg",
+   "media_ref": "wc:File:Block of butter 20200928 080213.jpg",
    "punch": {
     "a": 1.71,
     "texte": "− 5,6 %"
@@ -856,7 +849,7 @@
    "format": "ecran_partage",
    "texte": "Depuis deux mille vingt et un, le gras a pris environ soixante-dix centimes par plaquette.",
    "ambiance": "tension",
-   "media_ref": "pi:1237364",
+   "media_ref": "pi:5204352",
    "etiquette_schema": "Depuis 2021",
    "schema": {
     "type": "chiffre",
@@ -885,11 +878,11 @@
     "decimales": 2,
     "heros": "b",
     "a": {
-     "label": "Le gras du lait",
+     "label": "Hausse du gras du lait (environ)",
      "valeur": 0.7
     },
     "b": {
-     "label": "Le prix en rayon",
+     "label": "Hausse du prix en rayon (environ)",
      "valeur": 0.7
     },
     "source": "Calcul d’après WikiAgri (OFPM 2026)"
@@ -1322,7 +1315,7 @@
     "prefixe": "− ",
     "suffixe": " c",
     "comparaison": "par plaquette",
-    "revele_a": 3.36,
+    "revele_a": 2.97,
     "source": "Calcul d’après WikiAgri (OFPM 2026)"
    },
    "cote": "gauche",
