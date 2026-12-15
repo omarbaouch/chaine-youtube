@@ -48,7 +48,7 @@ X={
 "p021":mos(("camion:C8","La collecte"),("l1:V7","Le lait")),
 "p022":ep("e1:C1","La fabrication",pr(0)),
 "p023":mos(("e1:C2","Une écrémeuse"),("c1:C1","La crème")),
-"p024":rush("c2:C7",punch=punch("p024","≈ 500 À 700 G","gros bol")),
+"p024":rush("c2:C8",punch=punch("p024","≈ 500 À 700 G","gros bol")),
 "p025":ep("m6:C2","La fabrication",pr(1)),
 "p026":mos(("baratte1:C3","Baratte en inox"),("baratte1:C5","Baratte en bois")),
 "p027":rush("e2:C1"),
@@ -60,7 +60,7 @@ X={
 "p034":sc("Avec 5,5 litres de lait",cmp("",  "Ta plaquette de beurre",250,"Poudre de lait écrémé (environ)",510," g",0),m="l1:I7"),
 "p035":rush("balance2:I1",punch=punch("p035","× 2","deux")),
 "p036":mos(("b6:C4","Le beurre"),("p1:C8","La poudre")),
-"p037":rush("p1:C3"),"p038":rush("entrepot:V7"),
+"p037":rush("p1:I2"),"p038":rush("entrepot:V7"),
 "p039":rush("b8:C2",surtitre="Juillet 2025 · le sommet de l'année"),
 "p040":sc("Le beurre en gros",ch(7640,"la tonne de beurre",suffixe=" €",revele_a=0.2),m="entrepot:V5"),
 "p041":ep("b7:C5","Le beurre en gros",ch(1.91,"pour 250 g",decimales=2,suffixe=" €",revele_a=t("p041","un euro"))),
@@ -130,7 +130,7 @@ X={
 "p114":rush("f1:I8"),"p115":rush("rayon4:C4",surtitre="1 · Le prix au kilo"),
 "p116":rush("b10:I2",surtitre="2 · Le taux de gras",punch=punch("p116","82 %","quatre-vingt-deux")),
 "p117":ep("b10:I4","Le taux de gras",li("",("Beurre","82 %",True),("Allégé","60-62 %"),("Léger","39-41 %"))),
-"p118":rush("b10:I7",couches=[{**mots("63 %",1.2,"centre","63 %"),"taille":280}],surtitre="Abonne-toi",respiration=1.2),
+"p118":rush("b10:I7",couches=[{**mots("63 % DU PRIX",t("p118","le gras"),"centre","63 % DU PRIX"),"taille":190}],surtitre="Abonne-toi",respiration=1.2),
 }
 PA={"p050":0.6,"p100":0.5,"p107":0.6}
 PARTIES={}

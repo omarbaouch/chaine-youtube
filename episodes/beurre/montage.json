@@ -482,7 +482,7 @@
    "format": "rush",
    "texte": "De tes cinq litres et demi, il ne reste qu'un gros bol de crème.",
    "ambiance": "emerveillement",
-   "media_ref": "wc:File:Vegan whipped cream.jpg",
+   "media_ref": "wc:File:Thanksgiving 2020 New Orleans - Sweet potato pie with whipped cream 02.jpg",
    "punch": {
     "a": 2.51,
     "texte": "≈ 500 À 700 G"
@@ -727,7 +727,7 @@
    "format": "rush",
    "texte": "Retiens bien cette poudre. Elle n'a l'air de rien, mais elle va tout renverser.",
    "ambiance": "suspense",
-   "media_ref": "wc:File:Powdered egg and milk, United States, 1939-1945 Wellcome L0059407.jpg",
+   "media_ref": "pi:4402671",
    "avant_voix": 0.06,
    "respiration": 0.34
   },
@@ -1503,7 +1503,7 @@
      "label": "Plaquette en rayon",
      "valeur": 5.8
     },
-    "source": "FranceAgriMer, consommation 2025"
+    "source": "OFPM 2026 et FranceAgriMer, consommation 2025"
    },
    "cote": "gauche",
    "avant_voix": 0.06,
@@ -1819,7 +1819,7 @@
    "ambiance": "revelation",
    "media_ref": "pi:1809238",
    "punch": {
-    "a": 1.3,
+    "a": 1.43,
     "texte": "− 11 %"
    },
    "surtitre": "Lait : sept. 2025 → févr. 2026",
@@ -2072,12 +2072,12 @@
    "couches": [
     {
      "type": "mots",
-     "texte": "63 %",
+     "texte": "63 % DU PRIX",
      "position": "centre",
-     "a": 1.2,
+     "a": 2.66,
      "fond": true,
-     "taille": 280,
-     "heros": "63 %"
+     "taille": 190,
+     "heros": "63 % DU PRIX"
     },
     {
      "type": "source",
