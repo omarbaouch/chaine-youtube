@@ -192,6 +192,9 @@ coupe au milieu, sous-titres calés. L'ancien mode « tout d'un coup avec repris
 de mots : ne plus l'utiliser sans passer par la méthode du skill `cut-video`.
 
 ## Prochaine vidéo (mise à jour du lundi 14/12/2026)
+**15/12 : épisode beurre FABRIQUÉ, pas encore en ligne** (tâche sans accès à `bmo-studio-link`). Ne pas le refaire : déposer les fiches de
+`videos/beurre/_workspace/publication/` (LISEZMOI). Attention, « 57 % en 2021 » ci-dessous est douteux : ne pas l'utiliser.
+
 **Épisode du mardi 15/12, 18 h : « Le vrai prix du beurre »** (choisi par la tâche du lundi selon la stratégie du 11/12).
 - Pourquoi : 1er de la liste d'Omar ; Short beurre mT5YXzhaL9A = 1 021 vues et 30,7 % de Restés (2e Short de la chaîne), pas encore de vidéo longue.
   Recherches des gens : « pourquoi le beurre est si cher », « prix du beurre », flambée et records de 2024-2025, ventes au plus bas en 2025 (Réussir).

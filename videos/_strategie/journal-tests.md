@@ -622,3 +622,16 @@ Relevé du 15/12 9 h 15 Paris (Statistiques run du 15/12 8 h 15 UTC, réussi ; P
   le 22/12 (≥ 100 impressions). Témoin au 15/12 : électricité 0,93 %, baguette 0,93 %, cacao 2,05 % (sur les 7 derniers jours).
 - Correction : aucune. Aucune fiche en échec depuis le dernier relevé (péages q-dEa9luPU8 : privé, commentaire « en attente », normal, mise en ligne le
   26/01/2027). Semaine du 14 au 20/12 : 0 Short programmé à cette heure, pas de dépassement. Doublons des stats = bug d'affichage (même identifiant).
+
+## Épisode du mardi 15/12 : « Pourquoi le beurre est si cher ? » (à mesurer par le suivi quotidien)
+**Statut : fabriqué et contrôlé, PAS mis en ligne par la tâche** (accès refusé à `bmo-studio-link` et `le-vrai-prix-medias`). Fiches prêtes dans
+`videos/beurre/_workspace/publication/` (voir LISEZMOI). Tant que la vidéo n'est pas en ligne, T10 n'a pas démarré.
+- Vidéo : 8 min 09, 1re en voix n°2 (Qwen, vitesse 0,93). Ouverture : « 63 % » dit et affiché dès la 1re image. Réponse à 6:48 (84 %).
+- **T10 miniature** : vraie plaquette + « 63% » seul (`miniature_secours.jpg`, à remplacer par celle d'Omar). Mesure : clic à 7 j (≥ 100 impressions),
+  à compter du jour réel de mise en ligne. Ne pas la faire tourner avec d'autres miniatures avant ce relevé.
+- Bandes-annonces prévues à 18 h : mercredi 16/12 `b1-litres` (5,5 L), vendredi 18/12 `b2-treize` (13 c), dimanche 20/12 `b3-divise` (÷ 2).
+  Ouverture chiffre choc (règle n°23) : comparer les Restés au témoin 23,8 %.
+- À vérifier un jour : le 63 % (OFPM 2026, graphique 19) vient de la recherche du lot 2, la page n'a pas pu être rouverte le 15/12.
+  « 57 % en 2021 » ne cadre pas avec WikiAgri (≈ 50 %) : ne plus l'utiliser.
+- Technique : `"voix": {"vitesse": 0.93}`, texte sur pastille (`fond`), devinettes agrandies, plus de plan vide au début des mosaïques ni de bande
+  noire au bord des photos. Commons limite le débit : ≤ 25 médias Commons par vidéo (ici 48 : préparation du 1er rendu en 2 h).

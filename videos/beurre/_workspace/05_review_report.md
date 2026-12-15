@@ -64,3 +64,9 @@ Aucune émotion au-delà de 90 s. La fin donne un pouvoir au spectateur. **Écar
 ## Avant mise en ligne
 - Remplacer `[CREDITS]` par les crédits du rendu final.
 - Recaler les chapitres si la durée change.
+
+## Suite donnée (rendu final `beurre-final-rapide-41`, contrôlé plan par plan)
+- Les 3 ROUGE sont corrigés (p118 redite : « dans le prix de ton beurre » ; chapitre 02:35 ; vraie crème). ORANGE 1 à 4 appliqués ; le 5 en partie
+  (p037 sans étiquette ; p093 et p098 gardent une boîte de lait en poudre entier).
+- Son -14,0 LUFS, crête -1,5 dBTP ; aucun écran noir ; « 63 % » visible dès l'image 0 ; 488,7 s.
+- Restent, jugés acceptables : étiquette de prix au kilo sur des céréales (p115), tableau de beurre pour « en gros » (p085).
