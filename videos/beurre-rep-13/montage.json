@@ -1,0 +1,53 @@
+{
+ "titre": "videos/beurre-rep-13",
+ "scenes": [
+  {
+   "id": "m1",
+   "texte": "m1",
+   "recherche": [
+    "Molkerei",
+    "Käserei innen"
+   ]
+  },
+  {
+   "id": "m2",
+   "texte": "m2",
+   "recherche": [
+    "milk pasteurizer",
+    "pasteurization milk plant"
+   ]
+  },
+  {
+   "id": "m3",
+   "texte": "m3",
+   "recherche": [
+    "dairy plant interior",
+    "milk processing plant"
+   ]
+  },
+  {
+   "id": "m4",
+   "texte": "m4",
+   "recherche": [
+    "cheese factory",
+    "cheese making vat"
+   ]
+  },
+  {
+   "id": "m5",
+   "texte": "m5",
+   "recherche": [
+    "milk powder factory",
+    "skimmed milk powder bags"
+   ]
+  },
+  {
+   "id": "m6",
+   "texte": "m6",
+   "recherche": [
+    "cooperative laitière usine",
+    "usine laitière"
+   ]
+  }
+ ]
+}

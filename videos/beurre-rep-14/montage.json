@@ -1,0 +1,59 @@
+{
+ "titre": "videos/beurre-rep-14",
+ "scenes": [
+  {
+   "id": "w1",
+   "texte": "w1",
+   "recherche": [
+    "milking",
+    "cow milking parlour"
+   ],
+   "videos_seulement": true
+  },
+  {
+   "id": "w2",
+   "texte": "w2",
+   "recherche": [
+    "butter making",
+    "churning butter"
+   ],
+   "videos_seulement": true
+  },
+  {
+   "id": "w3",
+   "texte": "w3",
+   "recherche": [
+    "dairy factory",
+    "milk bottling"
+   ],
+   "videos_seulement": true
+  },
+  {
+   "id": "w4",
+   "texte": "w4",
+   "recherche": [
+    "cow farm",
+    "dairy cows barn"
+   ],
+   "videos_seulement": true
+  },
+  {
+   "id": "w5",
+   "texte": "w5",
+   "recherche": [
+    "supermarket",
+    "grocery store"
+   ],
+   "videos_seulement": true
+  },
+  {
+   "id": "w6",
+   "texte": "w6",
+   "recherche": [
+    "butter",
+    "baking butter"
+   ],
+   "videos_seulement": true
+  }
+ ]
+}

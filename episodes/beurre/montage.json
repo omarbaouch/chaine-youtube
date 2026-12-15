@@ -1,719 +1,1847 @@
 {
  "titre": "Pourquoi le beurre est si cher ?",
+ "format": {
+  "largeur": 1920,
+  "hauteur": 1080,
+  "fps": 30
+ },
+ "transition_defaut": "coupe",
+ "duree_transition": 8,
  "voix": {
   "moteur": "qwen"
+ },
+ "musique": {
+  "fichier": "../../public/sfx/musique-enquete.wav",
+  "volume": 0.2
+ },
+ "etalonnage": {
+  "contraste": 1.06,
+  "saturation": 1.08,
+  "luminosite": 1
+ },
+ "grain": true,
+ "sous_titres": {
+  "actifs": true,
+  "mots_par_ligne": 4
+ },
+ "respiration": 0.15,
+ "musiques": {
+  "suspense": "public/musique/suspense.mp3",
+  "tension": "public/musique/tension.mp3",
+  "colere": "public/musique/colere.mp3",
+  "emerveillement": "public/musique/emerveillement.mp3",
+  "humour": "public/musique/humour.mp3",
+  "revelation": "public/musique/revelation.mp3",
+  "espoir": "public/musique/espoir.mp3"
+ },
+ "musiques_titres": {
+  "suspense": [
+   "Hitman",
+   "Hidden Agenda",
+   "Investigations"
+  ],
+  "tension": [
+   "Lightless Dawn",
+   "Long Note Four",
+   "Dark Times"
+  ],
+  "colere": [
+   "Volatile Reaction",
+   "The Escalation",
+   "Crusade - Heavy Industry"
+  ],
+  "emerveillement": [
+   "Ascending the Vale",
+   "Heroic Age",
+   "Inspired"
+  ],
+  "humour": [
+   "Monkeys Spinning Monkeys",
+   "Fluffing a Duck",
+   "Sneaky Snitch"
+  ],
+  "revelation": [
+   "Five Armies",
+   "Volatile Reaction",
+   "Heroic Age"
+  ],
+  "espoir": [
+   "Lasting Hope",
+   "Wholesome",
+   "Carefree"
+  ]
  },
  "scenes": [
   {
    "id": "p001",
    "format": "rush",
    "texte": "Soixante-trois pour cent. C'est la part du gras dans le prix de ton beurre,",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pi:3411126",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "63 %",
+     "position": "centre",
+     "a": 0,
+     "heros": "63 %"
+    },
+    {
+     "type": "source",
+     "texte": "OFPM, rapport 2026",
+     "a": 0.2
+    }
+   ],
+   "sons": [
+    {
+     "nom": "impact",
+     "a": 0.03,
+     "volume": 0.45
+    }
+   ],
+   "zoom": "avant"
   },
   {
    "id": "p002",
    "format": "rush",
    "texte": "le gras du lait, hors taxes, en deux mille vingt-cinq.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pv:93317",
+   "surtitre": "Hors taxes · année 2025",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "OFPM, rapport 2026",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p003",
    "format": "rush",
    "texte": "Et entre juillet deux mille vingt-cinq et février deux mille vingt-six,",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "wc:File:Butter at the Borough Market.jpg",
+   "surtitre": "Juillet 2025 → février 2026",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Réussir, 05/02/2026 (cotation Atla)",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p004",
    "format": "rush",
    "texte": "le prix du beurre en gros a été divisé par deux.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "wc:File:Butter and Knive.jpg",
+   "punch": {
+    "a": 2.1,
+    "texte": "÷ 2"
+   },
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Réussir, 05/02/2026 (cotation Atla)",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p005",
-   "format": "rush",
+   "format": "mosaique",
    "texte": "Toi, tu paies à la caisse. Mais au départ, il y a une vache.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "medias": [
+    {
+     "media_ref": "pv:159164"
+    },
+    {
+     "media_ref": "pv:166483"
+    }
+   ]
   },
   {
    "id": "p006",
    "format": "rush",
    "texte": "Alors, quand le beurre s'envole, est-ce que l'argent arrive chez celui qui trait la vache ?",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pi:3455395",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "QUI TOUCHE L'ARGENT ?",
+     "position": "haut",
+     "a": 1.4,
+     "heros": "L'ARGENT"
+    }
+   ]
   },
   {
    "id": "p007",
    "format": "rush",
    "texte": "Attention : la réponse facile est fausse. Et la vraie paraît presque absurde.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pv:8367"
   },
   {
    "id": "p008",
    "format": "rush",
    "texte": "Mets-toi devant le rayon frais, la main sur une plaquette de deux cent cinquante grammes.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "wc:File:Fett-supermarkt.jpg",
+   "surtitre": "Une plaquette de 250 g"
   },
   {
    "id": "p009",
    "format": "rush",
    "texte": "En deux mille vingt-cinq, elle coûtait en moyenne deux euros cinquante-neuf.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "wc:File:Block of butter 20200928 080207.jpg",
+   "punch": {
+    "a": 3.3,
+    "texte": "2,59 €"
+   },
+   "couches": [
+    {
+     "type": "source",
+     "texte": "OFPM, rapport 2026",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p010",
-   "format": "rush",
+   "format": "ecran_partage",
    "texte": "Là-dedans, le gras du lait pèse à lui seul un euro cinquante-quatre.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "wc:File:Block of butter 2020-09-28 2949c.jpg",
+   "etiquette_schema": "Ta plaquette à 2,59 €",
+   "schema": {
+    "type": "decomposition",
+    "titre": "",
+    "total": 2.59,
+    "unite": " €",
+    "decimales": 2,
+    "parts": [
+     {
+      "label": "Gras du lait",
+      "valeur": 1.54,
+      "heros": true
+     },
+     {
+      "label": "Tout le reste",
+      "valeur": 1.05
+     }
+    ],
+    "source": "Calcul d’après OFPM 2026"
+   },
+   "cote": "gauche"
   },
   {
    "id": "p011",
    "format": "rush",
    "texte": "Plus de la moitié de ton argent, pour une matière que tu ne vois même pas.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pi:518067"
   },
   {
    "id": "p012",
    "format": "rush",
    "texte": "Tu te dis : cette somme, c'est ce que gagne l'éleveur.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pi:657332",
+   "surtitre": "L'éleveur gagne tout ça ?"
   },
   {
    "id": "p013",
    "format": "rush",
    "texte": "C'est le piège. Lui, il ne vend pas du gras. Il vend du lait entier.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pv:113330",
+   "surtitre": "Il vend du lait entier"
   },
   {
    "id": "p014",
-   "format": "rush",
+   "format": "mosaique",
    "texte": "Et ça change tout, pour les neuf foyers sur dix qui achètent du beurre.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "medias": [
+    {
+     "media_ref": "pi:7584644"
+    },
+    {
+     "media_ref": "wc:File:Burghausen-Burgblick vom Hotel Burgblick 38.jpg"
+    }
+   ],
+   "couches": [
+    {
+     "type": "source",
+     "texte": "FranceAgriMer, consommation 2025",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p015",
    "format": "rush",
    "texte": "Pour comprendre le piège, un petit jeu.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "wc:File:2023 Maselniczka.jpg"
   },
   {
    "id": "p016",
    "format": "rush",
    "texte": "Combien de litres de lait faut-il, à ton avis, pour fabriquer une seule plaquette ?",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pi:1223800",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "COMBIEN DE LITRES ?",
+     "position": "haut",
+     "a": 0.3,
+     "heros": "LITRES"
+    }
+   ]
   },
   {
    "id": "p017",
-   "format": "rush",
+   "format": "schema",
    "texte": "Un litre ? Trois litres ? Ou plus de cinq ?",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "etiquette_schema": "À toi de jouer",
+   "schema": {
+    "type": "devine",
+    "question": "Combien de lait pour une plaquette ?",
+    "choix": [
+     "1 litre",
+     "3 litres",
+     "Plus de 5"
+    ],
+    "secondes": 0
+   }
   },
   {
    "id": "p018",
    "format": "rush",
    "texte": "Choisis vite. Parce que tout le reste de l'enquête tient dans ces bouteilles.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pi:3231772"
   },
   {
    "id": "p019",
-   "format": "rush",
+   "format": "ecran_partage",
    "texte": "Plus de cinq. Cinq litres et demi, environ. Pour une seule petite plaquette.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "pi:7382115",
+   "etiquette_schema": "Le lait d'une plaquette",
+   "schema": {
+    "type": "chiffre",
+    "valeur": 5.5,
+    "legende": "pour 250 g de beurre",
+    "decimales": 1,
+    "suffixe": " litres",
+    "prefixe": "≈ ",
+    "revele_a": 0.1,
+    "source": "Calcul d’après OFPM 2026 et INRAE"
+   },
+   "cote": "gauche"
   },
   {
    "id": "p020",
    "format": "rush",
    "texte": "Où est passé tout le reste ? Suis le lait.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "pi:3455394",
+   "surtitre": "Dans la salle de traite"
   },
   {
    "id": "p021",
-   "format": "rush",
+   "format": "mosaique",
    "texte": "Quand il arrive de la ferme, le gras est partout dedans, en gouttes minuscules.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "medias": [
+    {
+     "media_ref": "wc:File:Müller milk tanker in Longnor - geograph.org.uk - 7919111.jpg",
+     "legende": "La collecte"
+    },
+    {
+     "media_ref": "pv:98044",
+     "legende": "Le lait"
+    }
+   ],
+   "couches": [
+    {
+     "type": "source",
+     "texte": "INRAE, STLO Rennes",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p022",
-   "format": "rush",
+   "format": "ecran_partage",
    "texte": "Première étape : on le fait tourner à toute vitesse, dans une centrifugeuse.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "wc:File:Milk separator.JPG",
+   "etiquette_schema": "La fabrication",
+   "schema": {
+    "type": "processus",
+    "titre": "Du lait au beurre",
+    "etapes": [
+     "Centrifuger",
+     "Pasteuriser",
+     "Baratter"
+    ],
+    "actif": 0
+   },
+   "cote": "gauche",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "INRAE, STLO Rennes",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p023",
-   "format": "rush",
+   "format": "mosaique",
    "texte": "D'un côté sort la crème. De l'autre, le lait écrémé.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "medias": [
+    {
+     "media_ref": "wc:File:Milk Separator 001.JPG",
+     "legende": "Une écrémeuse"
+    },
+    {
+     "media_ref": "wc:File:Cream Drop.jpg",
+     "legende": "La crème"
+    }
+   ],
+   "couches": [
+    {
+     "type": "source",
+     "texte": "INRAE, STLO Rennes",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p024",
    "format": "rush",
    "texte": "De tes cinq litres et demi, il ne reste qu'un gros bol de crème.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "wc:File:Vegan whipped cream.jpg",
+   "punch": {
+    "a": 3.1,
+    "texte": "≈ 500 À 700 G"
+   },
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Calcul d’après INRAE, STLO Rennes",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p025",
-   "format": "rush",
+   "format": "ecran_partage",
    "texte": "On la pasteurise. Puis on y met des ferments lactiques, un peu comme pour un yaourt.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "pi:5055929",
+   "etiquette_schema": "La fabrication",
+   "schema": {
+    "type": "processus",
+    "titre": "Du lait au beurre",
+    "etapes": [
+     "Centrifuger",
+     "Pasteuriser",
+     "Baratter"
+    ],
+    "actif": 1
+   },
+   "cote": "gauche",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "INRAE, STLO Rennes",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p026",
-   "format": "rush",
+   "format": "mosaique",
    "texte": "Ensuite vient la baratte. Elle secoue, elle retourne, elle insiste.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "medias": [
+    {
+     "media_ref": "wc:File:Butter-churn hg.jpg",
+     "legende": "Baratte en inox"
+    },
+    {
+     "media_ref": "wc:File:Wooden butter churn from Lanhydrock.jpg",
+     "legende": "Baratte en bois"
+    }
+   ],
+   "couches": [
+    {
+     "type": "source",
+     "texte": "INRAE, STLO Rennes",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p027",
    "format": "rush",
    "texte": "Et là, sous tes yeux, la crème change de vie.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "wc:File:Churning butter.jpg"
   },
   {
    "id": "p028",
-   "format": "rush",
+   "format": "ecran_partage",
    "texte": "Les gouttes de gras se collent entre elles, et un liquide s'échappe : le babeurre.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "pi:7317384",
+   "etiquette_schema": "Dans la baratte",
+   "schema": {
+    "type": "liste",
+    "titre": "",
+    "elements": [
+     {
+      "texte": "Le gras",
+      "valeur": "→ beurre",
+      "heros": true
+     },
+     {
+      "texte": "Le liquide",
+      "valeur": "→ babeurre"
+     }
+    ],
+    "source": "INRAE, STLO Rennes"
+   },
+   "cote": "gauche"
   },
   {
    "id": "p029",
    "format": "rush",
    "texte": "Ce qui reste est jaune, ferme, brillant. C'est du beurre.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "pi:7317387"
   },
   {
    "id": "p030",
-   "format": "rush",
+   "format": "ecran_partage",
    "texte": "Quatre-vingt-deux pour cent de gras, un peu d'eau, et presque rien d'autre.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "wc:File:Butter curls.jpg",
+   "etiquette_schema": "Ce qu'il y a dedans",
+   "schema": {
+    "type": "chiffre",
+    "valeur": 82,
+    "legende": "de matière grasse",
+    "suffixe": " %",
+    "comparaison": "+ environ 16 % d'eau",
+    "revele_a": 0.1,
+    "source": "INRAE, STLO Rennes"
+   },
+   "cote": "droite"
   },
   {
    "id": "p031",
    "format": "rush",
    "texte": "C'est beau. Sauf qu'on a oublié quelque chose dans la cuve d'à côté.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pv:2361"
   },
   {
    "id": "p032",
    "format": "rush",
    "texte": "Le lait écrémé. Presque tout le liquide du départ, et on n'y pense jamais.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pv:129723",
+   "surtitre": "Le lait écrémé"
   },
   {
    "id": "p033",
    "format": "rush",
    "texte": "Il ne disparaît pas. On le sèche, et il devient de la poudre.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "wc:File:Milk powder.jpg",
+   "surtitre": "Lait en poudre",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "OFPM, rapport 2026",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p034",
-   "format": "rush",
+   "format": "schema",
    "texte": "Avec ta plaquette, tu fabriques donc aussi un demi-kilo de poudre de lait.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "etiquette_schema": "Avec 5,5 litres de lait",
+   "schema": {
+    "type": "comparaison",
+    "titre": "",
+    "unite": " g",
+    "decimales": 0,
+    "heros": "b",
+    "a": {
+     "label": "Ta plaquette de beurre",
+     "valeur": 250
+    },
+    "b": {
+     "label": "Poudre de lait écrémé (environ)",
+     "valeur": 510
+    },
+    "source": "Calcul d’après OFPM 2026 et INRAE"
+   }
   },
   {
    "id": "p035",
    "format": "rush",
    "texte": "Deux fois le poids de ton beurre. Tu le savais, toi ?",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "wc:File:Scale and Weights.JPG",
+   "punch": {
+    "a": 0.1,
+    "texte": "× 2"
+   },
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Calcul d’après OFPM 2026 et INRAE",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p036",
-   "format": "rush",
+   "format": "mosaique",
    "texte": "Voilà le secret de l'affaire : une traite, deux produits, deux prix.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "medias": [
+    {
+     "media_ref": "wc:File:Block of butter 20200928 080201.jpg",
+     "legende": "Le beurre"
+    },
+    {
+     "media_ref": "pi:4402671",
+     "legende": "La poudre"
+    }
+   ],
+   "couches": [
+    {
+     "type": "source",
+     "texte": "OFPM, rapport 2026",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p037",
    "format": "rush",
    "texte": "Retiens bien cette poudre. Elle n'a l'air de rien, mais elle va tout renverser.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "wc:File:Powdered egg and milk, United States, 1939-1945 Wellcome L0059407.jpg"
   },
   {
    "id": "p038",
    "format": "rush",
    "texte": "Et pendant que tu la surveilles, le prix du beurre, lui, s'emballe.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pv:197209"
   },
   {
    "id": "p039",
    "format": "rush",
    "texte": "Juillet deux mille vingt-cinq. Le beurre en gros touche son sommet de l'année.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "wc:File:Butter - Israel.JPG",
+   "surtitre": "Juillet 2025 · le sommet de l'année",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Réussir, 05/02/2026 (cotation Atla)",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p040",
-   "format": "rush",
+   "format": "schema",
    "texte": "Sept mille six cent quarante euros la tonne. Une tonne, ça ne te parle pas ?",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pv:208160",
+   "etiquette_schema": "Le beurre en gros",
+   "schema": {
+    "type": "chiffre",
+    "valeur": 7640,
+    "legende": "la tonne de beurre",
+    "suffixe": " €",
+    "revele_a": 0.2,
+    "source": "Réussir, 05/02/2026 (cotation Atla)"
+   }
   },
   {
    "id": "p041",
-   "format": "rush",
+   "format": "ecran_partage",
    "texte": "Alors ramène-la au poids de ta plaquette : un euro quatre-vingt-onze.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "wc:File:2019-11-28 14 27 10 A stick of butter laid out for Thanksgiving Dinner in the Parkway Village section of Ewing Township, Mercer County, New Jersey.jpg",
+   "etiquette_schema": "Le beurre en gros",
+   "schema": {
+    "type": "chiffre",
+    "valeur": 1.91,
+    "legende": "pour 250 g",
+    "decimales": 2,
+    "suffixe": " €",
+    "revele_a": 2.9,
+    "source": "Calcul d’après Réussir, 05/02/2026 (cotation Atla)"
+   },
+   "cote": "gauche"
   },
   {
    "id": "p042",
    "format": "rush",
    "texte": "Pour un morceau de beurre nu. Sans marque, sans magasin, sans taxe.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "wc:File:2023 Masło w maselniczce.jpg",
+   "surtitre": "Sans marque · sans magasin · sans taxe"
   },
   {
    "id": "p043",
    "format": "rush",
    "texte": "Et toi, pendant ce temps, tu pousses ton chariot.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pv:47601"
   },
   {
    "id": "p044",
    "format": "rush",
    "texte": "Sur l'année, les Français ont acheté moins de plaquettes de beurre doux.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pi:4052658",
+   "punch": {
+    "a": 2.5,
+    "texte": "− 5,6 %"
+   },
+   "surtitre": "Beurre doux, volumes 2025",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "FranceAgriMer, consommation 2025",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p045",
-   "format": "rush",
+   "format": "mosaique",
    "texte": "Est-ce que c'est à cause du prix ? Le chiffre ne le dit pas.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "medias": [
+    {
+     "media_ref": "wc:File:Coca Cola regular bottle price and Nutri-Score.jpg"
+    },
+    {
+     "media_ref": "wc:File:Shopping cart in supermarket - Tokyo area Japan - Nov 24 2018.jpeg"
+    }
+   ]
   },
   {
    "id": "p046",
-   "format": "rush",
+   "format": "ecran_partage",
    "texte": "Depuis deux mille vingt et un, le gras a pris environ soixante-dix centimes par plaquette.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "wc:File:Thanksgiving 2020 New Orleans - Sweet potato pie with whipped cream 02.jpg",
+   "etiquette_schema": "Depuis 2021",
+   "schema": {
+    "type": "chiffre",
+    "valeur": 70,
+    "legende": "le gras, par plaquette",
+    "prefixe": "+ ",
+    "suffixe": " c",
+    "revele_a": 3.6,
+    "source": "Calcul d’après WikiAgri (OFPM 2026)"
+   },
+   "cote": "gauche"
   },
   {
    "id": "p047",
-   "format": "rush",
+   "format": "schema",
    "texte": "Et ton beurre, au rayon ? À peu près soixante-dix centimes aussi.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "etiquette_schema": "Depuis 2021, par plaquette",
+   "schema": {
+    "type": "comparaison",
+    "titre": "",
+    "unite": " €",
+    "decimales": 2,
+    "heros": "b",
+    "a": {
+     "label": "Le gras du lait",
+     "valeur": 0.7
+    },
+    "b": {
+     "label": "Le prix en rayon",
+     "valeur": 0.7
+    },
+    "source": "Calcul d’après WikiAgri (OFPM 2026)"
+   }
   },
   {
    "id": "p048",
    "format": "rush",
    "texte": "Ce que tu as vu grimper sur ton ticket, c'était donc surtout du gras.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pv:72930"
   },
   {
    "id": "p049",
    "format": "rush",
    "texte": "Et puis, l'ascenseur redescend. Très vite.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pi:5979722"
   },
   {
    "id": "p050",
    "format": "rush",
    "texte": "Début février deux mille vingt-six, le même morceau de beurre nu ne vaut plus que…",
    "ambiance": "suspense",
+   "media_ref": "wc:File:Block of butter 20200928 080156.jpg",
+   "surtitre": "Début février 2026",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "?",
+     "position": "centre",
+     "a": 2.2,
+     "heros": "?"
+    },
+    {
+     "type": "source",
+     "texte": "Réussir, 05/02/2026 (cotation Atla)",
+     "a": 0.2
+    }
+   ],
    "pause_apres": 0.6
   },
   {
    "id": "p051",
-   "format": "rush",
+   "format": "ecran_partage",
    "texte": "quatre-vingt-quinze centimes. En gros, il n'avait pas été aussi bas depuis cinq ans.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pi:400247",
+   "etiquette_schema": "Le beurre en gros",
+   "schema": {
+    "type": "chiffre",
+    "valeur": 0.95,
+    "legende": "pour 250 g · février 2026",
+    "decimales": 2,
+    "suffixe": " €",
+    "comparaison": "Contre 1,91 € en juillet 2025",
+    "revele_a": 0.1,
+    "source": "Calcul d’après Réussir, 05/02/2026 (cotation Atla)"
+   },
+   "cote": "gauche"
   },
   {
    "id": "p052",
    "format": "rush",
    "texte": "Que s'est-il passé ? Dans la revue Réussir, on relève trois éléments.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pi:595478",
+   "surtitre": "3 éléments relevés par Réussir",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Réussir, 05/02/2026 (cotation Atla)",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p053",
-   "format": "rush",
+   "format": "mosaique",
    "texte": "Un : l'Europe a collecté plus de lait. Deux : elle a fabriqué plus de beurre.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "medias": [
+    {
+     "media_ref": "wc:File:First Milk, Girvan - geograph.org.uk - 5829888.jpg",
+     "legende": "1 · Plus de lait"
+    },
+    {
+     "media_ref": "pi:2895522",
+     "legende": "2 · Plus de beurre"
+    }
+   ],
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Réussir, 05/02/2026 (cotation Atla)",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p054",
    "format": "rush",
    "texte": "Et trois : les États-Unis ont exporté beaucoup plus de beurre, à bas prix.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pv:32052",
+   "surtitre": "3 · Le beurre américain",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Réussir, 05/02/2026 (cotation Atla)",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p055",
    "format": "rush",
    "texte": "Tu te rends compte ? Du beurre américain peut peser jusque sur le marché européen.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pv:93181"
   },
   {
    "id": "p056",
    "format": "rush",
    "texte": "Depuis, ça a un peu remonté. Mais on restait loin du sommet, cet été.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pv:180690",
+   "surtitre": "Août 2026 : ≈ 4 200 € la tonne",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Pleinchamp, conjoncture août 2026",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p057",
    "format": "rush",
    "texte": "Seulement, entre ce morceau nu et ton panier, il y a du monde à payer.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "wc:File:EMPLOYEE OF THE DONALD DANNHEIM FAMILY WHO OPERATE A DAIRY AND ICE CREAM STORE. BOTTLING MILK IS THE MAJOR PART OF... - NARA - 558353.jpg"
   },
   {
    "id": "p058",
-   "format": "rush",
+   "format": "ecran_partage",
    "texte": "On reprend ta plaquette à deux euros cinquante-neuf. Qui d'autre met la main dessus ?",
-   "ambiance": "humour"
+   "ambiance": "humour",
+   "media_ref": "wc:File:Butter block.JPG",
+   "etiquette_schema": "Ta plaquette à 2,59 €",
+   "schema": {
+    "type": "decomposition",
+    "titre": "",
+    "total": 2.59,
+    "unite": " €",
+    "decimales": 2,
+    "parts": [
+     {
+      "label": "Gras du lait",
+      "valeur": 1.54
+     },
+     {
+      "label": "Qui d'autre ?",
+      "valeur": 1.05,
+      "heros": true
+     }
+    ],
+    "source": "OFPM, rapport 2026"
+   },
+   "cote": "gauche"
   },
   {
    "id": "p059",
    "format": "rush",
    "texte": "Premier suspect : l'État. À ton avis, il prend combien ?",
-   "ambiance": "humour"
+   "ambiance": "humour",
+   "media_ref": "wc:File:Paris - Ministère de l'Économie et des Finances & Pont de Bercy (23219016895).jpg",
+   "surtitre": "Suspect n° 1 : l'État"
   },
   {
    "id": "p060",
-   "format": "rush",
+   "format": "schema",
    "texte": "Treize centimes ? Cinquante centimes ? Ou carrément un euro ?",
-   "ambiance": "humour"
+   "ambiance": "humour",
+   "etiquette_schema": "À toi de jouer",
+   "schema": {
+    "type": "devine",
+    "question": "Combien prend l'État ?",
+    "choix": [
+     "13 c",
+     "50 c",
+     "1 €"
+    ],
+    "secondes": 0
+   }
   },
   {
    "id": "p061",
    "format": "rush",
    "texte": "Allez, avoue. Tu as choisi la réponse qui énerve.",
-   "ambiance": "humour"
+   "ambiance": "humour",
+   "media_ref": "pi:10606846"
   },
   {
    "id": "p062",
-   "format": "rush",
+   "format": "ecran_partage",
    "texte": "C'est treize centimes de TVA. Le beurre est taxé à cinq et demi pour cent.",
-   "ambiance": "humour"
+   "ambiance": "humour",
+   "media_ref": "pi:5885620",
+   "etiquette_schema": "La part de l'État",
+   "schema": {
+    "type": "chiffre",
+    "valeur": 13,
+    "legende": "de TVA par plaquette",
+    "suffixe": " c",
+    "comparaison": "TVA à 5,5 %",
+    "revele_a": 0.4,
+    "source": "Calcul d’après OFPM 2026"
+   },
+   "cote": "gauche"
   },
   {
    "id": "p063",
    "format": "rush",
    "texte": "Pour une fois, l'État repart avec les miettes. Et même pas beurrées.",
-   "ambiance": "humour"
+   "ambiance": "humour",
+   "media_ref": "pv:14239"
   },
   {
    "id": "p064",
-   "format": "rush",
+   "format": "mosaique",
    "texte": "Deuxième suspect : le magasin. Troisième suspect : la laiterie.",
-   "ambiance": "humour"
+   "ambiance": "humour",
+   "medias": [
+    {
+     "media_ref": "pi:507295",
+     "legende": "Suspect n° 2 : le magasin"
+    },
+    {
+     "media_ref": "pi:218148",
+     "legende": "N° 3 : la laiterie"
+    }
+   ]
   },
   {
    "id": "p065",
-   "format": "rush",
+   "format": "ecran_partage",
    "texte": "À eux deux, ils se partagent environ quatre-vingt-onze centimes.",
-   "ambiance": "humour"
+   "ambiance": "humour",
+   "media_ref": "pi:2440324",
+   "etiquette_schema": "Ce qu'ils se partagent",
+   "schema": {
+    "type": "chiffre",
+    "valeur": 0.91,
+    "legende": "laiterie + magasin",
+    "decimales": 2,
+    "suffixe": " €",
+    "revele_a": 2.5,
+    "source": "Calcul d’après OFPM 2026"
+   },
+   "cote": "gauche"
   },
   {
    "id": "p066",
-   "format": "rush",
+   "format": "mosaique",
    "texte": "Avec ça, il faut payer l'usine, le froid, les camions, les salaires.",
-   "ambiance": "humour"
+   "ambiance": "humour",
+   "medias": [
+    {
+     "media_ref": "wc:File:Cheese Vat (Face Rock Creamery) 01.jpg",
+     "legende": "L'usine"
+    },
+    {
+     "media_ref": "wc:File:Meny supermarket Tønsberg Norway melk melkeprodukter Tine Q Styrk lettmelk i kjøleskap med glassdør glass door refrigerator chiller showcase 2017-09-20 02.jpg",
+     "legende": "Le froid"
+    },
+    {
+     "media_ref": "pi:1388933",
+     "legende": "Les camions"
+    }
+   ]
   },
   {
    "id": "p067",
    "format": "rush",
    "texte": "Reste à savoir lequel des deux prend le plus gros morceau.",
-   "ambiance": "humour"
+   "ambiance": "humour",
+   "media_ref": "pi:7584643",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "QUI PREND LE PLUS ?",
+     "position": "haut",
+     "a": 0.6,
+     "heros": "LE PLUS"
+    }
+   ]
   },
   {
    "id": "p068",
    "format": "rush",
    "texte": "Je parie que tu montres déjà le magasin du doigt.",
-   "ambiance": "humour"
+   "ambiance": "humour",
+   "media_ref": "pv:47600"
   },
   {
    "id": "p069",
    "format": "rush",
    "texte": "Pour deux mille vingt-cinq, je n'ai pas trouvé le détail. Autant te le dire.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "pi:2110452",
+   "surtitre": "Partage 2025 : non trouvé"
   },
   {
    "id": "p070",
    "format": "rush",
    "texte": "Mais pour deux mille vingt-trois, on l'a. Et ce n'est pas celui que tu crois.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "pv:215751",
+   "surtitre": "Dernier partage trouvé : 2023"
   },
   {
    "id": "p071",
-   "format": "rush",
+   "format": "schema",
    "texte": "En marge brute, la laiterie gardait soixante-neuf centimes. Le magasin, trente-six.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "etiquette_schema": "Marge brute par plaquette, 2023",
+   "schema": {
+    "type": "comparaison",
+    "titre": "",
+    "unite": " €",
+    "decimales": 2,
+    "heros": "a",
+    "a": {
+     "label": "La laiterie",
+     "valeur": 0.69
+    },
+    "b": {
+     "label": "Le magasin",
+     "valeur": 0.36
+    },
+    "source": "Calcul d’après OFPM 2024 (année 2023)"
+   }
   },
   {
    "id": "p072",
    "format": "rush",
    "texte": "Presque le double pour celle qui fabrique. Affaire classée ? Non.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "pi:8253284"
   },
   {
    "id": "p073",
    "format": "rush",
    "texte": "Parce qu'il faut regarder dans quel sens ça bouge.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "pi:2759820"
   },
   {
    "id": "p074",
-   "format": "rush",
+   "format": "ecran_partage",
    "texte": "Depuis deux mille vingt et un, la marge brute des laiteries a perdu environ quinze centimes.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "pi:2809780",
+   "etiquette_schema": "Marge brute depuis 2021",
+   "schema": {
+    "type": "chiffre",
+    "valeur": 15,
+    "legende": "les laiteries",
+    "prefixe": "− ",
+    "suffixe": " c",
+    "comparaison": "par plaquette",
+    "revele_a": 4.5,
+    "source": "Calcul d’après WikiAgri (OFPM 2026)"
+   },
+   "cote": "gauche"
   },
   {
    "id": "p075",
    "format": "rush",
    "texte": "Celle des magasins a gagné environ douze centimes.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "pi:715391",
+   "punch": {
+    "a": 1.8,
+    "texte": "+ 12 CENTIMES"
+   },
+   "surtitre": "Magasins : marge brute depuis 2021",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Calcul d’après WikiAgri (OFPM 2026)",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p076",
-   "format": "rush",
+   "format": "schema",
    "texte": "Pendant que ton beurre flambait, les unes ont lâché du terrain, les autres en ont pris.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "etiquette_schema": "Marge brute depuis 2021, par plaquette",
+   "schema": {
+    "type": "liste",
+    "titre": "",
+    "elements": [
+     {
+      "texte": "Laiteries",
+      "valeur": "− 15 c"
+     },
+     {
+      "texte": "Magasins",
+      "valeur": "+ 12 c",
+      "heros": true
+     }
+    ],
+    "source": "WikiAgri, d’après OFPM 2026"
+   }
   },
   {
    "id": "p077",
    "format": "rush",
    "texte": "Attention, marge brute, ce n'est pas de l'argent de poche. Les frais sortent de là.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "wc:File:Meny supermarket Tønsberg Norway melk melkeprodukter Tine Q Styrk lettmelk i kjøleskap med glassdør glass door refrigerator chiller showcase 2017-09-20 01.jpg",
+   "surtitre": "Marge brute : avant les frais"
   },
   {
    "id": "p078",
    "format": "rush",
    "texte": "Mais avoue que ça pique un peu. Et il reste la question qui fâche.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "wc:File:Supermarket (6187061040).jpg"
   },
   {
    "id": "p079",
    "format": "rush",
    "texte": "Quand le prix en gros s'effondre, est-ce que ton ticket descend avec lui ?",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "pi:2614155",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "ET TON TICKET ?",
+     "position": "haut",
+     "a": 1.6,
+     "heros": "TICKET"
+    }
+   ]
   },
   {
    "id": "p080",
    "format": "rush",
    "texte": "J'ai cherché longtemps. Et je vais être très honnête avec toi.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pv:215188"
   },
   {
    "id": "p081",
    "format": "rush",
    "texte": "Pour deux mille vingt-six, je n'ai trouvé aucun relevé public du prix de la plaquette.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "wc:File:ESL Price Tag.JPG",
+   "surtitre": "Rayon 2026 : aucun relevé public trouvé"
   },
   {
    "id": "p082",
    "format": "rush",
    "texte": "Donc je n'accuse personne. Ce serait facile, mais ce serait malhonnête.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pi:2619380"
   },
   {
    "id": "p083",
-   "format": "rush",
+   "format": "mosaique",
    "texte": "Toi, par contre, tu peux mener l'enquête. Ressors un vieux ticket, et compare.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "medias": [
+    {
+     "media_ref": "pi:879498"
+    },
+    {
+     "media_ref": "wc:File:Block of butter 2020-09-28 2949b.jpg"
+    }
+   ]
   },
   {
    "id": "p084",
    "format": "rush",
    "texte": "Ce qu'on connaît bien, c'est l'année deux mille vingt-cinq.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pi:660670",
+   "surtitre": "2025 contre 2024"
   },
   {
    "id": "p085",
    "format": "rush",
    "texte": "En moyenne, le beurre en gros a bondi de dix-huit pour cent.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "wc:File:Antoine Vollon - Mound of Butter - National Gallery of Art.jpg",
+   "punch": {
+    "a": 2.7,
+    "texte": "+ 18,4 %"
+   },
+   "couches": [
+    {
+     "type": "source",
+     "texte": "OFPM, rapport 2026",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p086",
-   "format": "rush",
+   "format": "ecran_partage",
    "texte": "Ta plaquette de beurre doux ? Moins de six pour cent.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "wc:File:2022-06-03 Butter and margarine for sale in New Zealand supermarket.jpg",
+   "etiquette_schema": "2025 contre 2024",
+   "schema": {
+    "type": "comparaison",
+    "titre": "",
+    "unite": " %",
+    "decimales": 1,
+    "heros": "b",
+    "a": {
+     "label": "Beurre en gros",
+     "valeur": 18.4
+    },
+    "b": {
+     "label": "Plaquette en rayon",
+     "valeur": 5.8
+    },
+    "source": "FranceAgriMer, consommation 2025"
+   },
+   "cote": "gauche"
   },
   {
    "id": "p087",
    "format": "rush",
    "texte": "Trois fois moins. Comme si quelqu'un avait glissé un coussin au milieu.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pi:5003297"
   },
   {
    "id": "p088",
    "format": "rush",
    "texte": "Toi, tu n'as pas pris toute la hausse. Et lui, qu'est-ce qu'il a touché ?",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pi:4133944",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "ET L'ÉLEVEUR ?",
+     "position": "haut",
+     "a": 1.8,
+     "heros": "L'ÉLEVEUR"
+    }
+   ]
   },
   {
    "id": "p089",
    "format": "rush",
    "texte": "Remonte la route jusqu'à la salle de traite.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "pv:134908"
   },
   {
    "id": "p090",
    "format": "rush",
    "texte": "Imagine : il est tôt, les vaches attendent, et le lait n'attend pas.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "wc:File:Wanner's Farm Narvon Pennsylvania milking parlour cows waiting.jpg"
   },
   {
    "id": "p091",
    "format": "rush",
    "texte": "Dernier jeu. Le beurre en gros prend dix-huit pour cent. Et le lait payé à l'éleveur ?",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "wc:File:MILKING THE COWS (4043005709).jpg"
   },
   {
    "id": "p092",
-   "format": "rush",
+   "format": "schema",
    "texte": "Dix-huit aussi ? Dix ? Ou seulement cinq ?",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "etiquette_schema": "À toi de jouer",
+   "schema": {
+    "type": "devine",
+    "question": "Et le lait payé à l'éleveur ?",
+    "choix": [
+     "+ 18 %",
+     "+ 10 %",
+     "+ 5 %"
+    ],
+    "secondes": 0
+   }
   },
   {
    "id": "p093",
    "format": "rush",
    "texte": "Avant de répondre, ressors la poudre. Je t'avais prévenu.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "wc:File:Milk powder Incolac.jpg",
+   "surtitre": "La poudre de lait"
   },
   {
    "id": "p094",
-   "format": "rush",
+   "format": "ecran_partage",
    "texte": "Cette année-là, pendant que le beurre montait, la poudre baissait.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "pi:1987770",
+   "etiquette_schema": "2025 contre 2024",
+   "schema": {
+    "type": "liste",
+    "titre": "",
+    "elements": [
+     {
+      "texte": "Beurre en gros",
+      "valeur": "+ 18,4 %"
+     },
+     {
+      "texte": "Poudre de lait",
+      "valeur": "− 6 %",
+      "heros": true
+     }
+    ],
+    "source": "OFPM, rapport 2026"
+   },
+   "cote": "gauche"
   },
   {
    "id": "p095",
    "format": "rush",
    "texte": "Un plateau grimpe, l'autre descend. Et le prix du lait dépend des deux.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "pi:4334052",
+   "surtitre": "Beurre et poudre pèsent sur le prix du lait",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "OFPM, rapport 2026",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p096",
    "format": "rush",
    "texte": "Et cet été, il s'est passé un truc incroyable.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "pv:172915",
+   "surtitre": "Juillet 2026"
   },
   {
    "id": "p097",
-   "format": "rush",
+   "format": "ecran_partage",
    "texte": "Avec mille litres de lait, on tirait environ cent quatre-vingt-sept euros de beurre,",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "pi:5228133",
+   "etiquette_schema": "Avec 1 000 litres de lait",
+   "schema": {
+    "type": "chiffre",
+    "valeur": 187,
+    "legende": "de beurre, en gros",
+    "prefixe": "≈ ",
+    "suffixe": " €",
+    "revele_a": 3.0,
+    "source": "Calcul d’après OFPM 2026 et Atla, juillet 2026"
+   },
+   "cote": "gauche"
   },
   {
    "id": "p098",
    "format": "rush",
    "texte": "et environ deux cent cinquante-trois euros de poudre.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "pi:1154356",
+   "punch": {
+    "a": 0.7,
+    "texte": "≈ 253 € DE POUDRE"
+   },
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Calcul d’après OFPM 2026 et Atla, juillet 2026",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p099",
-   "format": "rush",
+   "format": "schema",
    "texte": "Tu as bien entendu : ce qu'on croyait être le reste valait plus que le beurre.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "etiquette_schema": "Avec 1 000 litres de lait, juillet 2026",
+   "schema": {
+    "type": "comparaison",
+    "titre": "",
+    "unite": " €",
+    "decimales": 0,
+    "heros": "b",
+    "a": {
+     "label": "Beurre (en gros)",
+     "valeur": 187
+    },
+    "b": {
+     "label": "Poudre (en gros, avant frais)",
+     "valeur": 253
+    },
+    "source": "Calcul d’après OFPM 2026 et Atla, juillet 2026"
+   }
   },
   {
    "id": "p100",
    "format": "rush",
    "texte": "Donc, est-ce que l'argent arrive chez celui qui trait la vache ?",
    "ambiance": "revelation",
+   "media_ref": "pi:5155257",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "?",
+     "position": "centre",
+     "a": 0.3,
+     "heros": "?"
+    }
+   ],
    "pause_apres": 0.5
   },
   {
    "id": "p101",
    "format": "rush",
    "texte": "Oui. Mais il arrive très, très amorti.",
-   "ambiance": "revelation"
+   "ambiance": "revelation",
+   "media_ref": "pi:9777788",
+   "punch": {
+    "a": 0.3,
+    "texte": "OUI, MAIS AMORTI"
+   },
+   "sons": [
+    {
+     "nom": "impact",
+     "a": 0.1,
+     "volume": 0.45
+    }
+   ]
   },
   {
    "id": "p102",
-   "format": "rush",
+   "format": "schema",
    "texte": "Dix-huit pour cent de plus pour le beurre. Cinq virgule trois pour le lait.",
-   "ambiance": "revelation"
+   "ambiance": "revelation",
+   "etiquette_schema": "2025 contre 2024",
+   "schema": {
+    "type": "comparaison",
+    "titre": "",
+    "unite": " %",
+    "decimales": 1,
+    "heros": "b",
+    "a": {
+     "label": "Le beurre en gros",
+     "valeur": 18.4
+    },
+    "b": {
+     "label": "Le lait payé à l'éleveur",
+     "valeur": 5.3
+    },
+    "source": "OFPM, rapport 2026"
+   }
   },
   {
    "id": "p103",
    "format": "rush",
    "texte": "Au large, c'est une vague. Quand elle arrive à la ferme, elle mouille les chevilles.",
-   "ambiance": "revelation"
+   "ambiance": "revelation",
+   "media_ref": "pv:43637"
   },
   {
    "id": "p104",
-   "format": "rush",
+   "format": "ecran_partage",
    "texte": "À la descente aussi. De juillet à février, le beurre en gros a perdu la moitié.",
-   "ambiance": "revelation"
+   "ambiance": "revelation",
+   "media_ref": "wc:File:Melting Butter.JPG",
+   "etiquette_schema": "Juillet 2025 → février 2026",
+   "schema": {
+    "type": "chiffre",
+    "valeur": 2,
+    "legende": "le beurre en gros",
+    "prefixe": "÷ ",
+    "revele_a": 4.1,
+    "source": "Réussir, 05/02/2026 (cotation Atla)"
+   },
+   "cote": "gauche"
   },
   {
    "id": "p105",
    "format": "rush",
    "texte": "Le lait, lui, a perdu onze pour cent depuis septembre.",
-   "ambiance": "revelation"
+   "ambiance": "revelation",
+   "media_ref": "pi:1809238",
+   "punch": {
+    "a": 1.5,
+    "texte": "− 11 %"
+   },
+   "surtitre": "Lait : sept. 2025 → févr. 2026",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Calcul d’après FranceAgriMer, lait standard 38/32",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p106",
    "format": "rush",
    "texte": "Le plus étrange ? Reprends les cinq litres et demi de ta plaquette.",
-   "ambiance": "revelation"
+   "ambiance": "revelation",
+   "media_ref": "pi:1587258",
+   "surtitre": "5,5 litres pour une plaquette"
   },
   {
    "id": "p107",
    "format": "rush",
    "texte": "En deux mille vingt-cinq, ce lait a été payé, en moyenne, environ…",
    "ambiance": "revelation",
+   "media_ref": "wc:File:Euro coins and banknotes.jpg",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "? €",
+     "position": "centre",
+     "a": 1.6,
+     "heros": "? €"
+    }
+   ],
    "pause_apres": 0.6
   },
   {
    "id": "p108",
-   "format": "rush",
+   "format": "schema",
    "texte": "deux euros quatre-vingt-six. Plus que la plaquette elle-même.",
-   "ambiance": "revelation"
+   "ambiance": "revelation",
+   "etiquette_schema": "Moyennes 2025",
+   "schema": {
+    "type": "comparaison",
+    "titre": "",
+    "unite": " €",
+    "decimales": 2,
+    "heros": "b",
+    "a": {
+     "label": "La plaquette au magasin",
+     "valeur": 2.59
+    },
+    "b": {
+     "label": "Le lait qu'il a fallu (environ)",
+     "valeur": 2.86
+    },
+    "source": "Calcul d’après OFPM 2026"
+   }
   },
   {
    "id": "p109",
-   "format": "rush",
+   "format": "mosaique",
    "texte": "Ce n'est pas une erreur : ces litres ont aussi donné un demi-kilo de poudre.",
-   "ambiance": "revelation"
+   "ambiance": "revelation",
+   "medias": [
+    {
+     "media_ref": "wc:File:Block of butter 2020-09-28 2949.jpg",
+     "legende": "1 plaquette"
+    },
+    {
+     "media_ref": "wc:File:Milk powder cropped.jpg",
+     "legende": "+ 500 g de poudre"
+    }
+   ],
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Calcul d’après OFPM 2026 et INRAE",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p110",
    "format": "rush",
    "texte": "Donc, il s'en sort très bien ? Attends.",
-   "ambiance": "revelation"
+   "ambiance": "revelation",
+   "media_ref": "pi:3794604"
   },
   {
    "id": "p111",
    "format": "rush",
    "texte": "En juillet deux mille vingt-six, mille litres de lait étaient payés environ quatre cent quarante-huit euros.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "pi:62482",
+   "punch": {
+    "a": 4.5,
+    "texte": "448 €"
+   },
+   "surtitre": "Juillet 2026 · 1 000 litres, lait conventionnel",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Pleinchamp, 22/09/2026",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p112",
    "format": "rush",
    "texte": "Le dernier coût moyen que j'ai trouvé, c'est quatre cent quatre-vingt-deux, aides déduites.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "pi:4464199",
+   "punch": {
+    "a": 3.0,
+    "texte": "482 €"
+   },
+   "surtitre": "Dernier coût moyen trouvé, aides déduites",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "CNIEL, via Pleinchamp, 22/09/2026",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p113",
-   "format": "rush",
+   "format": "ecran_partage",
    "texte": "Le lait de juillet était donc payé trente-quatre euros en dessous de ce repère.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "pi:3548021",
+   "etiquette_schema": "1 000 litres (périodes différentes)",
+   "schema": {
+    "type": "comparaison",
+    "titre": "",
+    "unite": " €",
+    "decimales": 0,
+    "heros": "b",
+    "a": {
+     "label": "Coût moyen",
+     "valeur": 482
+    },
+    "b": {
+     "label": "Payé, juillet 2026",
+     "valeur": 448
+    },
+    "source": "Calcul d’après CNIEL et Pleinchamp, 22/09/2026"
+   },
+   "cote": "gauche"
   },
   {
    "id": "p114",
    "format": "rush",
    "texte": "Le beurre s'envole, le beurre s'écrase. Et cet été, le lait est passé sous ce repère.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "pi:2811887",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "CNIEL, via Pleinchamp, 22/09/2026",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p115",
    "format": "rush",
    "texte": "Toi, regarde le prix au kilo, avant la marque.",
-   "ambiance": "espoir"
+   "ambiance": "espoir",
+   "media_ref": "wc:File:Delhaize crunchy muesli price and Nutri-Score.jpg",
+   "surtitre": "1 · Le prix au kilo"
   },
   {
    "id": "p116",
    "format": "rush",
    "texte": "Puis le taux de gras. Quatre-vingt-deux pour cent, c'est le beurre classique.",
-   "ambiance": "espoir"
+   "ambiance": "espoir",
+   "media_ref": "pi:4872619",
+   "surtitre": "2 · Le taux de gras",
+   "punch": {
+    "a": 1.5,
+    "texte": "82 %"
+   },
+   "couches": [
+    {
+     "type": "source",
+     "texte": "INRAE, STLO Rennes",
+     "a": 0.2
+    }
+   ]
   },
   {
    "id": "p117",
-   "format": "rush",
+   "format": "ecran_partage",
    "texte": "L'allégé tourne autour de soixante. Le léger, autour de quarante.",
-   "ambiance": "espoir"
+   "ambiance": "espoir",
+   "media_ref": "pi:7995808",
+   "etiquette_schema": "Le taux de gras",
+   "schema": {
+    "type": "liste",
+    "titre": "",
+    "elements": [
+     {
+      "texte": "Beurre",
+      "valeur": "82 %",
+      "heros": true
+     },
+     {
+      "texte": "Allégé",
+      "valeur": "60-62 %"
+     },
+     {
+      "texte": "Léger",
+      "valeur": "39-41 %"
+     }
+    ],
+    "source": "FranceAgriMer, consommation 2025"
+   },
+   "cote": "gauche"
   },
   {
    "id": "p118",
    "format": "rush",
    "texte": "Car le gras, c'est soixante-trois pour cent de ton beurre, hors taxes.",
-   "ambiance": "espoir"
+   "ambiance": "espoir",
+   "media_ref": "pi:10346613",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "63 %",
+     "position": "centre",
+     "a": 1.2,
+     "heros": "63 %"
+    },
+    {
+     "type": "source",
+     "texte": "OFPM, rapport 2026",
+     "a": 0.2
+    }
+   ],
+   "surtitre": "Abonne-toi",
+   "respiration": 1.2
   }
  ]
 }
