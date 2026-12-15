@@ -1,0 +1,37 @@
+{
+ "titre": "videos/beurre-rep-12",
+ "scenes": [
+  {
+   "id": "f4",
+   "texte": "f4",
+   "recherche": [
+    "milk tank farm cooling",
+    "tank à lait"
+   ]
+  },
+  {
+   "id": "y1",
+   "texte": "y1",
+   "recherche": [
+    "laiterie",
+    "fromagerie usine"
+   ]
+  },
+  {
+   "id": "y2",
+   "texte": "y2",
+   "recherche": [
+    "dairy",
+    "milk factory bottling"
+   ]
+  },
+  {
+   "id": "y3",
+   "texte": "y3",
+   "recherche": [
+    "collecte du lait camion",
+    "milk tanker"
+   ]
+  }
+ ]
+}

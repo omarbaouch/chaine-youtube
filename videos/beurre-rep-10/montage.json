@@ -1,0 +1,61 @@
+{
+ "titre": "videos/beurre-rep-10",
+ "scenes": [
+  {
+   "id": "e2",
+   "texte": "e2",
+   "recherche": [
+    "buttermaking",
+    "fabrication du beurre"
+   ]
+  },
+  {
+   "id": "e3",
+   "texte": "e3",
+   "recherche": [
+    "Butterei",
+    "butter factory"
+   ]
+  },
+  {
+   "id": "e4",
+   "texte": "e4",
+   "recherche": [
+    "creamery butter",
+    "butter making machine"
+   ]
+  },
+  {
+   "id": "c1",
+   "texte": "c1",
+   "recherche": [
+    "cream",
+    "crème fraîche"
+   ]
+  },
+  {
+   "id": "c2",
+   "texte": "c2",
+   "recherche": [
+    "whipped cream",
+    "cream jar milk"
+   ]
+  },
+  {
+   "id": "p1",
+   "texte": "p1",
+   "recherche": [
+    "milk powder",
+    "lait en poudre"
+   ]
+  },
+  {
+   "id": "p2",
+   "texte": "p2",
+   "recherche": [
+    "flour bowl",
+    "flour heap hands"
+   ]
+  }
+ ]
+}

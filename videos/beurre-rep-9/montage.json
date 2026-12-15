@@ -1,0 +1,61 @@
+{
+ "titre": "videos/beurre-rep-9",
+ "scenes": [
+  {
+   "id": "b5",
+   "texte": "b5",
+   "recherche": [
+    "butter",
+    "beurre plaquette"
+   ]
+  },
+  {
+   "id": "b6",
+   "texte": "b6",
+   "recherche": [
+    "beurre demi-sel",
+    "butter block"
+   ]
+  },
+  {
+   "id": "b7",
+   "texte": "b7",
+   "recherche": [
+    "sliced butter",
+    "butter stick"
+   ]
+  },
+  {
+   "id": "b8",
+   "texte": "b8",
+   "recherche": [
+    "motte de beurre",
+    "butter packaging supermarket"
+   ]
+  },
+  {
+   "id": "b9",
+   "texte": "b9",
+   "recherche": [
+    "bread butter",
+    "butter croissant"
+   ]
+  },
+  {
+   "id": "b10",
+   "texte": "b10",
+   "recherche": [
+    "butter knife",
+    "butter ball"
+   ]
+  },
+  {
+   "id": "e1",
+   "texte": "e1",
+   "recherche": [
+    "milk separator",
+    "écrémeuse"
+   ]
+  }
+ ]
+}

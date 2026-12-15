@@ -1,0 +1,61 @@
+{
+ "titre": "videos/beurre-rep-11",
+ "scenes": [
+  {
+   "id": "p3",
+   "texte": "p3",
+   "recherche": [
+    "baking flour falling",
+    "white powder spoon"
+   ]
+  },
+  {
+   "id": "l1",
+   "texte": "l1",
+   "recherche": [
+    "milk",
+    "milk bottle"
+   ]
+  },
+  {
+   "id": "l2",
+   "texte": "l2",
+   "recherche": [
+    "glass bottles milk",
+    "milk carton"
+   ]
+  },
+  {
+   "id": "l3",
+   "texte": "l3",
+   "recherche": [
+    "milk jug pour",
+    "milk pouring dark"
+   ]
+  },
+  {
+   "id": "f1",
+   "texte": "f1",
+   "recherche": [
+    "farmer milking cow machine",
+    "salle de traite"
+   ]
+  },
+  {
+   "id": "f2",
+   "texte": "f2",
+   "recherche": [
+    "éleveur vache laitière",
+    "dairy farmer"
+   ]
+  },
+  {
+   "id": "f3",
+   "texte": "f3",
+   "recherche": [
+    "vache normande",
+    "vache Prim'Holstein"
+   ]
+  }
+ ]
+}
