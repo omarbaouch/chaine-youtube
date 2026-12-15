@@ -606,3 +606,19 @@ Relevé du 14/12 9 h 15 Paris (Statistiques run du 14/12 8 h 14 UTC, réussi ; P
 - **T10** (miniature de l'épisode) : épisode beurre pas encore en ligne (mardi 15/12 18 h) : **à confirmer**, relevé du clic à 7 j le 21-22/12.
 - Correction : aucune. Toutes les fiches de `publications/fait/` ont réussi (péages q-dEa9luPU8 : commentaire « en attente », normal, mise en ligne le 26/01/2027).
   Semaine du 14 au 20/12 : 0 Short programmé (les 3 bandes-annonces du beurre viendront de la tâche du mardi) : pas de dépassement. Doublons des stats = bug d'affichage.
+
+Relevé du 15/12 9 h 15 Paris (Statistiques run du 15/12 8 h 15 UTC, réussi ; Publier : dernier passage 15/12 5 h 18 UTC réussi) :
+**15 abonnés (+0 en 24 h, +2 sur 7 j)**, 16 629 vues (+11 en 24 h ; +1 421 sur 7 j ; vues Shorts 90 j 16 117).
+**Heures de vidéos longues (365 j) : 16,2 / 8 000 (0,2 %), +0,0 depuis hier** (3e jour sans hausse visible) ; rythme ≈ 0,05 h/jour (15,9 le 09/12 → 16,2).
+- Épisode le plus récent, électricité ekpOSolGdnQ (11:21) : 12 vues (+1), durée moyenne 3:55 (35 % regardé), 107 impressions sur 7 j, **clic 0,93 %** (1 clic :
+  le taux monte parce que les impressions baissent, 136 → 107 ; ce n'est pas un progrès). Vues : recherche 5, suggestions 3, liens externes 3.
+- Aucun Short publié les 13 et 14/12. Shorts de moins de 7 jours (vues ~24 h → ~72 h · Restés · abonnés +), tous figés :
+  **e7 dynamique W95iMIIMCFk 68 à ~15 h → 79 à ~63 h · 11,8 % (1re mesure, sur 68 vues) · 0** ; e6 vieux contrat G-BzxHVlTO4 77 → 76 · 14,1 % (< 100 vues) · 0 ;
+  vin P03g3U6irKM 38 → 47 · 20,0 % (< 100 vues) · 0 (meilleure progression d'hier : +3) ; Tempo 9ZQBdVlyzOA 61 → 60 · 11,7 % (< 100 vues) · 0 ;
+  mutuelles xfoZY5w8nq4 279 → 286 · 15,9 % · 2 ; e4 démarchage jEo0IzzaZWw 72 → 113 · 21,2 % · 0 ; Navigo _GJb-yXTVFs 225 → 236 · 18,3 % · 0.
+  Restés de la chaîne : 22,2 % (14 Shorts de 50 vues et plus). Le lot électricité (7 Shorts sur un même thème) finit sans aucun abonné et sous la
+  moyenne, sauf e1 (451 vues) : va dans le sens de la règle « un sujet = un Short ».
+- **T10** (miniature de l'épisode) : épisode beurre en fabrication ce matin, mise en ligne prévue aujourd'hui 18 h : **à confirmer**, relevé du clic à 7 j
+  le 22/12 (≥ 100 impressions). Témoin au 15/12 : électricité 0,93 %, baguette 0,93 %, cacao 2,05 % (sur les 7 derniers jours).
+- Correction : aucune. Aucune fiche en échec depuis le dernier relevé (péages q-dEa9luPU8 : privé, commentaire « en attente », normal, mise en ligne le
+  26/01/2027). Semaine du 14 au 20/12 : 0 Short programmé à cette heure, pas de dépassement. Doublons des stats = bug d'affichage (même identifiant).
