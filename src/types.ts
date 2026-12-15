@@ -71,7 +71,7 @@ export type Couche =
   | {type: 'annotation'; x: number; y: number; vers_x: number; vers_y: number; texte: string; a?: number}
   | {type: 'visee'; x: number; y: number; l: number; h: number; a?: number}
   | {type: 'compteur'; vers: number; decimales?: number; prefixe?: string; suffixe?: string; legende?: string; source?: string; a?: number; position?: 'droite' | 'gauche' | 'centre'}
-  | {type: 'mots'; texte: string; heros?: string; a?: number; position?: 'centre' | 'gauche' | 'haut'}
+  | {type: 'mots'; texte: string; heros?: string; a?: number; position?: 'centre' | 'gauche' | 'haut'; taille?: number; fond?: boolean /* pastille sombre : lisible sur photo claire */}
   | {type: 'etiquette'; numero: string; texte: string; a?: number}
   | {type: 'carton'; texte: string; sous_texte?: string; a?: number}
   | {type: 'source'; texte: string; a?: number}

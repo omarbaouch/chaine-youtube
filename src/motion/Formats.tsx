@@ -85,7 +85,7 @@ const EtiquetteSchema: React.FC<{texte?: string}> = ({texte}) => {
 
 // Fond d'un plan "dessiné" : rush flouté et sombre si on en a un (on garde le lien avec le réel), sinon fond vivant.
 const FondPlan: React.FC<{scene: Scene}> = ({scene}) => {
-  if (scene.schema && ['decoupe', 'piece', 'suspect', 'devine'].includes(scene.schema.type)) return <FondVivant />;
+  if (scene.schema && ['decoupe', 'piece', 'suspect'].includes(scene.schema.type)) return <FondVivant />;
   const m = scene.media ? {src: scene.media, image: /\.(jpe?g|png|webp)$/i.test(scene.media)} : scene.medias[0];
   return (
     <>
@@ -108,8 +108,9 @@ export const PlanSchema: React.FC<{scene: Scene}> = ({scene}) => scene.schema?.t
   <AbsoluteFill>
     <FondPlan scene={scene} />
     <EtiquetteSchema texte={scene.etiquetteSchema} />
-    <AbsoluteFill style={{left: 150, right: 150, top: 140, bottom: 270, width: 'auto', height: 'auto', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
-      {scene.schema ? <SchemaAnime s={scene.schema} l={1620} duree={scene.duree} media={scene.media && (/\.(jpe?g|png|webp)$/i.test(scene.media) || scene.schema.type === 'suspect') ? scene.media : undefined} /> : null}
+    <AbsoluteFill style={{left: 150, right: 150, top: 140, bottom: 270, width: 'auto', height: 'auto', display: 'flex', alignItems: 'center', justifyContent: 'center',
+      ...(scene.schema?.type === 'devine' && !scene.schema.secondes ? {transform: 'translateY(60px) scale(1.4)'} : {})}}>
+      {scene.schema ? <SchemaAnime s={scene.schema} l={scene.schema.type === 'devine' ? 1150 : 1620} duree={scene.duree} media={scene.media && (/\.(jpe?g|png|webp)$/i.test(scene.media) || scene.schema.type === 'suspect') ? scene.media : undefined} /> : null}
     </AbsoluteFill>
   </AbsoluteFill>
 );

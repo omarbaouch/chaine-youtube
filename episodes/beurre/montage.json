@@ -84,7 +84,9 @@
      "type": "mots",
      "texte": "63 %",
      "position": "centre",
-     "a": 0,
+     "a": -0.3,
+     "fond": true,
+     "taille": 330,
      "heros": "63 %"
     },
     {
@@ -186,6 +188,8 @@
      "texte": "QUI TOUCHE L'ARGENT ?",
      "position": "haut",
      "a": 1.4,
+     "fond": true,
+     "taille": 120,
      "heros": "L'ARGENT"
     }
    ],
@@ -334,6 +338,8 @@
      "texte": "COMBIEN DE LITRES ?",
      "position": "haut",
      "a": 0.3,
+     "fond": true,
+     "taille": 120,
      "heros": "LITRES"
     }
    ],
@@ -345,6 +351,7 @@
    "format": "schema",
    "texte": "Un litre ? Trois litres ? Ou plus de cinq ?",
    "ambiance": "suspense",
+   "media_ref": "pi:2474993",
    "etiquette_schema": "À toi de jouer",
    "schema": {
     "type": "devine",
@@ -656,6 +663,7 @@
    "format": "schema",
    "texte": "Avec ta plaquette, tu fabriques donc aussi un demi-kilo de poudre de lait.",
    "ambiance": "suspense",
+   "media_ref": "pi:4082580",
    "etiquette_schema": "Avec 5,5 litres de lait",
    "schema": {
     "type": "comparaison",
@@ -681,7 +689,7 @@
    "format": "rush",
    "texte": "Deux fois le poids de ton beurre. Tu le savais, toi ?",
    "ambiance": "suspense",
-   "media_ref": "wc:File:Scale and Weights.JPG",
+   "media_ref": "pi:7887696",
    "punch": {
     "a": 0.06,
     "texte": "× 2"
@@ -818,7 +826,7 @@
    "format": "rush",
    "texte": "Sur l'année, les Français ont acheté moins de plaquettes de beurre doux.",
    "ambiance": "tension",
-   "media_ref": "pi:2725235",
+   "media_ref": "wc:File:Butter in supermarket, Bonn Germany.jpg",
    "punch": {
     "a": 1.71,
     "texte": "− 5,6 %"
@@ -836,17 +844,10 @@
   },
   {
    "id": "p045",
-   "format": "mosaique",
+   "format": "rush",
    "texte": "Est-ce que c'est à cause du prix ? Le chiffre ne le dit pas.",
    "ambiance": "tension",
-   "medias": [
-    {
-     "media_ref": "wc:File:Coca Cola regular bottle price and Nutri-Score.jpg"
-    },
-    {
-     "media_ref": "wc:File:Shopping cart in supermarket - Tokyo area Japan - Nov 24 2018.jpeg"
-    }
-   ],
+   "media_ref": "wc:File:Shopping cart in supermarket - Tokyo area Japan - Nov 24 2018.jpeg",
    "avant_voix": 0.06,
    "respiration": 0.34
   },
@@ -855,7 +856,7 @@
    "format": "ecran_partage",
    "texte": "Depuis deux mille vingt et un, le gras a pris environ soixante-dix centimes par plaquette.",
    "ambiance": "tension",
-   "media_ref": "wc:File:Thanksgiving 2020 New Orleans - Sweet potato pie with whipped cream 02.jpg",
+   "media_ref": "pi:1237364",
    "etiquette_schema": "Depuis 2021",
    "schema": {
     "type": "chiffre",
@@ -875,6 +876,7 @@
    "format": "schema",
    "texte": "Et ton beurre, au rayon ? À peu près soixante-dix centimes aussi.",
    "ambiance": "tension",
+   "media_ref": "pi:599521",
    "etiquette_schema": "Depuis 2021, par plaquette",
    "schema": {
     "type": "comparaison",
@@ -925,7 +927,9 @@
      "type": "mots",
      "texte": "?",
      "position": "centre",
-     "a": 2.2,
+     "a": 1.6,
+     "fond": true,
+     "taille": 260,
      "heros": "?"
     },
     {
@@ -1098,6 +1102,7 @@
    "format": "schema",
    "texte": "Treize centimes ? Cinquante centimes ? Ou carrément un euro ?",
    "ambiance": "humour",
+   "media_ref": "pi:6679069",
    "etiquette_schema": "À toi de jouer",
    "schema": {
     "type": "devine",
@@ -1222,6 +1227,8 @@
      "texte": "QUI PREND LE PLUS ?",
      "position": "haut",
      "a": 0.6,
+     "fond": true,
+     "taille": 120,
      "heros": "LE PLUS"
     }
    ],
@@ -1242,7 +1249,7 @@
    "format": "rush",
    "texte": "Pour deux mille vingt-cinq, je n'ai pas trouvé le détail. Autant te le dire.",
    "ambiance": "colere",
-   "media_ref": "pi:2110452",
+   "media_ref": "pi:3196481",
    "surtitre": "Partage 2025 : non trouvé",
    "avant_voix": 0.06,
    "respiration": 0.34
@@ -1262,6 +1269,7 @@
    "format": "schema",
    "texte": "En marge brute, la laiterie gardait soixante-neuf centimes. Le magasin, trente-six.",
    "ambiance": "colere",
+   "media_ref": "pi:732278",
    "etiquette_schema": "Marge brute par plaquette, 2023",
    "schema": {
     "type": "comparaison",
@@ -1347,6 +1355,7 @@
    "format": "schema",
    "texte": "Pendant que ton beurre flambait, les unes ont lâché du terrain, les autres en ont pris.",
    "ambiance": "colere",
+   "media_ref": "pi:1424041",
    "etiquette_schema": "Marge brute depuis 2021, par plaquette",
    "schema": {
     "type": "liste",
@@ -1398,6 +1407,8 @@
      "texte": "ET TON TICKET ?",
      "position": "haut",
      "a": 1.6,
+     "fond": true,
+     "taille": 120,
      "heros": "TICKET"
     }
    ],
@@ -1418,7 +1429,7 @@
    "format": "rush",
    "texte": "Pour deux mille vingt-six, je n'ai trouvé aucun relevé public du prix de la plaquette.",
    "ambiance": "suspense",
-   "media_ref": "wc:File:ESL Price Tag.JPG",
+   "media_ref": "wc:File:Lebensmittel-im-supermarkt-by-RalfR-13.jpg",
    "surtitre": "Rayon 2026 : aucun relevé public trouvé",
    "avant_voix": 0.06,
    "respiration": 0.34
@@ -1526,6 +1537,8 @@
      "texte": "ET L'ÉLEVEUR ?",
      "position": "haut",
      "a": 1.8,
+     "fond": true,
+     "taille": 120,
      "heros": "L'ÉLEVEUR"
     }
    ],
@@ -1564,6 +1577,7 @@
    "format": "schema",
    "texte": "Dix-huit aussi ? Dix ? Ou seulement cinq ?",
    "ambiance": "emerveillement",
+   "media_ref": "pi:9777789",
    "etiquette_schema": "À toi de jouer",
    "schema": {
     "type": "devine",
@@ -1687,6 +1701,7 @@
    "format": "schema",
    "texte": "Tu as bien entendu : ce qu'on croyait être le reste valait plus que le beurre.",
    "ambiance": "emerveillement",
+   "media_ref": "pi:7957275",
    "etiquette_schema": "Avec 1 000 litres de lait, juillet 2026",
    "schema": {
     "type": "comparaison",
@@ -1719,6 +1734,8 @@
      "texte": "?",
      "position": "centre",
      "a": 0.3,
+     "fond": true,
+     "taille": 190,
      "heros": "?"
     }
    ],
@@ -1751,6 +1768,7 @@
    "format": "schema",
    "texte": "Dix-huit pour cent de plus pour le beurre. Cinq virgule trois pour le lait.",
    "ambiance": "revelation",
+   "media_ref": "pi:7957288",
    "etiquette_schema": "2025 contre 2024",
    "schema": {
     "type": "comparaison",
@@ -1782,20 +1800,22 @@
   },
   {
    "id": "p104",
-   "format": "ecran_partage",
+   "format": "rush",
    "texte": "À la descente aussi. De juillet à février, le beurre en gros a perdu la moitié.",
    "ambiance": "revelation",
    "media_ref": "wc:File:Melting Butter.JPG",
-   "etiquette_schema": "Juillet 2025 → février 2026",
-   "schema": {
-    "type": "chiffre",
-    "valeur": 2,
-    "legende": "le beurre en gros",
-    "prefixe": "÷ ",
-    "revele_a": 3.73,
-    "source": "Réussir, 05/02/2026 (cotation Atla)"
+   "punch": {
+    "a": 3.73,
+    "texte": "÷ 2"
    },
-   "cote": "gauche",
+   "surtitre": "Beurre en gros, juillet 2025 → février 2026",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Réussir, 05/02/2026 (cotation Atla)",
+     "a": 0.2
+    }
+   ],
    "avant_voix": 0.06,
    "respiration": 0.34
   },
@@ -1842,6 +1862,8 @@
      "texte": "? €",
      "position": "centre",
      "a": 1.6,
+     "fond": true,
+     "taille": 190,
      "heros": "? €"
     }
    ],
@@ -1854,6 +1876,7 @@
    "format": "schema",
    "texte": "deux euros quatre-vingt-six. Plus que la plaquette elle-même.",
    "ambiance": "revelation",
+   "media_ref": "pi:4755234",
    "etiquette_schema": "Moyennes 2025",
    "schema": {
     "type": "comparaison",
@@ -2059,6 +2082,8 @@
      "texte": "63 %",
      "position": "centre",
      "a": 1.2,
+     "fond": true,
+     "taille": 280,
      "heros": "63 %"
     },
     {

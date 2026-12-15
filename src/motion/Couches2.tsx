@@ -52,6 +52,17 @@ const UneCouche: React.FC<{c: Couche}> = ({c}) => {
       const pos = c.position ?? 'centre';
       const style: React.CSSProperties =
         pos === 'gauche' ? {left: 150, top: 300, width: 1000} : pos === 'haut' ? {left: 150, top: 150, width: 1620} : {left: 160, top: 380, width: 1600};
+      if (c.fond) {
+        // gros texte sur pastille sombre, coloré en entier si `heros` = tout le texte (chiffre choc lisible dès la 1re image)
+        return (
+          <AbsoluteFill style={{alignItems: 'center', justifyContent: 'flex-start', paddingTop: pos === 'haut' ? 120 : Math.max(120, 430 - (c.taille ?? 160) * 0.75)}}>
+            <div style={{background: 'rgba(11,14,20,0.82)', borderRadius: 34, padding: '14px 60px'}}>
+              <MotsQuiMontent texte={c.texte} heros={c.heros === c.texte ? undefined : c.heros} taille={c.taille ?? 130} debut={0}
+                style={{justifyContent: 'center', flexWrap: 'nowrap', whiteSpace: 'nowrap', ...(c.heros === c.texte ? {color: C.heros} : {})}} />
+            </div>
+          </AbsoluteFill>
+        );
+      }
       return (
         <AbsoluteFill>
           <div style={{position: 'absolute', ...style}}>
