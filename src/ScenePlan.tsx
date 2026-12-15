@@ -20,8 +20,10 @@ const Fond: React.FC<{scene: Scene; flou?: boolean; son?: boolean}> = ({scene, f
   // Photos : mouvement plus ample (retour d'Omar « on s'ennuie ») — zoom marqué + panoramique en diagonale.
   const amplitude = estImg ? 0.24 : 0.08;
   const p2 = estImg ? Math.min(1, frame / Math.max(1, scene.duree)) : ease; // vitesse constante : la photo ne "s'arrête" jamais
+  // Photo : zoom minimal 1.10, sinon le panoramique de ±3,5 % laissait une fine bande noire au bord en début de plan.
+  const base = estImg ? 1.1 : 1.04;
   const scale =
-    scene.zoom === 'aucun' ? 1.06 : scene.zoom === 'arriere' ? 1.04 + amplitude * (1 - p2) : 1.04 + amplitude * p2;
+    scene.zoom === 'aucun' ? (estImg ? 1.1 : 1.06) : scene.zoom === 'arriere' ? base + amplitude * (1 - p2) : base + amplitude * p2;
   const sens = scene.id.charCodeAt(scene.id.length - 1) % 2 ? 1 : -1;
   const derive = estImg ? interpolate(p2, [0, 1], [-3.5 * sens, 3.5 * sens]) : 0;
   const deriveY = estImg ? interpolate(p2, [0, 1], [1.5, -1.5]) : 0;

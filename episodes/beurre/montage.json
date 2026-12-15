@@ -162,10 +162,17 @@
   },
   {
    "id": "p005",
-   "format": "rush",
+   "format": "mosaique",
    "texte": "Toi, tu paies à la caisse. Mais au départ, il y a une vache.",
    "ambiance": "tension",
-   "media_ref": "pv:166483",
+   "medias": [
+    {
+     "media_ref": "pi:10383557"
+    },
+    {
+     "media_ref": "pv:166483"
+    }
+   ],
    "avant_voix": 0.06,
    "respiration": 0.34
   },
@@ -454,19 +461,11 @@
   },
   {
    "id": "p023",
-   "format": "mosaique",
+   "format": "rush",
    "texte": "D'un côté sort la crème. De l'autre, le lait écrémé.",
    "ambiance": "emerveillement",
-   "medias": [
-    {
-     "media_ref": "wc:File:Milk Separator 001.JPG",
-     "legende": "Une écrémeuse"
-    },
-    {
-     "media_ref": "wc:File:Cream Drop.jpg",
-     "legende": "La crème"
-    }
-   ],
+   "media_ref": "wc:File:Milk Separator 001.JPG",
+   "surtitre": "L'écrémeuse : deux sorties",
    "couches": [
     {
      "type": "source",
@@ -482,7 +481,7 @@
    "format": "rush",
    "texte": "De tes cinq litres et demi, il ne reste qu'un gros bol de crème.",
    "ambiance": "emerveillement",
-   "media_ref": "wc:File:Thanksgiving 2020 New Orleans - Sweet potato pie with whipped cream 02.jpg",
+   "media_ref": "wc:File:Cream Drop.jpg",
    "punch": {
     "a": 2.51,
     "texte": "≈ 500 À 700 G"
