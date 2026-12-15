@@ -1,0 +1,45 @@
+{
+ "titre": "beurre-rep-8",
+ "scenes": [
+  {
+   "id": "tracteur",
+   "texte": "tracteur",
+   "recherche": [
+    "tractor feeding cows",
+    "hay bales tractor"
+   ]
+  },
+  {
+   "id": "bottes",
+   "texte": "bottes",
+   "recherche": [
+    "rubber boots puddle farm",
+    "rubber boots mud"
+   ]
+  },
+  {
+   "id": "famille",
+   "texte": "famille",
+   "recherche": [
+    "family breakfast table bread",
+    "croissant butter breakfast"
+   ]
+  },
+  {
+   "id": "journal",
+   "texte": "journal",
+   "recherche": [
+    "reading newspaper coffee table",
+    "newspaper magazine coffee"
+   ]
+  },
+  {
+   "id": "employe",
+   "texte": "employe",
+   "recherche": [
+    "supermarket employee stocking shelves",
+    "grocery worker stocking"
+   ]
+  }
+ ]
+}

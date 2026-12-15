@@ -1,0 +1,61 @@
+{
+ "titre": "beurre-rep-3",
+ "scenes": [
+  {
+   "id": "lait1",
+   "texte": "lait1",
+   "recherche": [
+    "pouring milk glass",
+    "milk splash slow motion"
+   ]
+  },
+  {
+   "id": "lait2",
+   "texte": "lait2",
+   "recherche": [
+    "milk bottles glass row",
+    "milk bottle table"
+   ]
+  },
+  {
+   "id": "lait3",
+   "texte": "lait3",
+   "recherche": [
+    "milk tank dairy farm",
+    "raw milk cooling tank"
+   ]
+  },
+  {
+   "id": "lait4",
+   "texte": "lait4",
+   "recherche": [
+    "milk can churn",
+    "pouring milk bucket farm"
+   ]
+  },
+  {
+   "id": "camion",
+   "texte": "camion",
+   "recherche": [
+    "milk tanker truck",
+    "milk truck collection"
+   ]
+  },
+  {
+   "id": "laiterie1",
+   "texte": "laiterie1",
+   "recherche": [
+    "dairy factory stainless steel tanks",
+    "dairy plant production"
+   ]
+  },
+  {
+   "id": "laiterie2",
+   "texte": "laiterie2",
+   "recherche": [
+    "dairy processing workers",
+    "cheese factory vat milk"
+   ]
+  }
+ ]
+}

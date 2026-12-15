@@ -1,0 +1,61 @@
+{
+ "titre": "beurre-rep-5",
+ "scenes": [
+  {
+   "id": "poudre2",
+   "texte": "poudre2",
+   "recherche": [
+    "white powder falling spoon",
+    "flour sifting slow motion"
+   ]
+  },
+  {
+   "id": "sacs",
+   "texte": "sacs",
+   "recherche": [
+    "sacks of powder pallet warehouse",
+    "paper bags stacked warehouse"
+   ]
+  },
+  {
+   "id": "balance1",
+   "texte": "balance1",
+   "recherche": [
+    "kitchen scale weighing",
+    "digital kitchen scale food"
+   ]
+  },
+  {
+   "id": "balance2",
+   "texte": "balance2",
+   "recherche": [
+    "antique balance scale",
+    "old scales weighing"
+   ]
+  },
+  {
+   "id": "entrepot",
+   "texte": "entrepot",
+   "recherche": [
+    "cold storage warehouse pallets",
+    "warehouse forklift boxes pallets"
+   ]
+  },
+  {
+   "id": "cargo",
+   "texte": "cargo",
+   "recherche": [
+    "container ship aerial sea",
+    "cargo ship containers"
+   ]
+  },
+  {
+   "id": "rayon1",
+   "texte": "rayon1",
+   "recherche": [
+    "supermarket dairy aisle refrigerator",
+    "supermarket fridge milk shelf"
+   ]
+  }
+ ]
+}

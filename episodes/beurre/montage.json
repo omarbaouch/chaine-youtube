@@ -1,0 +1,719 @@
+{
+ "titre": "Pourquoi le beurre est si cher ?",
+ "voix": {
+  "moteur": "qwen"
+ },
+ "scenes": [
+  {
+   "id": "p001",
+   "format": "rush",
+   "texte": "Soixante-trois pour cent. C'est la part du gras dans le prix de ton beurre,",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p002",
+   "format": "rush",
+   "texte": "le gras du lait, hors taxes, en deux mille vingt-cinq.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p003",
+   "format": "rush",
+   "texte": "Et entre juillet deux mille vingt-cinq et février deux mille vingt-six,",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p004",
+   "format": "rush",
+   "texte": "le prix du beurre en gros a été divisé par deux.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p005",
+   "format": "rush",
+   "texte": "Toi, tu paies à la caisse. Mais au départ, il y a une vache.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p006",
+   "format": "rush",
+   "texte": "Alors, quand le beurre s'envole, est-ce que l'argent arrive chez celui qui trait la vache ?",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p007",
+   "format": "rush",
+   "texte": "Attention : la réponse facile est fausse. Et la vraie paraît presque absurde.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p008",
+   "format": "rush",
+   "texte": "Mets-toi devant le rayon frais, la main sur une plaquette de deux cent cinquante grammes.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p009",
+   "format": "rush",
+   "texte": "En deux mille vingt-cinq, elle coûtait en moyenne deux euros cinquante-neuf.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p010",
+   "format": "rush",
+   "texte": "Là-dedans, le gras du lait pèse à lui seul un euro cinquante-quatre.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p011",
+   "format": "rush",
+   "texte": "Plus de la moitié de ton argent, pour une matière que tu ne vois même pas.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p012",
+   "format": "rush",
+   "texte": "Tu te dis : cette somme, c'est ce que gagne l'éleveur.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p013",
+   "format": "rush",
+   "texte": "C'est le piège. Lui, il ne vend pas du gras. Il vend du lait entier.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p014",
+   "format": "rush",
+   "texte": "Et ça change tout, pour les neuf foyers sur dix qui achètent du beurre.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p015",
+   "format": "rush",
+   "texte": "Pour comprendre le piège, un petit jeu.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p016",
+   "format": "rush",
+   "texte": "Combien de litres de lait faut-il, à ton avis, pour fabriquer une seule plaquette ?",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p017",
+   "format": "rush",
+   "texte": "Un litre ? Trois litres ? Ou plus de cinq ?",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p018",
+   "format": "rush",
+   "texte": "Choisis vite. Parce que tout le reste de l'enquête tient dans ces bouteilles.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p019",
+   "format": "rush",
+   "texte": "Plus de cinq. Cinq litres et demi, environ. Pour une seule petite plaquette.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p020",
+   "format": "rush",
+   "texte": "Où est passé tout le reste ? Suis le lait.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p021",
+   "format": "rush",
+   "texte": "Quand il arrive de la ferme, le gras est partout dedans, en gouttes minuscules.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p022",
+   "format": "rush",
+   "texte": "Première étape : on le fait tourner à toute vitesse, dans une centrifugeuse.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p023",
+   "format": "rush",
+   "texte": "D'un côté sort la crème. De l'autre, le lait écrémé.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p024",
+   "format": "rush",
+   "texte": "De tes cinq litres et demi, il ne reste qu'un gros bol de crème.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p025",
+   "format": "rush",
+   "texte": "On la pasteurise. Puis on y met des ferments lactiques, un peu comme pour un yaourt.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p026",
+   "format": "rush",
+   "texte": "Ensuite vient la baratte. Elle secoue, elle retourne, elle insiste.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p027",
+   "format": "rush",
+   "texte": "Et là, sous tes yeux, la crème change de vie.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p028",
+   "format": "rush",
+   "texte": "Les gouttes de gras se collent entre elles, et un liquide s'échappe : le babeurre.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p029",
+   "format": "rush",
+   "texte": "Ce qui reste est jaune, ferme, brillant. C'est du beurre.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p030",
+   "format": "rush",
+   "texte": "Quatre-vingt-deux pour cent de gras, un peu d'eau, et presque rien d'autre.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p031",
+   "format": "rush",
+   "texte": "C'est beau. Sauf qu'on a oublié quelque chose dans la cuve d'à côté.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p032",
+   "format": "rush",
+   "texte": "Le lait écrémé. Presque tout le liquide du départ, et on n'y pense jamais.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p033",
+   "format": "rush",
+   "texte": "Il ne disparaît pas. On le sèche, et il devient de la poudre.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p034",
+   "format": "rush",
+   "texte": "Avec ta plaquette, tu fabriques donc aussi un demi-kilo de poudre de lait.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p035",
+   "format": "rush",
+   "texte": "Deux fois le poids de ton beurre. Tu le savais, toi ?",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p036",
+   "format": "rush",
+   "texte": "Voilà le secret de l'affaire : une traite, deux produits, deux prix.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p037",
+   "format": "rush",
+   "texte": "Retiens bien cette poudre. Elle n'a l'air de rien, mais elle va tout renverser.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p038",
+   "format": "rush",
+   "texte": "Et pendant que tu la surveilles, le prix du beurre, lui, s'emballe.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p039",
+   "format": "rush",
+   "texte": "Juillet deux mille vingt-cinq. Le beurre en gros touche son sommet de l'année.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p040",
+   "format": "rush",
+   "texte": "Sept mille six cent quarante euros la tonne. Une tonne, ça ne te parle pas ?",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p041",
+   "format": "rush",
+   "texte": "Alors ramène-la au poids de ta plaquette : un euro quatre-vingt-onze.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p042",
+   "format": "rush",
+   "texte": "Pour un morceau de beurre nu. Sans marque, sans magasin, sans taxe.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p043",
+   "format": "rush",
+   "texte": "Et toi, pendant ce temps, tu pousses ton chariot.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p044",
+   "format": "rush",
+   "texte": "Sur l'année, les Français ont acheté moins de plaquettes de beurre doux.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p045",
+   "format": "rush",
+   "texte": "Est-ce que c'est à cause du prix ? Le chiffre ne le dit pas.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p046",
+   "format": "rush",
+   "texte": "Depuis deux mille vingt et un, le gras a pris environ soixante-dix centimes par plaquette.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p047",
+   "format": "rush",
+   "texte": "Et ton beurre, au rayon ? À peu près soixante-dix centimes aussi.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p048",
+   "format": "rush",
+   "texte": "Ce que tu as vu grimper sur ton ticket, c'était donc surtout du gras.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p049",
+   "format": "rush",
+   "texte": "Et puis, l'ascenseur redescend. Très vite.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p050",
+   "format": "rush",
+   "texte": "Début février deux mille vingt-six, le même morceau de beurre nu ne vaut plus que…",
+   "ambiance": "suspense",
+   "pause_apres": 0.6
+  },
+  {
+   "id": "p051",
+   "format": "rush",
+   "texte": "quatre-vingt-quinze centimes. En gros, il n'avait pas été aussi bas depuis cinq ans.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p052",
+   "format": "rush",
+   "texte": "Que s'est-il passé ? Dans la revue Réussir, on relève trois éléments.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p053",
+   "format": "rush",
+   "texte": "Un : l'Europe a collecté plus de lait. Deux : elle a fabriqué plus de beurre.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p054",
+   "format": "rush",
+   "texte": "Et trois : les États-Unis ont exporté beaucoup plus de beurre, à bas prix.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p055",
+   "format": "rush",
+   "texte": "Tu te rends compte ? Du beurre américain peut peser jusque sur le marché européen.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p056",
+   "format": "rush",
+   "texte": "Depuis, ça a un peu remonté. Mais on restait loin du sommet, cet été.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p057",
+   "format": "rush",
+   "texte": "Seulement, entre ce morceau nu et ton panier, il y a du monde à payer.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p058",
+   "format": "rush",
+   "texte": "On reprend ta plaquette à deux euros cinquante-neuf. Qui d'autre met la main dessus ?",
+   "ambiance": "humour"
+  },
+  {
+   "id": "p059",
+   "format": "rush",
+   "texte": "Premier suspect : l'État. À ton avis, il prend combien ?",
+   "ambiance": "humour"
+  },
+  {
+   "id": "p060",
+   "format": "rush",
+   "texte": "Treize centimes ? Cinquante centimes ? Ou carrément un euro ?",
+   "ambiance": "humour"
+  },
+  {
+   "id": "p061",
+   "format": "rush",
+   "texte": "Allez, avoue. Tu as choisi la réponse qui énerve.",
+   "ambiance": "humour"
+  },
+  {
+   "id": "p062",
+   "format": "rush",
+   "texte": "C'est treize centimes de TVA. Le beurre est taxé à cinq et demi pour cent.",
+   "ambiance": "humour"
+  },
+  {
+   "id": "p063",
+   "format": "rush",
+   "texte": "Pour une fois, l'État repart avec les miettes. Et même pas beurrées.",
+   "ambiance": "humour"
+  },
+  {
+   "id": "p064",
+   "format": "rush",
+   "texte": "Deuxième suspect : le magasin. Troisième suspect : la laiterie.",
+   "ambiance": "humour"
+  },
+  {
+   "id": "p065",
+   "format": "rush",
+   "texte": "À eux deux, ils se partagent environ quatre-vingt-onze centimes.",
+   "ambiance": "humour"
+  },
+  {
+   "id": "p066",
+   "format": "rush",
+   "texte": "Avec ça, il faut payer l'usine, le froid, les camions, les salaires.",
+   "ambiance": "humour"
+  },
+  {
+   "id": "p067",
+   "format": "rush",
+   "texte": "Reste à savoir lequel des deux prend le plus gros morceau.",
+   "ambiance": "humour"
+  },
+  {
+   "id": "p068",
+   "format": "rush",
+   "texte": "Je parie que tu montres déjà le magasin du doigt.",
+   "ambiance": "humour"
+  },
+  {
+   "id": "p069",
+   "format": "rush",
+   "texte": "Pour deux mille vingt-cinq, je n'ai pas trouvé le détail. Autant te le dire.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p070",
+   "format": "rush",
+   "texte": "Mais pour deux mille vingt-trois, on l'a. Et ce n'est pas celui que tu crois.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p071",
+   "format": "rush",
+   "texte": "En marge brute, la laiterie gardait soixante-neuf centimes. Le magasin, trente-six.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p072",
+   "format": "rush",
+   "texte": "Presque le double pour celle qui fabrique. Affaire classée ? Non.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p073",
+   "format": "rush",
+   "texte": "Parce qu'il faut regarder dans quel sens ça bouge.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p074",
+   "format": "rush",
+   "texte": "Depuis deux mille vingt et un, la marge brute des laiteries a perdu environ quinze centimes.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p075",
+   "format": "rush",
+   "texte": "Celle des magasins a gagné environ douze centimes.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p076",
+   "format": "rush",
+   "texte": "Pendant que ton beurre flambait, les unes ont lâché du terrain, les autres en ont pris.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p077",
+   "format": "rush",
+   "texte": "Attention, marge brute, ce n'est pas de l'argent de poche. Les frais sortent de là.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p078",
+   "format": "rush",
+   "texte": "Mais avoue que ça pique un peu. Et il reste la question qui fâche.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p079",
+   "format": "rush",
+   "texte": "Quand le prix en gros s'effondre, est-ce que ton ticket descend avec lui ?",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p080",
+   "format": "rush",
+   "texte": "J'ai cherché longtemps. Et je vais être très honnête avec toi.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p081",
+   "format": "rush",
+   "texte": "Pour deux mille vingt-six, je n'ai trouvé aucun relevé public du prix de la plaquette.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p082",
+   "format": "rush",
+   "texte": "Donc je n'accuse personne. Ce serait facile, mais ce serait malhonnête.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p083",
+   "format": "rush",
+   "texte": "Toi, par contre, tu peux mener l'enquête. Ressors un vieux ticket, et compare.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p084",
+   "format": "rush",
+   "texte": "Ce qu'on connaît bien, c'est l'année deux mille vingt-cinq.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p085",
+   "format": "rush",
+   "texte": "En moyenne, le beurre en gros a bondi de dix-huit pour cent.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p086",
+   "format": "rush",
+   "texte": "Ta plaquette de beurre doux ? Moins de six pour cent.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p087",
+   "format": "rush",
+   "texte": "Trois fois moins. Comme si quelqu'un avait glissé un coussin au milieu.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p088",
+   "format": "rush",
+   "texte": "Toi, tu n'as pas pris toute la hausse. Et lui, qu'est-ce qu'il a touché ?",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p089",
+   "format": "rush",
+   "texte": "Remonte la route jusqu'à la salle de traite.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p090",
+   "format": "rush",
+   "texte": "Imagine : il est tôt, les vaches attendent, et le lait n'attend pas.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p091",
+   "format": "rush",
+   "texte": "Dernier jeu. Le beurre en gros prend dix-huit pour cent. Et le lait payé à l'éleveur ?",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p092",
+   "format": "rush",
+   "texte": "Dix-huit aussi ? Dix ? Ou seulement cinq ?",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p093",
+   "format": "rush",
+   "texte": "Avant de répondre, ressors la poudre. Je t'avais prévenu.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p094",
+   "format": "rush",
+   "texte": "Cette année-là, pendant que le beurre montait, la poudre baissait.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p095",
+   "format": "rush",
+   "texte": "Un plateau grimpe, l'autre descend. Et le prix du lait dépend des deux.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p096",
+   "format": "rush",
+   "texte": "Et cet été, il s'est passé un truc incroyable.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p097",
+   "format": "rush",
+   "texte": "Avec mille litres de lait, on tirait environ cent quatre-vingt-sept euros de beurre,",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p098",
+   "format": "rush",
+   "texte": "et environ deux cent cinquante-trois euros de poudre.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p099",
+   "format": "rush",
+   "texte": "Tu as bien entendu : ce qu'on croyait être le reste valait plus que le beurre.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p100",
+   "format": "rush",
+   "texte": "Donc, est-ce que l'argent arrive chez celui qui trait la vache ?",
+   "ambiance": "revelation",
+   "pause_apres": 0.5
+  },
+  {
+   "id": "p101",
+   "format": "rush",
+   "texte": "Oui. Mais il arrive très, très amorti.",
+   "ambiance": "revelation"
+  },
+  {
+   "id": "p102",
+   "format": "rush",
+   "texte": "Dix-huit pour cent de plus pour le beurre. Cinq virgule trois pour le lait.",
+   "ambiance": "revelation"
+  },
+  {
+   "id": "p103",
+   "format": "rush",
+   "texte": "Au large, c'est une vague. Quand elle arrive à la ferme, elle mouille les chevilles.",
+   "ambiance": "revelation"
+  },
+  {
+   "id": "p104",
+   "format": "rush",
+   "texte": "À la descente aussi. De juillet à février, le beurre en gros a perdu la moitié.",
+   "ambiance": "revelation"
+  },
+  {
+   "id": "p105",
+   "format": "rush",
+   "texte": "Le lait, lui, a perdu onze pour cent depuis septembre.",
+   "ambiance": "revelation"
+  },
+  {
+   "id": "p106",
+   "format": "rush",
+   "texte": "Le plus étrange ? Reprends les cinq litres et demi de ta plaquette.",
+   "ambiance": "revelation"
+  },
+  {
+   "id": "p107",
+   "format": "rush",
+   "texte": "En deux mille vingt-cinq, ce lait a été payé, en moyenne, environ…",
+   "ambiance": "revelation",
+   "pause_apres": 0.6
+  },
+  {
+   "id": "p108",
+   "format": "rush",
+   "texte": "deux euros quatre-vingt-six. Plus que la plaquette elle-même.",
+   "ambiance": "revelation"
+  },
+  {
+   "id": "p109",
+   "format": "rush",
+   "texte": "Ce n'est pas une erreur : ces litres ont aussi donné un demi-kilo de poudre.",
+   "ambiance": "revelation"
+  },
+  {
+   "id": "p110",
+   "format": "rush",
+   "texte": "Donc, il s'en sort très bien ? Attends.",
+   "ambiance": "revelation"
+  },
+  {
+   "id": "p111",
+   "format": "rush",
+   "texte": "En juillet deux mille vingt-six, mille litres de lait étaient payés environ quatre cent quarante-huit euros.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p112",
+   "format": "rush",
+   "texte": "Le dernier coût moyen que j'ai trouvé, c'est quatre cent quatre-vingt-deux, aides déduites.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p113",
+   "format": "rush",
+   "texte": "Le lait de juillet était donc payé trente-quatre euros en dessous de ce repère.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p114",
+   "format": "rush",
+   "texte": "Le beurre s'envole, le beurre s'écrase. Et cet été, le lait est passé sous ce repère.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p115",
+   "format": "rush",
+   "texte": "Toi, regarde le prix au kilo, avant la marque.",
+   "ambiance": "espoir"
+  },
+  {
+   "id": "p116",
+   "format": "rush",
+   "texte": "Puis le taux de gras. Quatre-vingt-deux pour cent, c'est le beurre classique.",
+   "ambiance": "espoir"
+  },
+  {
+   "id": "p117",
+   "format": "rush",
+   "texte": "L'allégé tourne autour de soixante. Le léger, autour de quarante.",
+   "ambiance": "espoir"
+  },
+  {
+   "id": "p118",
+   "format": "rush",
+   "texte": "Car le gras, c'est soixante-trois pour cent de ton beurre, hors taxes.",
+   "ambiance": "espoir"
+  }
+ ]
+}

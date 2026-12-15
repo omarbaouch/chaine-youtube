@@ -1,0 +1,61 @@
+{
+ "titre": "beurre-rep-2",
+ "scenes": [
+  {
+   "id": "vache2",
+   "texte": "vache2",
+   "recherche": [
+    "cows grazing meadow summer",
+    "dairy cows pasture"
+   ]
+  },
+  {
+   "id": "vache3",
+   "texte": "vache3",
+   "recherche": [
+    "cows barn feeding hay",
+    "dairy cattle barn stable"
+   ]
+  },
+  {
+   "id": "vache4",
+   "texte": "vache4",
+   "recherche": [
+    "cow herd farm aerial",
+    "large dairy farm"
+   ]
+  },
+  {
+   "id": "traite1",
+   "texte": "traite1",
+   "recherche": [
+    "milking machine cow udder",
+    "milking cow"
+   ]
+  },
+  {
+   "id": "traite2",
+   "texte": "traite2",
+   "recherche": [
+    "milking parlour cows",
+    "rotary milking parlor"
+   ]
+  },
+  {
+   "id": "eleveur1",
+   "texte": "eleveur1",
+   "recherche": [
+    "farmer with cows",
+    "farmer petting cow"
+   ]
+  },
+  {
+   "id": "eleveur2",
+   "texte": "eleveur2",
+   "recherche": [
+    "farmer walking barn",
+    "dairy farmer portrait"
+   ]
+  }
+ ]
+}

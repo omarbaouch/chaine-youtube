@@ -1,0 +1,2074 @@
+[
+ {
+  "id": "p001",
+  "partie": 1,
+  "texte": "Soixante-trois pour cent. C'est la part du gras dans le prix de ton beurre,",
+  "ambiance": "tension",
+  "emotion": "choc, puis inquiétude pour ton argent",
+  "visuel": "Plaquette de beurre entamée, papier ouvert, très gros plan",
+  "recherche": [
+   "butter block wrapper close up",
+   "butter stick unwrapped",
+   "butter knife cutting block"
+  ],
+  "faits": [
+   "F2"
+  ],
+  "ecran": "63 %",
+  "source": "OFPM, rapport 2026"
+ },
+ {
+  "id": "p002",
+  "partie": 1,
+  "texte": "le gras du lait, hors taxes, en deux mille vingt-cinq.",
+  "ambiance": "tension",
+  "emotion": "choc, puis inquiétude pour ton argent",
+  "visuel": "Lait versé en filet épais, puis la plaquette à côté",
+  "recherche": [
+   "pouring milk slow motion",
+   "milk splash close up",
+   "fresh cream pouring"
+  ],
+  "faits": [
+   "F2",
+   "F12"
+  ],
+  "ecran": "hors taxes, 2025",
+  "source": "OFPM, rapport 2026"
+ },
+ {
+  "id": "p003",
+  "partie": 1,
+  "texte": "Et entre juillet deux mille vingt-cinq et février deux mille vingt-six,",
+  "ambiance": "tension",
+  "emotion": "choc, puis inquiétude pour ton argent",
+  "visuel": "Gros cubes de beurre ou cartons sur palettes en entrepôt froid",
+  "recherche": [
+   "butter blocks factory",
+   "cold storage warehouse pallets",
+   "butter production line"
+  ],
+  "faits": [
+   "F13",
+   "F14"
+  ],
+  "ecran": "juillet 2025 > février 2026",
+  "source": "Réussir, 05/02/2026 (cotation Atla)"
+ },
+ {
+  "id": "p004",
+  "partie": 1,
+  "texte": "le prix du beurre en gros a été divisé par deux.",
+  "ambiance": "tension",
+  "emotion": "choc, puis inquiétude pour ton argent",
+  "visuel": "Couteau qui tranche net un bloc de beurre en deux",
+  "recherche": [
+   "knife cutting butter in half",
+   "slicing butter block",
+   "butter cut close up"
+  ],
+  "faits": [
+   "F13",
+   "F14"
+  ],
+  "ecran": "÷ 2",
+  "source": "Réussir, 05/02/2026 (cotation Atla)"
+ },
+ {
+  "id": "p005",
+  "partie": 1,
+  "texte": "Toi, tu paies à la caisse. Mais au départ, il y a une vache.",
+  "ambiance": "tension",
+  "emotion": "choc, puis inquiétude pour ton argent",
+  "visuel": "Passage en caisse, puis vache laitière face caméra",
+  "recherche": [
+   "supermarket checkout conveyor",
+   "dairy cow face close up",
+   "cashier scanning groceries"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p006",
+  "partie": 1,
+  "texte": "Alors, quand le beurre s'envole, est-ce que l'argent arrive chez celui qui trait la vache ?",
+  "ambiance": "tension",
+  "emotion": "choc, puis inquiétude pour ton argent",
+  "visuel": "Mains qui branchent la trayeuse sur le pis d'une vache",
+  "recherche": [
+   "farmer milking cow machine",
+   "milking parlor hands",
+   "dairy farmer attaching milking cups"
+  ],
+  "faits": [],
+  "ecran": "Qui touche l'argent ?",
+  "source": ""
+ },
+ {
+  "id": "p007",
+  "partie": 1,
+  "texte": "Attention : la réponse facile est fausse. Et la vraie paraît presque absurde.",
+  "ambiance": "tension",
+  "emotion": "choc, puis inquiétude pour ton argent",
+  "visuel": "Silhouette d'un éleveur de dos, dans l'étable",
+  "recherche": [
+   "farmer walking barn cows",
+   "dairy barn aisle",
+   "farmer silhouette barn"
+  ],
+  "faits": [],
+  "ecran": "?",
+  "source": ""
+ },
+ {
+  "id": "p008",
+  "partie": 1,
+  "texte": "Mets-toi devant le rayon frais, la main sur une plaquette de deux cent cinquante grammes.",
+  "ambiance": "tension",
+  "emotion": "choc, puis inquiétude pour ton argent",
+  "visuel": "Main qui prend un produit au rayon frais du supermarché",
+  "recherche": [
+   "hand taking product supermarket fridge",
+   "supermarket dairy aisle",
+   "shopping refrigerated shelf"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p009",
+  "partie": 1,
+  "texte": "En deux mille vingt-cinq, elle coûtait en moyenne deux euros cinquante-neuf.",
+  "ambiance": "tension",
+  "emotion": "choc, puis inquiétude pour ton argent",
+  "visuel": "Plaquette de beurre posée avec quelques pièces d'euro",
+  "recherche": [
+   "euro coins table",
+   "butter block on table",
+   "euro coins counting hand"
+  ],
+  "faits": [
+   "F1"
+  ],
+  "ecran": "2,59 €",
+  "source": "OFPM, rapport 2026"
+ },
+ {
+  "id": "p010",
+  "partie": 1,
+  "texte": "Là-dedans, le gras du lait pèse à lui seul un euro cinquante-quatre.",
+  "ambiance": "tension",
+  "emotion": "choc, puis inquiétude pour ton argent",
+  "visuel": "La plaquette, part de gras éclairée en orange (63 % du hors taxes)",
+  "recherche": [
+   "butter block top view",
+   "butter slices wooden board",
+   "butter texture macro"
+  ],
+  "faits": [
+   "F1",
+   "F2"
+  ],
+  "ecran": "1,54 €",
+  "source": "Calcul d’après OFPM 2026"
+ },
+ {
+  "id": "p011",
+  "partie": 1,
+  "texte": "Plus de la moitié de ton argent, pour une matière que tu ne vois même pas.",
+  "ambiance": "tension",
+  "emotion": "choc, puis inquiétude pour ton argent",
+  "visuel": "Verre de lait plein, à contre-jour",
+  "recherche": [
+   "glass of milk close up",
+   "milk glass backlight",
+   "milk bottle glass"
+  ],
+  "faits": [
+   "F1",
+   "F2"
+  ],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p012",
+  "partie": 1,
+  "texte": "Tu te dis : cette somme, c'est ce que gagne l'éleveur.",
+  "ambiance": "tension",
+  "emotion": "choc, puis inquiétude pour ton argent",
+  "visuel": "Éleveur au milieu de ses vaches",
+  "recherche": [
+   "dairy farmer with cows",
+   "farmer cowshed portrait",
+   "farmer feeding cows"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p013",
+  "partie": 1,
+  "texte": "C'est le piège. Lui, il ne vend pas du gras. Il vend du lait entier.",
+  "ambiance": "suspense",
+  "emotion": "curiosité, envie de jouer",
+  "visuel": "Lait cru qui coule dans la cuve de la ferme",
+  "recherche": [
+   "milk tank dairy farm",
+   "raw milk stainless steel tank",
+   "milk flowing pipe farm"
+  ],
+  "faits": [
+   "F12"
+  ],
+  "ecran": "lait entier",
+  "source": ""
+ },
+ {
+  "id": "p014",
+  "partie": 1,
+  "texte": "Et ça change tout, pour les neuf foyers sur dix qui achètent du beurre.",
+  "ambiance": "suspense",
+  "emotion": "curiosité, envie de jouer",
+  "visuel": "Beurrier sur une table de petit déjeuner en famille",
+  "recherche": [
+   "family breakfast table bread butter",
+   "butter dish breakfast",
+   "french breakfast table"
+  ],
+  "faits": [
+   "F30"
+  ],
+  "ecran": "89 % des foyers en 2025",
+  "source": "FranceAgriMer, consommation 2025"
+ },
+ {
+  "id": "p015",
+  "partie": 1,
+  "texte": "Pour comprendre le piège, un petit jeu.",
+  "ambiance": "suspense",
+  "emotion": "curiosité, envie de jouer",
+  "visuel": "Plaquette de beurre seule, entourée de bouteilles vides",
+  "recherche": [
+   "empty glass milk bottles",
+   "butter on kitchen table",
+   "milk bottles row"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p016",
+  "partie": 1,
+  "texte": "Combien de litres de lait faut-il, à ton avis, pour fabriquer une seule plaquette ?",
+  "ambiance": "suspense",
+  "emotion": "curiosité, envie de jouer",
+  "visuel": "Bouteilles de lait alignées derrière une plaquette",
+  "recherche": [
+   "milk bottles row",
+   "milk bottling line",
+   "bottles of milk table"
+  ],
+  "faits": [],
+  "ecran": "Combien de litres ?",
+  "source": ""
+ },
+ {
+  "id": "p017",
+  "partie": 1,
+  "texte": "Un litre ? Trois litres ? Ou plus de cinq ?",
+  "ambiance": "suspense",
+  "emotion": "curiosité, envie de jouer",
+  "visuel": "Trois groupes de bouteilles de lait, un par choix",
+  "recherche": [
+   "milk bottles table",
+   "milk bottle isolated",
+   "milk cartons shelf"
+  ],
+  "faits": [],
+  "ecran": "A. 1 litre / B. 3 litres / C. Plus de 5",
+  "source": ""
+ },
+ {
+  "id": "p018",
+  "partie": 1,
+  "texte": "Choisis vite. Parce que tout le reste de l'enquête tient dans ces bouteilles.",
+  "ambiance": "suspense",
+  "emotion": "curiosité, envie de jouer",
+  "visuel": "Travelling serré sur des bouteilles de lait en verre",
+  "recherche": [
+   "glass milk bottles close up",
+   "milk bottle pouring",
+   "dairy bottles conveyor"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p019",
+  "partie": 2,
+  "texte": "Plus de cinq. Cinq litres et demi, environ. Pour une seule petite plaquette.",
+  "ambiance": "emerveillement",
+  "emotion": "surprise, puis émerveillement devant la fabrication",
+  "visuel": "Bouteilles de lait alignées devant une seule plaquette",
+  "recherche": [
+   "milk bottles and butter",
+   "butter and milk on table",
+   "glass bottles milk row"
+  ],
+  "faits": [
+   "F7",
+   "F8",
+   "F9"
+  ],
+  "ecran": "5,5 litres",
+  "source": "Calcul d’après OFPM 2026 et INRAE"
+ },
+ {
+  "id": "p020",
+  "partie": 2,
+  "texte": "Où est passé tout le reste ? Suis le lait.",
+  "ambiance": "emerveillement",
+  "emotion": "surprise, puis émerveillement devant la fabrication",
+  "visuel": "Lait qui file dans un tuyau transparent de salle de traite",
+  "recherche": [
+   "milk flowing transparent pipe",
+   "milking machine tube milk",
+   "milk pipeline dairy"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p021",
+  "partie": 2,
+  "texte": "Quand il arrive de la ferme, le gras est partout dedans, en gouttes minuscules.",
+  "ambiance": "emerveillement",
+  "emotion": "surprise, puis émerveillement devant la fabrication",
+  "visuel": "Camion-citerne de lait, puis surface du lait en macro",
+  "recherche": [
+   "milk tanker truck",
+   "milk surface macro",
+   "milk drops macro"
+  ],
+  "faits": [
+   "F26"
+  ],
+  "ecran": "des globules de gras",
+  "source": "INRAE, STLO Rennes"
+ },
+ {
+  "id": "p022",
+  "partie": 2,
+  "texte": "Première étape : on le fait tourner à toute vitesse, dans une centrifugeuse.",
+  "ambiance": "emerveillement",
+  "emotion": "surprise, puis émerveillement devant la fabrication",
+  "visuel": "Écrémeuse centrifuge en inox dans une laiterie",
+  "recherche": [
+   "cream separator machine",
+   "dairy centrifuge stainless steel",
+   "milk separator"
+  ],
+  "faits": [
+   "F26"
+  ],
+  "ecran": "1. Centrifuger",
+  "source": "INRAE, STLO Rennes"
+ },
+ {
+  "id": "p023",
+  "partie": 2,
+  "texte": "D'un côté sort la crème. De l'autre, le lait écrémé.",
+  "ambiance": "emerveillement",
+  "emotion": "surprise, puis émerveillement devant la fabrication",
+  "visuel": "Écrémeuse à deux becs, crème et lait qui coulent",
+  "recherche": [
+   "cream separator two spouts",
+   "cream pouring bowl",
+   "skimmed milk pouring"
+  ],
+  "faits": [
+   "F26"
+  ],
+  "ecran": "crème / lait écrémé",
+  "source": "INRAE, STLO Rennes"
+ },
+ {
+  "id": "p024",
+  "partie": 2,
+  "texte": "De tes cinq litres et demi, il ne reste qu'un gros bol de crème.",
+  "ambiance": "emerveillement",
+  "emotion": "surprise, puis émerveillement devant la fabrication",
+  "visuel": "Bol de crème épaisse, cuillère qui la soulève",
+  "recherche": [
+   "thick cream bowl spoon",
+   "heavy cream bowl",
+   "fresh cream close up"
+  ],
+  "faits": [
+   "F11"
+  ],
+  "ecran": "500 à 700 g de crème",
+  "source": "Calcul d’après INRAE, STLO Rennes"
+ },
+ {
+  "id": "p025",
+  "partie": 2,
+  "texte": "On la pasteurise. Puis on y met des ferments lactiques, un peu comme pour un yaourt.",
+  "ambiance": "emerveillement",
+  "emotion": "surprise, puis émerveillement devant la fabrication",
+  "visuel": "Cuves inox de laiterie avec vapeur et agitateur",
+  "recherche": [
+   "dairy plant stainless steel vats",
+   "pasteurization tank dairy",
+   "dairy factory worker tank"
+  ],
+  "faits": [
+   "F26"
+  ],
+  "ecran": "2. Pasteuriser, ensemencer",
+  "source": "INRAE, STLO Rennes"
+ },
+ {
+  "id": "p026",
+  "partie": 2,
+  "texte": "Ensuite vient la baratte. Elle secoue, elle retourne, elle insiste.",
+  "ambiance": "emerveillement",
+  "emotion": "surprise, puis émerveillement devant la fabrication",
+  "visuel": "Baratte en mouvement, en bois ou en inox",
+  "recherche": [
+   "butter churn",
+   "butter churning machine",
+   "traditional butter making"
+  ],
+  "faits": [
+   "F26"
+  ],
+  "ecran": "3. Baratter",
+  "source": "INRAE, STLO Rennes"
+ },
+ {
+  "id": "p027",
+  "partie": 2,
+  "texte": "Et là, sous tes yeux, la crème change de vie.",
+  "ambiance": "emerveillement",
+  "emotion": "surprise, puis émerveillement devant la fabrication",
+  "visuel": "Crème fouettée qui se sépare et forme des grains",
+  "recherche": [
+   "cream turning into butter",
+   "whipping cream mixer close up",
+   "butter grains churning"
+  ],
+  "faits": [
+   "F26"
+  ],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p028",
+  "partie": 2,
+  "texte": "Les gouttes de gras se collent entre elles, et un liquide s'échappe : le babeurre.",
+  "ambiance": "emerveillement",
+  "emotion": "surprise, puis émerveillement devant la fabrication",
+  "visuel": "Grains de beurre et babeurre qui s'écoule",
+  "recherche": [
+   "buttermilk draining butter",
+   "homemade butter straining",
+   "washing butter grains"
+  ],
+  "faits": [
+   "F26"
+  ],
+  "ecran": "le babeurre",
+  "source": "INRAE, STLO Rennes"
+ },
+ {
+  "id": "p029",
+  "partie": 2,
+  "texte": "Ce qui reste est jaune, ferme, brillant. C'est du beurre.",
+  "ambiance": "emerveillement",
+  "emotion": "surprise, puis émerveillement devant la fabrication",
+  "visuel": "Motte de beurre frais lissée à la spatule",
+  "recherche": [
+   "fresh butter mound",
+   "butter paddles shaping",
+   "butter spatula wooden"
+  ],
+  "faits": [
+   "F26"
+  ],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p030",
+  "partie": 2,
+  "texte": "Quatre-vingt-deux pour cent de gras, un peu d'eau, et presque rien d'autre.",
+  "ambiance": "emerveillement",
+  "emotion": "surprise, puis émerveillement devant la fabrication",
+  "visuel": "Copeau de beurre qui se soulève sous le couteau",
+  "recherche": [
+   "butter curl knife macro",
+   "butter shaving close up",
+   "spreading butter macro"
+  ],
+  "faits": [
+   "F27"
+  ],
+  "ecran": "82 % de gras",
+  "source": "INRAE, STLO Rennes"
+ },
+ {
+  "id": "p031",
+  "partie": 2,
+  "texte": "C'est beau. Sauf qu'on a oublié quelque chose dans la cuve d'à côté.",
+  "ambiance": "suspense",
+  "emotion": "mystère, pièce qui manque",
+  "visuel": "Cuve inox ouverte remplie de lait blanc",
+  "recherche": [
+   "milk vat dairy factory",
+   "open milk tank stirring",
+   "cheese factory milk vat"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p032",
+  "partie": 2,
+  "texte": "Le lait écrémé. Presque tout le liquide du départ, et on n'y pense jamais.",
+  "ambiance": "suspense",
+  "emotion": "mystère, pièce qui manque",
+  "visuel": "Lait écrémé fluide versé dans un grand récipient",
+  "recherche": [
+   "skim milk pouring",
+   "milk pouring steel bucket",
+   "milk jug pouring"
+  ],
+  "faits": [
+   "F7",
+   "F26"
+  ],
+  "ecran": "le lait écrémé",
+  "source": ""
+ },
+ {
+  "id": "p033",
+  "partie": 2,
+  "texte": "Il ne disparaît pas. On le sèche, et il devient de la poudre.",
+  "ambiance": "suspense",
+  "emotion": "mystère, pièce qui manque",
+  "visuel": "Poudre de lait qui tombe en pluie d'une cuillère",
+  "recherche": [
+   "milk powder falling spoon",
+   "powdered milk close up",
+   "milk powder scoop"
+  ],
+  "faits": [
+   "F7"
+  ],
+  "ecran": "poudre de lait",
+  "source": "OFPM, rapport 2026"
+ },
+ {
+  "id": "p034",
+  "partie": 2,
+  "texte": "Avec ta plaquette, tu fabriques donc aussi un demi-kilo de poudre de lait.",
+  "ambiance": "suspense",
+  "emotion": "mystère, pièce qui manque",
+  "visuel": "Tas de poudre de lait à côté d'une plaquette",
+  "recherche": [
+   "powdered milk pile",
+   "milk powder bowl",
+   "white powder heap wooden table"
+  ],
+  "faits": [
+   "F10"
+  ],
+  "ecran": "+ 500 g de poudre",
+  "source": "Calcul d’après OFPM 2026 et INRAE"
+ },
+ {
+  "id": "p035",
+  "partie": 2,
+  "texte": "Deux fois le poids de ton beurre. Tu le savais, toi ?",
+  "ambiance": "suspense",
+  "emotion": "mystère, pièce qui manque",
+  "visuel": "Balance de cuisine avec de la poudre blanche dessus",
+  "recherche": [
+   "kitchen scale white powder",
+   "weighing flour scale",
+   "milk powder measuring"
+  ],
+  "faits": [
+   "F10"
+  ],
+  "ecran": "x 2",
+  "source": "Calcul d’après OFPM 2026 et INRAE"
+ },
+ {
+  "id": "p036",
+  "partie": 2,
+  "texte": "Voilà le secret de l'affaire : une traite, deux produits, deux prix.",
+  "ambiance": "suspense",
+  "emotion": "mystère, pièce qui manque",
+  "visuel": "Écran partagé : beurre d'un côté, poudre de l'autre",
+  "recherche": [
+   "butter block isolated",
+   "milk powder spoon",
+   "cow milking machine"
+  ],
+  "faits": [
+   "F7",
+   "F12"
+  ],
+  "ecran": "1 traite, 2 produits",
+  "source": "OFPM, rapport 2026"
+ },
+ {
+  "id": "p037",
+  "partie": 2,
+  "texte": "Retiens bien cette poudre. Elle n'a l'air de rien, mais elle va tout renverser.",
+  "ambiance": "suspense",
+  "emotion": "mystère, pièce qui manque",
+  "visuel": "Main qui laisse filer de la poudre entre les doigts",
+  "recherche": [
+   "powder falling slow motion",
+   "milk powder dust",
+   "hand sprinkling powder"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p038",
+  "partie": 2,
+  "texte": "Et pendant que tu la surveilles, le prix du beurre, lui, s'emballe.",
+  "ambiance": "suspense",
+  "emotion": "mystère, pièce qui manque",
+  "visuel": "Palettes de cartons qui défilent en entrepôt frigorifique",
+  "recherche": [
+   "forklift cold warehouse",
+   "boxes conveyor belt food factory",
+   "butter packaging machine"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p039",
+  "partie": 3,
+  "texte": "Juillet deux mille vingt-cinq. Le beurre en gros touche son sommet de l'année.",
+  "ambiance": "tension",
+  "emotion": "anxiété pour ton budget",
+  "visuel": "Blocs de beurre industriels sortant d'une machine",
+  "recherche": [
+   "butter factory machine",
+   "industrial butter block",
+   "butter production line"
+  ],
+  "faits": [
+   "F13"
+  ],
+  "ecran": "juillet 2025",
+  "source": "Réussir, 05/02/2026 (cotation Atla)"
+ },
+ {
+  "id": "p040",
+  "partie": 3,
+  "texte": "Sept mille six cent quarante euros la tonne. Une tonne, ça ne te parle pas ?",
+  "ambiance": "tension",
+  "emotion": "anxiété pour ton budget",
+  "visuel": "Palette de cartons pesée en entrepôt",
+  "recherche": [
+   "pallet boxes warehouse",
+   "pallet jack cold storage",
+   "industrial scale pallet"
+  ],
+  "faits": [
+   "F13"
+  ],
+  "ecran": "7 640 € la tonne",
+  "source": "Réussir, 05/02/2026 (cotation Atla)"
+ },
+ {
+  "id": "p041",
+  "partie": 3,
+  "texte": "Alors ramène-la au poids de ta plaquette : un euro quatre-vingt-onze.",
+  "ambiance": "tension",
+  "emotion": "anxiété pour ton budget",
+  "visuel": "Plaquette de beurre sur une balance de cuisine",
+  "recherche": [
+   "butter kitchen scale",
+   "weighing butter",
+   "butter piece on scale"
+  ],
+  "faits": [
+   "F13"
+  ],
+  "ecran": "1,91 € les 250 g, en gros",
+  "source": "Calcul d’après Réussir, 05/02/2026 (cotation Atla)"
+ },
+ {
+  "id": "p042",
+  "partie": 3,
+  "texte": "Pour un morceau de beurre nu. Sans marque, sans magasin, sans taxe.",
+  "ambiance": "tension",
+  "emotion": "anxiété pour ton budget",
+  "visuel": "Cube de beurre sans emballage, fond sombre",
+  "recherche": [
+   "butter cube dark background",
+   "unwrapped butter block",
+   "plain butter piece"
+  ],
+  "faits": [
+   "F13"
+  ],
+  "ecran": "le beurre nu",
+  "source": ""
+ },
+ {
+  "id": "p043",
+  "partie": 3,
+  "texte": "Et toi, pendant ce temps, tu pousses ton chariot.",
+  "ambiance": "tension",
+  "emotion": "anxiété pour ton budget",
+  "visuel": "Chariot poussé entre deux rayons, vue subjective",
+  "recherche": [
+   "pushing shopping cart pov",
+   "supermarket aisle cart",
+   "shopping trolley wheels"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p044",
+  "partie": 3,
+  "texte": "Sur l'année, les Français ont acheté moins de plaquettes de beurre doux.",
+  "ambiance": "tension",
+  "emotion": "anxiété pour ton budget",
+  "visuel": "Rayon beurre et crèmerie, client qui hésite",
+  "recherche": [
+   "supermarket dairy shelf customer",
+   "woman choosing dairy supermarket",
+   "refrigerated aisle shopper"
+  ],
+  "faits": [
+   "F3"
+  ],
+  "ecran": "- 5,6 % en volume, 2025",
+  "source": "FranceAgriMer, consommation 2025"
+ },
+ {
+  "id": "p045",
+  "partie": 3,
+  "texte": "Est-ce que c'est à cause du prix ? Le chiffre ne le dit pas.",
+  "ambiance": "tension",
+  "emotion": "anxiété pour ton budget",
+  "visuel": "Client qui lit une étiquette au rayon frais",
+  "recherche": [
+   "customer reading label supermarket",
+   "man checking product label",
+   "reading food packaging"
+  ],
+  "faits": [
+   "F3"
+  ],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p046",
+  "partie": 3,
+  "texte": "Depuis deux mille vingt et un, le gras a pris environ soixante-dix centimes par plaquette.",
+  "ambiance": "tension",
+  "emotion": "anxiété pour ton budget",
+  "visuel": "Crème qui monte dans un pot gradué",
+  "recherche": [
+   "cream jar glass",
+   "pouring cream measuring cup",
+   "cream pitcher"
+  ],
+  "faits": [
+   "F5"
+  ],
+  "ecran": "+ 70 centimes depuis 2021",
+  "source": "Calcul d’après WikiAgri (OFPM 2026)"
+ },
+ {
+  "id": "p047",
+  "partie": 3,
+  "texte": "Et ton beurre, au rayon ? À peu près soixante-dix centimes aussi.",
+  "ambiance": "tension",
+  "emotion": "anxiété pour ton budget",
+  "visuel": "Pièces d'euro empilées devant une plaquette",
+  "recherche": [
+   "stack of euro coins",
+   "coins pile growing",
+   "euro cents hand"
+  ],
+  "faits": [
+   "F5"
+  ],
+  "ecran": "+ 70 centimes aussi, depuis 2021",
+  "source": "Calcul d’après WikiAgri (OFPM 2026)"
+ },
+ {
+  "id": "p048",
+  "partie": 3,
+  "texte": "Ce que tu as vu grimper sur ton ticket, c'était donc surtout du gras.",
+  "ambiance": "tension",
+  "emotion": "anxiété pour ton budget",
+  "visuel": "Beurre qui fond et mousse dans une poêle",
+  "recherche": [
+   "butter melting pan",
+   "melted butter bubbling",
+   "butter frying pan close up"
+  ],
+  "faits": [
+   "F5"
+  ],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p049",
+  "partie": 3,
+  "texte": "Et puis, l'ascenseur redescend. Très vite.",
+  "ambiance": "suspense",
+  "emotion": "vertige de la chute",
+  "visuel": "Morceau de beurre qui glisse et fond dans une poêle chaude",
+  "recherche": [
+   "butter sliding hot pan",
+   "butter melting time lapse",
+   "melting butter slow motion"
+  ],
+  "faits": [
+   "F14"
+  ],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p050",
+  "partie": 3,
+  "texte": "Début février deux mille vingt-six, le même morceau de beurre nu ne vaut plus que…",
+  "ambiance": "suspense",
+  "emotion": "vertige de la chute",
+  "visuel": "Le même cube de beurre, zoom lent",
+  "recherche": [
+   "butter cube close up",
+   "butter block plain",
+   "butter on paper"
+  ],
+  "faits": [
+   "F14"
+  ],
+  "ecran": "?",
+  "source": "Réussir, 05/02/2026 (cotation Atla)"
+ },
+ {
+  "id": "p051",
+  "partie": 3,
+  "texte": "quatre-vingt-quinze centimes. En gros, il n'avait pas été aussi bas depuis cinq ans.",
+  "ambiance": "suspense",
+  "emotion": "vertige de la chute",
+  "visuel": "Quelques pièces de centimes près d'un morceau de beurre",
+  "recherche": [
+   "euro cent coins close up",
+   "small change coins",
+   "coins falling table"
+  ],
+  "faits": [
+   "F14"
+  ],
+  "ecran": "0,95 € les 250 g, en gros",
+  "source": "Calcul d’après Réussir, 05/02/2026 (cotation Atla)"
+ },
+ {
+  "id": "p052",
+  "partie": 3,
+  "texte": "Que s'est-il passé ? Dans la revue Réussir, on relève trois éléments.",
+  "ambiance": "suspense",
+  "emotion": "vertige de la chute",
+  "visuel": "Presse agricole posée sur une table, café à côté",
+  "recherche": [
+   "newspaper reading farmer",
+   "newspaper coffee table",
+   "reading newspaper hands"
+  ],
+  "faits": [
+   "F14"
+  ],
+  "ecran": "3 éléments",
+  "source": "Réussir, 05/02/2026 (cotation Atla)"
+ },
+ {
+  "id": "p053",
+  "partie": 3,
+  "texte": "Un : l'Europe a collecté plus de lait. Deux : elle a fabriqué plus de beurre.",
+  "ambiance": "suspense",
+  "emotion": "vertige de la chute",
+  "visuel": "Camion-citerne de lait sur une route de campagne",
+  "recherche": [
+   "milk truck road countryside",
+   "milk tanker collecting farm",
+   "dairy truck"
+  ],
+  "faits": [
+   "F14"
+  ],
+  "ecran": "1. plus de lait  2. plus de beurre",
+  "source": "Réussir, 05/02/2026 (cotation Atla)"
+ },
+ {
+  "id": "p054",
+  "partie": 3,
+  "texte": "Et trois : les États-Unis ont exporté beaucoup plus de beurre, à bas prix.",
+  "ambiance": "suspense",
+  "emotion": "vertige de la chute",
+  "visuel": "Porte-conteneurs vu du ciel",
+  "recherche": [
+   "container ship aerial",
+   "cargo port containers",
+   "container ship ocean"
+  ],
+  "faits": [
+   "F14"
+  ],
+  "ecran": "3. le beurre américain",
+  "source": "Réussir, 05/02/2026 (cotation Atla)"
+ },
+ {
+  "id": "p055",
+  "partie": 3,
+  "texte": "Tu te rends compte ? Du beurre américain peut peser jusque sur le marché européen.",
+  "ambiance": "suspense",
+  "emotion": "vertige de la chute",
+  "visuel": "Troupeau de vaches laitières dans un grand élevage américain",
+  "recherche": [
+   "holstein cows large farm",
+   "american dairy farm",
+   "cows feeding row barn"
+  ],
+  "faits": [
+   "F14"
+  ],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p056",
+  "partie": 3,
+  "texte": "Depuis, ça a un peu remonté. Mais on restait loin du sommet, cet été.",
+  "ambiance": "suspense",
+  "emotion": "vertige de la chute",
+  "visuel": "Vaches au pré en plein été",
+  "recherche": [
+   "cows grazing summer field",
+   "dairy cows meadow",
+   "cows green pasture sunny"
+  ],
+  "faits": [
+   "F15",
+   "F16"
+  ],
+  "ecran": "environ 4 200 € la tonne, août 2026",
+  "source": "Pleinchamp, conjoncture août 2026"
+ },
+ {
+  "id": "p057",
+  "partie": 3,
+  "texte": "Seulement, entre ce morceau nu et ton panier, il y a du monde à payer.",
+  "ambiance": "suspense",
+  "emotion": "vertige de la chute",
+  "visuel": "Ligne d'emballage de produits laitiers",
+  "recherche": [
+   "dairy packaging line",
+   "food packaging machine",
+   "supermarket worker stocking fridge"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p058",
+  "partie": 4,
+  "texte": "On reprend ta plaquette à deux euros cinquante-neuf. Qui d'autre met la main dessus ?",
+  "ambiance": "humour",
+  "emotion": "amusement, complicité",
+  "visuel": "Plusieurs mains qui se servent autour d'un beurrier",
+  "recherche": [
+   "hands reaching food table",
+   "butter dish table hands",
+   "sharing bread butter"
+  ],
+  "faits": [
+   "F1"
+  ],
+  "ecran": "2,59 € en 2025",
+  "source": "OFPM, rapport 2026"
+ },
+ {
+  "id": "p059",
+  "partie": 4,
+  "texte": "Premier suspect : l'État. À ton avis, il prend combien ?",
+  "ambiance": "humour",
+  "emotion": "amusement, complicité",
+  "visuel": "Façade du ministère de l'Économie à Bercy",
+  "recherche": [
+   "Ministère de l'Économie Bercy Paris",
+   "Paris government building",
+   "french flag building"
+  ],
+  "faits": [],
+  "ecran": "Suspect n° 1 : l'État",
+  "source": ""
+ },
+ {
+  "id": "p060",
+  "partie": 4,
+  "texte": "Treize centimes ? Cinquante centimes ? Ou carrément un euro ?",
+  "ambiance": "humour",
+  "emotion": "amusement, complicité",
+  "visuel": "Pièces de 10 et 50 centimes, puis 1 euro",
+  "recherche": [
+   "one euro coin macro",
+   "fifty cent euro coin",
+   "euro coins close up"
+  ],
+  "faits": [],
+  "ecran": "A. 13 c / B. 50 c / C. 1 €",
+  "source": ""
+ },
+ {
+  "id": "p061",
+  "partie": 4,
+  "texte": "Allez, avoue. Tu as choisi la réponse qui énerve.",
+  "ambiance": "humour",
+  "emotion": "amusement, complicité",
+  "visuel": "Personne qui grimace devant son ticket de caisse",
+  "recherche": [
+   "man shocked receipt",
+   "woman surprised grocery bill",
+   "person checking receipt"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p062",
+  "partie": 4,
+  "texte": "C'est treize centimes de TVA. Le beurre est taxé à cinq et demi pour cent.",
+  "ambiance": "humour",
+  "emotion": "amusement, complicité",
+  "visuel": "Ligne de TVA sur un ticket de caisse, gros plan",
+  "recherche": [
+   "receipt close up tax",
+   "supermarket receipt macro",
+   "cash register display"
+  ],
+  "faits": [
+   "F1"
+  ],
+  "ecran": "13 centimes de TVA",
+  "source": "Calcul d’après OFPM 2026"
+ },
+ {
+  "id": "p063",
+  "partie": 4,
+  "texte": "Pour une fois, l'État repart avec les miettes. Et même pas beurrées.",
+  "ambiance": "humour",
+  "emotion": "amusement, complicité",
+  "visuel": "Miettes de pain sur une planche, à côté du beurre",
+  "recherche": [
+   "bread crumbs table",
+   "baguette crumbs cutting board",
+   "bread crumbs close up"
+  ],
+  "faits": [
+   "F1"
+  ],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p064",
+  "partie": 4,
+  "texte": "Deuxième suspect : le magasin. Troisième suspect : la laiterie.",
+  "ambiance": "humour",
+  "emotion": "amusement, complicité",
+  "visuel": "Devanture de supermarché, puis usine laitière",
+  "recherche": [
+   "supermarket exterior entrance",
+   "dairy factory exterior",
+   "milk processing plant"
+  ],
+  "faits": [
+   "F1"
+  ],
+  "ecran": "Suspects n° 2 et n° 3",
+  "source": ""
+ },
+ {
+  "id": "p065",
+  "partie": 4,
+  "texte": "À eux deux, ils se partagent environ quatre-vingt-onze centimes.",
+  "ambiance": "humour",
+  "emotion": "amusement, complicité",
+  "visuel": "Tas de pièces séparé en deux par une main",
+  "recherche": [
+   "splitting coins hands",
+   "euro coins two piles",
+   "counting coins table"
+  ],
+  "faits": [
+   "F1",
+   "F2"
+  ],
+  "ecran": "0,91 € à deux",
+  "source": "Calcul d’après OFPM 2026"
+ },
+ {
+  "id": "p066",
+  "partie": 4,
+  "texte": "Avec ça, il faut payer l'usine, le froid, les camions, les salaires.",
+  "ambiance": "humour",
+  "emotion": "amusement, complicité",
+  "visuel": "Ouvriers en charlotte sur une chaîne laitière",
+  "recherche": [
+   "dairy factory workers",
+   "food factory worker hairnet",
+   "refrigerated truck loading"
+  ],
+  "faits": [
+   "F5"
+  ],
+  "ecran": "marge brute",
+  "source": ""
+ },
+ {
+  "id": "p067",
+  "partie": 4,
+  "texte": "Reste à savoir lequel des deux prend le plus gros morceau.",
+  "ambiance": "humour",
+  "emotion": "amusement, complicité",
+  "visuel": "Couteau qui coupe deux parts inégales dans le beurre",
+  "recherche": [
+   "cutting butter knife",
+   "butter slices unequal",
+   "butter slice close up"
+  ],
+  "faits": [],
+  "ecran": "Magasin ou laiterie ?",
+  "source": ""
+ },
+ {
+  "id": "p068",
+  "partie": 4,
+  "texte": "Je parie que tu montres déjà le magasin du doigt.",
+  "ambiance": "humour",
+  "emotion": "amusement, complicité",
+  "visuel": "Allée de supermarché, caisses au loin",
+  "recherche": [
+   "supermarket aisle wide",
+   "supermarket checkout wide",
+   "grocery store interior"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p069",
+  "partie": 4,
+  "texte": "Pour deux mille vingt-cinq, je n'ai pas trouvé le détail. Autant te le dire.",
+  "ambiance": "colere",
+  "emotion": "doute, puis agacement juste et mesuré",
+  "visuel": "Pile de rapports et de feuilles sur un bureau",
+  "recherche": [
+   "stack of documents desk",
+   "reading report papers",
+   "person searching files"
+  ],
+  "faits": [],
+  "ecran": "partage 2025 : non trouvé",
+  "source": ""
+ },
+ {
+  "id": "p070",
+  "partie": 4,
+  "texte": "Mais pour deux mille vingt-trois, on l'a. Et ce n'est pas celui que tu crois.",
+  "ambiance": "colere",
+  "emotion": "doute, puis agacement juste et mesuré",
+  "visuel": "Doigt qui suit une ligne dans un rapport",
+  "recherche": [
+   "finger pointing document",
+   "highlighting report",
+   "reading document close up"
+  ],
+  "faits": [],
+  "ecran": "année 2023",
+  "source": ""
+ },
+ {
+  "id": "p071",
+  "partie": 4,
+  "texte": "En marge brute, la laiterie gardait soixante-neuf centimes. Le magasin, trente-six.",
+  "ambiance": "colere",
+  "emotion": "doute, puis agacement juste et mesuré",
+  "visuel": "Laiterie d'un côté, rayon frais de l'autre",
+  "recherche": [
+   "dairy plant interior",
+   "supermarket dairy fridge",
+   "dairy processing machines"
+  ],
+  "faits": [
+   "F5 (tableau 2023, §1)"
+  ],
+  "ecran": "2023 : laiterie 69 c, magasin 36 c (marges brutes)",
+  "source": "Calcul d’après OFPM 2024 (année 2023)"
+ },
+ {
+  "id": "p072",
+  "partie": 4,
+  "texte": "Presque le double pour celle qui fabrique. Affaire classée ? Non.",
+  "ambiance": "colere",
+  "emotion": "doute, puis agacement juste et mesuré",
+  "visuel": "Machine qui emballe des plaquettes de beurre",
+  "recherche": [
+   "butter wrapping machine",
+   "butter packaging factory",
+   "dairy products conveyor"
+  ],
+  "faits": [
+   "F5 (tableau 2023, §1)"
+  ],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p073",
+  "partie": 4,
+  "texte": "Parce qu'il faut regarder dans quel sens ça bouge.",
+  "ambiance": "colere",
+  "emotion": "doute, puis agacement juste et mesuré",
+  "visuel": "Balance à plateaux ancienne qui bascule",
+  "recherche": [
+   "vintage balance scale",
+   "old kitchen scale weights",
+   "scale tipping"
+  ],
+  "faits": [],
+  "ecran": "Dans quel sens ?",
+  "source": ""
+ },
+ {
+  "id": "p074",
+  "partie": 4,
+  "texte": "Depuis deux mille vingt et un, la marge brute des laiteries a perdu environ quinze centimes.",
+  "ambiance": "colere",
+  "emotion": "doute, puis agacement juste et mesuré",
+  "visuel": "Couloir d'usine laitière, cuves inox",
+  "recherche": [
+   "dairy factory tanks",
+   "stainless steel tanks factory",
+   "milk plant worker"
+  ],
+  "faits": [
+   "F5"
+  ],
+  "ecran": "laiteries : - 15 c depuis 2021",
+  "source": "Calcul d’après WikiAgri (OFPM 2026)"
+ },
+ {
+  "id": "p075",
+  "partie": 4,
+  "texte": "Celle des magasins a gagné environ douze centimes.",
+  "ambiance": "colere",
+  "emotion": "doute, puis agacement juste et mesuré",
+  "visuel": "Employé qui remplit le rayon frais",
+  "recherche": [
+   "supermarket employee stocking",
+   "stocking dairy shelf",
+   "grocery worker fridge"
+  ],
+  "faits": [
+   "F5"
+  ],
+  "ecran": "magasins : + 12 c depuis 2021",
+  "source": "Calcul d’après WikiAgri (OFPM 2026)"
+ },
+ {
+  "id": "p076",
+  "partie": 4,
+  "texte": "Pendant que ton beurre flambait, les unes ont lâché du terrain, les autres en ont pris.",
+  "ambiance": "colere",
+  "emotion": "doute, puis agacement juste et mesuré",
+  "visuel": "Écran partagé : usine laitière et caisse de supermarché",
+  "recherche": [
+   "cashier scanning products",
+   "dairy factory line",
+   "supermarket cash register"
+  ],
+  "faits": [
+   "F5"
+  ],
+  "ecran": "",
+  "source": "WikiAgri, d’après OFPM 2026"
+ },
+ {
+  "id": "p077",
+  "partie": 4,
+  "texte": "Attention, marge brute, ce n'est pas de l'argent de poche. Les frais sortent de là.",
+  "ambiance": "colere",
+  "emotion": "doute, puis agacement juste et mesuré",
+  "visuel": "Vitrines réfrigérées allumées, facture d'électricité",
+  "recherche": [
+   "refrigerated display supermarket",
+   "open fridge supermarket lights",
+   "electric bill papers"
+  ],
+  "faits": [
+   "F5"
+  ],
+  "ecran": "brut, avant les frais",
+  "source": ""
+ },
+ {
+  "id": "p078",
+  "partie": 4,
+  "texte": "Mais avoue que ça pique un peu. Et il reste la question qui fâche.",
+  "ambiance": "colere",
+  "emotion": "doute, puis agacement juste et mesuré",
+  "visuel": "Client pensif devant les prix au rayon frais",
+  "recherche": [
+   "customer thinking supermarket",
+   "shopper looking prices",
+   "woman comparing prices fridge"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p079",
+  "partie": 4,
+  "texte": "Quand le prix en gros s'effondre, est-ce que ton ticket descend avec lui ?",
+  "ambiance": "colere",
+  "emotion": "doute, puis agacement juste et mesuré",
+  "visuel": "Ticket de caisse tenu en main à la sortie du magasin",
+  "recherche": [
+   "holding receipt supermarket",
+   "grocery receipt close up",
+   "receipt and shopping bag"
+  ],
+  "faits": [],
+  "ecran": "Et ton ticket ?",
+  "source": ""
+ },
+ {
+  "id": "p080",
+  "partie": 5,
+  "texte": "J'ai cherché longtemps. Et je vais être très honnête avec toi.",
+  "ambiance": "suspense",
+  "emotion": "honnêteté, enquête qui bute, puis piste neuve",
+  "visuel": "Écran d'ordinateur et papiers, recherche tard le soir",
+  "recherche": [
+   "searching laptop night",
+   "hands typing laptop papers",
+   "desk lamp documents"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p081",
+  "partie": 5,
+  "texte": "Pour deux mille vingt-six, je n'ai trouvé aucun relevé public du prix de la plaquette.",
+  "ambiance": "suspense",
+  "emotion": "honnêteté, enquête qui bute, puis piste neuve",
+  "visuel": "Étiquettes de prix au rayon frais, vues de près",
+  "recherche": [
+   "supermarket price tags",
+   "price label shelf",
+   "dairy shelf price tags"
+  ],
+  "faits": [],
+  "ecran": "Rayon 2026 : aucun relevé public trouvé",
+  "source": ""
+ },
+ {
+  "id": "p082",
+  "partie": 5,
+  "texte": "Donc je n'accuse personne. Ce serait facile, mais ce serait malhonnête.",
+  "ambiance": "suspense",
+  "emotion": "honnêteté, enquête qui bute, puis piste neuve",
+  "visuel": "Allée de supermarché calme, lumière froide",
+  "recherche": [
+   "empty supermarket aisle",
+   "quiet grocery store",
+   "supermarket night"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p083",
+  "partie": 5,
+  "texte": "Toi, par contre, tu peux mener l'enquête. Ressors un vieux ticket, et compare.",
+  "ambiance": "suspense",
+  "emotion": "honnêteté, enquête qui bute, puis piste neuve",
+  "visuel": "Deux tickets de caisse côte à côte sur une table",
+  "recherche": [
+   "two receipts table",
+   "comparing receipts",
+   "old receipts pile"
+  ],
+  "faits": [],
+  "ecran": "Ton vieux ticket",
+  "source": ""
+ },
+ {
+  "id": "p084",
+  "partie": 5,
+  "texte": "Ce qu'on connaît bien, c'est l'année deux mille vingt-cinq.",
+  "ambiance": "suspense",
+  "emotion": "honnêteté, enquête qui bute, puis piste neuve",
+  "visuel": "Calendrier dont on tourne une page",
+  "recherche": [
+   "calendar pages turning",
+   "wall calendar",
+   "calendar close up"
+  ],
+  "faits": [],
+  "ecran": "2025",
+  "source": ""
+ },
+ {
+  "id": "p085",
+  "partie": 5,
+  "texte": "En moyenne, le beurre en gros a bondi de dix-huit pour cent.",
+  "ambiance": "suspense",
+  "emotion": "honnêteté, enquête qui bute, puis piste neuve",
+  "visuel": "Blocs de beurre empilés en chambre froide",
+  "recherche": [
+   "stacked butter blocks",
+   "cold room dairy",
+   "butter boxes pallet"
+  ],
+  "faits": [
+   "F18"
+  ],
+  "ecran": "en gros : + 18,4 %",
+  "source": "OFPM, rapport 2026"
+ },
+ {
+  "id": "p086",
+  "partie": 5,
+  "texte": "Ta plaquette de beurre doux ? Moins de six pour cent.",
+  "ambiance": "suspense",
+  "emotion": "honnêteté, enquête qui bute, puis piste neuve",
+  "visuel": "Main qui pose une plaquette dans un panier",
+  "recherche": [
+   "putting butter basket",
+   "hand grocery basket",
+   "shopping basket dairy"
+  ],
+  "faits": [
+   "F3"
+  ],
+  "ecran": "au rayon : + 5,8 %",
+  "source": "FranceAgriMer, consommation 2025"
+ },
+ {
+  "id": "p087",
+  "partie": 5,
+  "texte": "Trois fois moins. Comme si quelqu'un avait glissé un coussin au milieu.",
+  "ambiance": "suspense",
+  "emotion": "honnêteté, enquête qui bute, puis piste neuve",
+  "visuel": "Plaquette de beurre molle qui s'écrase doucement",
+  "recherche": [
+   "soft butter pressing",
+   "softened butter spatula",
+   "butter squish knife"
+  ],
+  "faits": [
+   "F3",
+   "F18"
+  ],
+  "ecran": "3 fois moins",
+  "source": ""
+ },
+ {
+  "id": "p088",
+  "partie": 5,
+  "texte": "Toi, tu n'as pas pris toute la hausse. Et lui, qu'est-ce qu'il a touché ?",
+  "ambiance": "suspense",
+  "emotion": "honnêteté, enquête qui bute, puis piste neuve",
+  "visuel": "Éleveur de dos qui entre dans la salle de traite",
+  "recherche": [
+   "farmer entering milking parlor",
+   "dairy farmer barn morning",
+   "farmer boots barn"
+  ],
+  "faits": [],
+  "ecran": "Et l'éleveur ?",
+  "source": ""
+ },
+ {
+  "id": "p089",
+  "partie": 5,
+  "texte": "Remonte la route jusqu'à la salle de traite.",
+  "ambiance": "emerveillement",
+  "emotion": "tendresse pour la ferme, puis stupeur",
+  "visuel": "Route de campagne vers une ferme, au lever du jour",
+  "recherche": [
+   "country road farm sunrise",
+   "farm aerial dawn",
+   "dairy farm morning fog"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p090",
+  "partie": 5,
+  "texte": "Imagine : il est tôt, les vaches attendent, et le lait n'attend pas.",
+  "ambiance": "emerveillement",
+  "emotion": "tendresse pour la ferme, puis stupeur",
+  "visuel": "Vaches alignées en salle de traite, vapeur du matin",
+  "recherche": [
+   "cows waiting milking",
+   "milking parlor cows row",
+   "cows barn early morning"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p091",
+  "partie": 5,
+  "texte": "Dernier jeu. Le beurre en gros prend dix-huit pour cent. Et le lait payé à l'éleveur ?",
+  "ambiance": "emerveillement",
+  "emotion": "tendresse pour la ferme, puis stupeur",
+  "visuel": "Griffe de traite en action, lait visible dans le tube",
+  "recherche": [
+   "milking machine close up",
+   "cow udder milking cups",
+   "milk flowing milking claw"
+  ],
+  "faits": [
+   "F18"
+  ],
+  "ecran": "Et le lait ?",
+  "source": ""
+ },
+ {
+  "id": "p092",
+  "partie": 5,
+  "texte": "Dix-huit aussi ? Dix ? Ou seulement cinq ?",
+  "ambiance": "emerveillement",
+  "emotion": "tendresse pour la ferme, puis stupeur",
+  "visuel": "Trois bidons de lait en métal alignés",
+  "recherche": [
+   "milk cans metal",
+   "old milk churns row",
+   "aluminium milk can"
+  ],
+  "faits": [],
+  "ecran": "A. + 18 % / B. + 10 % / C. + 5 %",
+  "source": ""
+ },
+ {
+  "id": "p093",
+  "partie": 5,
+  "texte": "Avant de répondre, ressors la poudre. Je t'avais prévenu.",
+  "ambiance": "emerveillement",
+  "emotion": "tendresse pour la ferme, puis stupeur",
+  "visuel": "Pot de poudre de lait qu'on ouvre, cuillère dedans",
+  "recherche": [
+   "milk powder can open",
+   "scoop milk powder",
+   "powdered milk jar"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p094",
+  "partie": 5,
+  "texte": "Cette année-là, pendant que le beurre montait, la poudre baissait.",
+  "ambiance": "emerveillement",
+  "emotion": "tendresse pour la ferme, puis stupeur",
+  "visuel": "Balance à plateaux : beurre d'un côté, poudre de l'autre",
+  "recherche": [
+   "balance scale two plates",
+   "vintage scale kitchen",
+   "butter and powder"
+  ],
+  "faits": [
+   "F18"
+  ],
+  "ecran": "poudre : - 6 %",
+  "source": "OFPM, rapport 2026"
+ },
+ {
+  "id": "p095",
+  "partie": 5,
+  "texte": "Un plateau grimpe, l'autre descend. Et le prix du lait dépend des deux.",
+  "ambiance": "emerveillement",
+  "emotion": "tendresse pour la ferme, puis stupeur",
+  "visuel": "Lait versé dans un seau inox à la ferme",
+  "recherche": [
+   "pouring milk bucket farm",
+   "fresh milk bucket",
+   "milk can pouring"
+  ],
+  "faits": [
+   "F12",
+   "F18"
+  ],
+  "ecran": "beurre + poudre = prix du lait",
+  "source": "OFPM, rapport 2026"
+ },
+ {
+  "id": "p096",
+  "partie": 5,
+  "texte": "Et cet été, il s'est passé un truc incroyable.",
+  "ambiance": "emerveillement",
+  "emotion": "tendresse pour la ferme, puis stupeur",
+  "visuel": "Pré avec vaches laitières en plein soleil",
+  "recherche": [
+   "cows summer pasture aerial",
+   "dairy herd meadow",
+   "cows sunset field"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p097",
+  "partie": 5,
+  "texte": "Avec mille litres de lait, on tirait environ cent quatre-vingt-sept euros de beurre,",
+  "ambiance": "emerveillement",
+  "emotion": "tendresse pour la ferme, puis stupeur",
+  "visuel": "Grande cuve de lait, puis bloc de beurre",
+  "recherche": [
+   "milk tank stirring",
+   "bulk butter block",
+   "large milk vat"
+  ],
+  "faits": [
+   "F7",
+   "F15"
+  ],
+  "ecran": "beurre : 187 € (en gros, juillet 2026)",
+  "source": "Calcul d’après OFPM 2026 et Atla, juillet 2026"
+ },
+ {
+  "id": "p098",
+  "partie": 5,
+  "texte": "et environ deux cent cinquante-trois euros de poudre.",
+  "ambiance": "emerveillement",
+  "emotion": "tendresse pour la ferme, puis stupeur",
+  "visuel": "Grands sacs de poudre de lait empilés",
+  "recherche": [
+   "milk powder bags warehouse",
+   "powder sacks pallet",
+   "industrial food bags"
+  ],
+  "faits": [
+   "F7",
+   "F15"
+  ],
+  "ecran": "poudre : 253 € (en gros, avant frais)",
+  "source": "Calcul d’après OFPM 2026 et Atla, juillet 2026"
+ },
+ {
+  "id": "p099",
+  "partie": 5,
+  "texte": "Tu as bien entendu : ce qu'on croyait être le reste valait plus que le beurre.",
+  "ambiance": "emerveillement",
+  "emotion": "tendresse pour la ferme, puis stupeur",
+  "visuel": "Poudre de lait en pluie, au ralenti, lumière dorée",
+  "recherche": [
+   "powder slow motion falling",
+   "milk powder macro",
+   "white powder dark background"
+  ],
+  "faits": [
+   "F7",
+   "F15"
+  ],
+  "ecran": "le reste vaut plus",
+  "source": "Calcul d’après OFPM 2026 et Atla, juillet 2026"
+ },
+ {
+  "id": "p100",
+  "partie": 6,
+  "texte": "Donc, est-ce que l'argent arrive chez celui qui trait la vache ?",
+  "ambiance": "revelation",
+  "emotion": "révélation, stupeur",
+  "visuel": "Mains de l'éleveur sur la trayeuse, regard de la vache",
+  "recherche": [
+   "farmer hands milking",
+   "dairy cow close up eye",
+   "farmer petting cow"
+  ],
+  "faits": [],
+  "ecran": "?",
+  "source": ""
+ },
+ {
+  "id": "p101",
+  "partie": 6,
+  "texte": "Oui. Mais il arrive très, très amorti.",
+  "ambiance": "revelation",
+  "emotion": "révélation, stupeur",
+  "visuel": "Éleveur qui caresse une vache, visage ou mains",
+  "recherche": [
+   "farmer stroking cow",
+   "hand petting cow head",
+   "farmer cow portrait"
+  ],
+  "faits": [
+   "F18",
+   "F19"
+  ],
+  "ecran": "OUI, mais amorti",
+  "source": ""
+ },
+ {
+  "id": "p102",
+  "partie": 6,
+  "texte": "Dix-huit pour cent de plus pour le beurre. Cinq virgule trois pour le lait.",
+  "ambiance": "revelation",
+  "emotion": "révélation, stupeur",
+  "visuel": "Bloc de beurre, puis lait qui coule dans la cuve",
+  "recherche": [
+   "butter block close up",
+   "milk flowing tank",
+   "raw milk pouring"
+  ],
+  "faits": [
+   "F18",
+   "F19"
+  ],
+  "ecran": "beurre + 18,4 % / lait + 5,3 %",
+  "source": "OFPM, rapport 2026"
+ },
+ {
+  "id": "p103",
+  "partie": 6,
+  "texte": "Au large, c'est une vague. Quand elle arrive à la ferme, elle mouille les chevilles.",
+  "ambiance": "revelation",
+  "emotion": "révélation, stupeur",
+  "visuel": "Bottes d'éleveur dans une flaque, cour de ferme",
+  "recherche": [
+   "rubber boots puddle",
+   "farmer boots water",
+   "farm yard boots"
+  ],
+  "faits": [
+   "F18",
+   "F19"
+  ],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p104",
+  "partie": 6,
+  "texte": "À la descente aussi. De juillet à février, le beurre en gros a perdu la moitié.",
+  "ambiance": "revelation",
+  "emotion": "révélation, stupeur",
+  "visuel": "Beurre qui fond jusqu'à disparaître dans la poêle",
+  "recherche": [
+   "butter melting completely",
+   "butter pan melting close up",
+   "melted butter"
+  ],
+  "faits": [
+   "F13",
+   "F14"
+  ],
+  "ecran": "beurre : ÷ 2, juillet à février",
+  "source": "Réussir, 05/02/2026 (cotation Atla)"
+ },
+ {
+  "id": "p105",
+  "partie": 6,
+  "texte": "Le lait, lui, a perdu onze pour cent depuis septembre.",
+  "ambiance": "revelation",
+  "emotion": "révélation, stupeur",
+  "visuel": "Citerne de lait qui quitte la ferme",
+  "recherche": [
+   "milk truck leaving farm",
+   "milk collection farm",
+   "milk tanker hose"
+  ],
+  "faits": [
+   "F21",
+   "F22"
+  ],
+  "ecran": "lait : - 11 %, septembre à février",
+  "source": "Calcul d’après FranceAgriMer, lait standard 38/32"
+ },
+ {
+  "id": "p106",
+  "partie": 6,
+  "texte": "Le plus étrange ? Reprends les cinq litres et demi de ta plaquette.",
+  "ambiance": "revelation",
+  "emotion": "révélation, stupeur",
+  "visuel": "Les bouteilles de lait alignées du début, avec la plaquette",
+  "recherche": [
+   "milk bottles row table",
+   "glass milk bottles",
+   "butter and milk"
+  ],
+  "faits": [
+   "F9"
+  ],
+  "ecran": "5,5 litres",
+  "source": ""
+ },
+ {
+  "id": "p107",
+  "partie": 6,
+  "texte": "En deux mille vingt-cinq, ce lait a été payé, en moyenne, environ…",
+  "ambiance": "revelation",
+  "emotion": "révélation, stupeur",
+  "visuel": "Bouteilles de lait, zoom lent vers les pièces posées devant",
+  "recherche": [
+   "milk bottle coins",
+   "euro coins wooden table",
+   "glass bottle milk close up"
+  ],
+  "faits": [
+   "F19"
+  ],
+  "ecran": "? €",
+  "source": ""
+ },
+ {
+  "id": "p108",
+  "partie": 6,
+  "texte": "deux euros quatre-vingt-six. Plus que la plaquette elle-même.",
+  "ambiance": "revelation",
+  "emotion": "révélation, stupeur",
+  "visuel": "Pièces d'euro à côté de la plaquette entamée",
+  "recherche": [
+   "euro coins pile close up",
+   "butter block coins",
+   "two euro coins"
+  ],
+  "faits": [
+   "F1",
+   "F9",
+   "F19"
+  ],
+  "ecran": "2,86 € de lait > 2,59 € de beurre",
+  "source": "Calcul d’après OFPM 2026"
+ },
+ {
+  "id": "p109",
+  "partie": 6,
+  "texte": "Ce n'est pas une erreur : ces litres ont aussi donné un demi-kilo de poudre.",
+  "ambiance": "revelation",
+  "emotion": "révélation, stupeur",
+  "visuel": "Plaquette et tas de poudre de lait côte à côte",
+  "recherche": [
+   "milk powder bowl table",
+   "butter block table",
+   "powdered milk glass"
+  ],
+  "faits": [
+   "F7",
+   "F10"
+  ],
+  "ecran": "1 plaquette + 500 g de poudre",
+  "source": "Calcul d’après OFPM 2026 et INRAE"
+ },
+ {
+  "id": "p110",
+  "partie": 6,
+  "texte": "Donc, il s'en sort très bien ? Attends.",
+  "ambiance": "revelation",
+  "emotion": "révélation, stupeur",
+  "visuel": "Éleveur appuyé à une barrière, vaches derrière",
+  "recherche": [
+   "farmer leaning fence cows",
+   "farmer thinking barn",
+   "farmer portrait field"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p111",
+  "partie": 6,
+  "texte": "En juillet deux mille vingt-six, mille litres de lait étaient payés environ quatre cent quarante-huit euros.",
+  "ambiance": "colere",
+  "emotion": "injustice, preuve officielle",
+  "visuel": "Lait qui remplit la cuve de la ferme",
+  "recherche": [
+   "bulk milk tank farm",
+   "milk tank filling",
+   "milk cooling tank"
+  ],
+  "faits": [
+   "F24"
+  ],
+  "ecran": "payé : 448 € (lait conventionnel)",
+  "source": "Pleinchamp, 22/09/2026"
+ },
+ {
+  "id": "p112",
+  "partie": 6,
+  "texte": "Le dernier coût moyen que j'ai trouvé, c'est quatre cent quatre-vingt-deux, aides déduites.",
+  "ambiance": "colere",
+  "emotion": "injustice, preuve officielle",
+  "visuel": "Tracteur et fourrage dans l'étable, distribution aux vaches",
+  "recherche": [
+   "tractor feeding cows",
+   "farmer hay barn",
+   "cow feed mixer"
+  ],
+  "faits": [
+   "F25"
+  ],
+  "ecran": "dernier coût trouvé : 482 € (aides déduites)",
+  "source": "CNIEL, via Pleinchamp, 22/09/2026"
+ },
+ {
+  "id": "p113",
+  "partie": 6,
+  "texte": "Le lait de juillet était donc payé trente-quatre euros en dessous de ce repère.",
+  "ambiance": "colere",
+  "emotion": "injustice, preuve officielle",
+  "visuel": "Porte-monnaie ouvert, presque vide, mains de travailleur",
+  "recherche": [
+   "empty wallet hands",
+   "counting last coins",
+   "open purse coins"
+  ],
+  "faits": [
+   "F24",
+   "F25"
+  ],
+  "ecran": "- 34 € les 1 000 litres (périodes différentes)",
+  "source": "Calcul d’après CNIEL et Pleinchamp, 22/09/2026"
+ },
+ {
+  "id": "p114",
+  "partie": 6,
+  "texte": "Le beurre s'envole, le beurre s'écrase. Et cet été, le lait est passé sous ce repère.",
+  "ambiance": "colere",
+  "emotion": "injustice, preuve officielle",
+  "visuel": "Éleveur seul dans l'étable, lumière du petit matin",
+  "recherche": [
+   "farmer alone barn",
+   "early morning barn light",
+   "dairy farmer walking cows"
+  ],
+  "faits": [
+   "F24",
+   "F25"
+  ],
+  "ecran": "",
+  "source": "CNIEL, via Pleinchamp, 22/09/2026"
+ },
+ {
+  "id": "p115",
+  "partie": 6,
+  "texte": "Toi, regarde le prix au kilo, avant la marque.",
+  "ambiance": "espoir",
+  "emotion": "soulagement, pouvoir au rayon",
+  "visuel": "Doigt qui pointe une étiquette de prix au rayon",
+  "recherche": [
+   "finger pointing price label",
+   "price tag supermarket shelf",
+   "shelf label price"
+  ],
+  "faits": [],
+  "ecran": "Le prix au kilo",
+  "source": ""
+ },
+ {
+  "id": "p116",
+  "partie": 6,
+  "texte": "Puis le taux de gras. Quatre-vingt-deux pour cent, c'est le beurre classique.",
+  "ambiance": "espoir",
+  "emotion": "soulagement, pouvoir au rayon",
+  "visuel": "Main qui lit l'emballage d'une plaquette",
+  "recherche": [
+   "reading butter package",
+   "hand holding butter",
+   "butter wrapper label"
+  ],
+  "faits": [
+   "F27"
+  ],
+  "ecran": "82 % : beurre",
+  "source": "INRAE, STLO Rennes"
+ },
+ {
+  "id": "p117",
+  "partie": 6,
+  "texte": "L'allégé tourne autour de soixante. Le léger, autour de quarante.",
+  "ambiance": "espoir",
+  "emotion": "soulagement, pouvoir au rayon",
+  "visuel": "Tartines avec plus ou moins de beurre",
+  "recherche": [
+   "bread with butter slices",
+   "buttering toast",
+   "butter toast plate"
+  ],
+  "faits": [
+   "F28"
+  ],
+  "ecran": "allégé 60-62 % / léger 39-41 %",
+  "source": "FranceAgriMer, consommation 2025"
+ },
+ {
+  "id": "p118",
+  "partie": 6,
+  "texte": "Car le gras, c'est soixante-trois pour cent de ton beurre, hors taxes.",
+  "ambiance": "espoir",
+  "emotion": "soulagement, pouvoir au rayon",
+  "visuel": "Tartine beurrée croquée, puis plaquette du début",
+  "recherche": [
+   "spreading butter bread",
+   "eating buttered toast",
+   "butter block wrapper close up"
+  ],
+  "faits": [
+   "F2"
+  ],
+  "ecran": "63 % (hors taxes, 2025)",
+  "source": "OFPM, rapport 2026"
+ }
+]

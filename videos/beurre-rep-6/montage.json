@@ -1,0 +1,61 @@
+{
+ "titre": "beurre-rep-6",
+ "scenes": [
+  {
+   "id": "rayon2",
+   "texte": "rayon2",
+   "recherche": [
+    "woman shopping supermarket dairy",
+    "hand taking product supermarket shelf"
+   ]
+  },
+  {
+   "id": "rayon3",
+   "texte": "rayon3",
+   "recherche": [
+    "supermarket shopping cart aisle",
+    "pushing shopping cart supermarket"
+   ]
+  },
+  {
+   "id": "rayon4",
+   "texte": "rayon4",
+   "recherche": [
+    "supermarket price tags shelf",
+    "butter supermarket shelf"
+   ]
+  },
+  {
+   "id": "caisse",
+   "texte": "caisse",
+   "recherche": [
+    "supermarket checkout conveyor belt",
+    "cashier scanning groceries"
+   ]
+  },
+  {
+   "id": "ticket",
+   "texte": "ticket",
+   "recherche": [
+    "grocery receipt hand",
+    "receipt supermarket bill"
+   ]
+  },
+  {
+   "id": "euros1",
+   "texte": "euros1",
+   "recherche": [
+    "euro coins close up",
+    "counting euro coins"
+   ]
+  },
+  {
+   "id": "euros2",
+   "texte": "euros2",
+   "recherche": [
+    "euro coins stack table",
+    "cent coins euro"
+   ]
+  }
+ ]
+}

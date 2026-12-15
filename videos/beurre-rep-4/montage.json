@@ -1,0 +1,61 @@
+{
+ "titre": "beurre-rep-4",
+ "scenes": [
+  {
+   "id": "emballage",
+   "texte": "emballage",
+   "recherche": [
+    "butter production factory",
+    "butter packaging machine"
+   ]
+  },
+  {
+   "id": "ecremeuse",
+   "texte": "ecremeuse",
+   "recherche": [
+    "cream separator",
+    "milk centrifuge separator dairy"
+   ]
+  },
+  {
+   "id": "creme1",
+   "texte": "creme1",
+   "recherche": [
+    "whipping cream bowl mixer",
+    "pouring cream"
+   ]
+  },
+  {
+   "id": "creme2",
+   "texte": "creme2",
+   "recherche": [
+    "sour cream bowl spoon",
+    "thick cream jar"
+   ]
+  },
+  {
+   "id": "baratte1",
+   "texte": "baratte1",
+   "recherche": [
+    "butter churn",
+    "butter churning"
+   ]
+  },
+  {
+   "id": "baratte2",
+   "texte": "baratte2",
+   "recherche": [
+    "making butter buttermilk",
+    "homemade butter kneading"
+   ]
+  },
+  {
+   "id": "poudre1",
+   "texte": "poudre1",
+   "recherche": [
+    "milk powder scoop",
+    "powdered milk"
+   ]
+  }
+ ]
+}

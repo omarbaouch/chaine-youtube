@@ -1,0 +1,61 @@
+{
+ "titre": "beurre-rep-7",
+ "scenes": [
+  {
+   "id": "portem",
+   "texte": "portem",
+   "recherche": [
+    "empty wallet hands",
+    "wallet euro coins hand"
+   ]
+  },
+  {
+   "id": "bercy",
+   "texte": "bercy",
+   "recherche": [
+    "Ministère de l'Économie et des Finances Bercy",
+    "Bercy Paris ministère"
+   ]
+  },
+  {
+   "id": "bureau",
+   "texte": "bureau",
+   "recherche": [
+    "reading documents desk night",
+    "stack of papers desk"
+   ]
+  },
+  {
+   "id": "magasin",
+   "texte": "magasin",
+   "recherche": [
+    "supermarché façade France",
+    "supermarket exterior Carrefour France"
+   ]
+  },
+  {
+   "id": "route",
+   "texte": "route",
+   "recherche": [
+    "country road sunrise farm",
+    "farm sunrise fog"
+   ]
+  },
+  {
+   "id": "calendrier",
+   "texte": "calendrier",
+   "recherche": [
+    "calendar pages turning",
+    "calendar 2025"
+   ]
+  },
+  {
+   "id": "miettes",
+   "texte": "miettes",
+   "recherche": [
+    "bread crumbs cutting board",
+    "crumbs table bread"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "titre": "beurre-rep-1",
+ "scenes": [
+  {
+   "id": "beurre1",
+   "texte": "beurre1",
+   "recherche": [
+    "butter block knife cutting board",
+    "butter slice close up"
+   ]
+  },
+  {
+   "id": "beurre2",
+   "texte": "beurre2",
+   "recherche": [
+    "butter dish breakfast table",
+    "butter curl"
+   ]
+  },
+  {
+   "id": "beurre3",
+   "texte": "beurre3",
+   "recherche": [
+    "butter package unwrapped",
+    "stick of butter wrapper"
+   ]
+  },
+  {
+   "id": "beurre4",
+   "texte": "beurre4",
+   "recherche": [
+    "butter cubes bowl dark background",
+    "butter knife spreading bread"
+   ]
+  },
+  {
+   "id": "tartine",
+   "texte": "tartine",
+   "recherche": [
+    "spreading butter on toast",
+    "bread and butter slice"
+   ]
+  },
+  {
+   "id": "poele",
+   "texte": "poele",
+   "recherche": [
+    "butter melting in pan",
+    "melting butter skillet"
+   ]
+  },
+  {
+   "id": "vache1",
+   "texte": "vache1",
+   "recherche": [
+    "dairy cow close up face",
+    "holstein cow looking camera"
+   ]
+  }
+ ]
+}
