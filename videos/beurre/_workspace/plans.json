@@ -1496,7 +1496,7 @@
    "F3"
   ],
   "ecran": "au rayon : + 5,8 %",
-  "source": "FranceAgriMer, consommation 2025"
+  "source": "OFPM 2026 et FranceAgriMer, consommation 2025"
  },
  {
   "id": "p087",
@@ -1820,7 +1820,7 @@
  {
   "id": "p105",
   "partie": 6,
-  "texte": "Le lait, lui, a perdu onze pour cent depuis septembre.",
+  "texte": "Le lait, lui, a perdu onze pour cent entre septembre et février.",
   "ambiance": "revelation",
   "emotion": "révélation, stupeur",
   "visuel": "Citerne de lait qui quitte la ferme",
@@ -1985,7 +1985,7 @@
  {
   "id": "p114",
   "partie": 6,
-  "texte": "Le beurre s'envole, le beurre s'écrase. Et cet été, le lait est passé sous ce repère.",
+  "texte": "Le beurre s'envole, le beurre s'écrase. Et cet été, le lait était sous ce repère.",
   "ambiance": "colere",
   "emotion": "injustice, preuve officielle",
   "visuel": "Éleveur seul dans l'étable, lumière du petit matin",
@@ -2056,7 +2056,7 @@
  {
   "id": "p118",
   "partie": 6,
-  "texte": "Car le gras, c'est soixante-trois pour cent de ton beurre, hors taxes.",
+  "texte": "Car dans le prix de ton beurre, hors taxes, le gras pèse soixante-trois pour cent.",
   "ambiance": "espoir",
   "emotion": "soulagement, pouvoir au rayon",
   "visuel": "Tartine beurrée croquée, puis plaquette du début",

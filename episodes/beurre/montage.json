@@ -1815,7 +1815,7 @@
   {
    "id": "p105",
    "format": "rush",
-   "texte": "Le lait, lui, a perdu onze pour cent depuis septembre.",
+   "texte": "Le lait, lui, a perdu onze pour cent entre septembre et février.",
    "ambiance": "revelation",
    "media_ref": "pi:1809238",
    "punch": {
@@ -1988,7 +1988,7 @@
   {
    "id": "p114",
    "format": "rush",
-   "texte": "Le beurre s'envole, le beurre s'écrase. Et cet été, le lait est passé sous ce repère.",
+   "texte": "Le beurre s'envole, le beurre s'écrase. Et cet été, le lait était sous ce repère.",
    "ambiance": "colere",
    "media_ref": "pi:2811887",
    "couches": [
@@ -2066,7 +2066,7 @@
   {
    "id": "p118",
    "format": "rush",
-   "texte": "Car le gras, c'est soixante-trois pour cent de ton beurre, hors taxes.",
+   "texte": "Car dans le prix de ton beurre, hors taxes, le gras pèse soixante-trois pour cent.",
    "ambiance": "espoir",
    "media_ref": "pi:10346613",
    "couches": [
