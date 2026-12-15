@@ -7,8 +7,13 @@ CAND=json.load(open(ICI+"/candidats.json"))
 def ref(k):
     s,c=k.split(":"); return next(x["ref"] for x in CAND[s] if x["code"]==c)
 T={p["id"]:p["texte"] for p in P}; SRC={p["id"]:p["source"] for p in P}
-def t(i,mot): 
-    k=T[i].lower().find(mot.lower()); assert k>=0,(i,mot); return round(max(0.05,k/15.0),1)
+SEG=json.load(open(ICI+"/voix_segments.json"))
+def t(i,mot):
+    """Seconde (dans le plan) où la voix dit `mot`, d'après les segments réels de la voix n°2."""
+    for g in SEG[i]:
+        k=g["texte"].lower().find(mot.lower())
+        if k>=0: return round(0.06+(g["debut"]+(g["fin"]-g["debut"])*k/len(g["texte"]))/0.93,2)
+    raise SystemExit((i,mot))
 def mots(x,a=0.2,pos="haut",h=None): return {"type":"mots","texte":x,"position":pos,"a":a,**({"heros":h} if h else {})}
 def rush(m,**k): return {"format":"rush","m":m,**k}
 def punch(i,x,mot): return {"a":t(i,mot),"texte":x}
@@ -144,10 +149,13 @@ for p in P:
         else: s.setdefault("couches",[]).append({"type":"source","texte":p["source"],"a":0.2})
     if i in PA: s["pause_apres"]=PA[i]
     s["avant_voix"]=0.03 if i=="p001" else 0.06
-    s.setdefault("respiration",0.06 if p["texte"][-1] in ",…" else 0.2)
+    fin=p["texte"][-1]; nx=P[P.index(p)+1] if i!="p118" else None
+    change=nx is not None and nx["ambiance"]!=p["ambiance"]
+    s.setdefault("respiration",0.08 if fin=="," else 0.1 if fin=="…" else 0.8 if change else 0.5 if fin=="?" else 0.34)
     scenes.append(s)
 amb=["suspense","tension","colere","emerveillement","humour","revelation","espoir"]
 J=json.load(open(R+"/episodes/jouets/montage.json"))
+J["voix"]={"moteur":"qwen","vitesse":0.93}
 M={"titre":"Pourquoi le beurre est si cher ?",**{k:J[k] for k in ("format","transition_defaut","duree_transition","voix","musique","etalonnage","grain","sous_titres","respiration")},
  "musiques":{a:J["musiques"][a] for a in amb},"musiques_titres":{a:J["musiques_titres"][a] for a in amb},"scenes":scenes}
 json.dump(M,open(R+"/episodes/beurre/montage.json","w"),ensure_ascii=False,indent=1)

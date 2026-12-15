@@ -8,7 +8,8 @@
  "transition_defaut": "coupe",
  "duree_transition": 8,
  "voix": {
-  "moteur": "qwen"
+  "moteur": "qwen",
+  "vitesse": 0.93
  },
  "musique": {
   "fichier": "../../public/sfx/musique-enquete.wav",
@@ -101,7 +102,7 @@
    ],
    "zoom": "avant",
    "avant_voix": 0.03,
-   "respiration": 0.06
+   "respiration": 0.08
   },
   {
    "id": "p002",
@@ -118,7 +119,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p003",
@@ -135,7 +136,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.06
+   "respiration": 0.08
   },
   {
    "id": "p004",
@@ -144,7 +145,7 @@
    "ambiance": "tension",
    "media_ref": "wc:File:Butter and Knive.jpg",
    "punch": {
-    "a": 2.1,
+    "a": 1.62,
     "texte": "÷ 2"
    },
    "couches": [
@@ -155,7 +156,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p005",
@@ -171,7 +172,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p006",
@@ -189,7 +190,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.5
   },
   {
    "id": "p007",
@@ -198,7 +199,7 @@
    "ambiance": "tension",
    "media_ref": "pv:8367",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p008",
@@ -208,7 +209,7 @@
    "media_ref": "wc:File:Fett-supermarkt.jpg",
    "surtitre": "Une plaquette de 250 g",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p009",
@@ -217,7 +218,7 @@
    "ambiance": "tension",
    "media_ref": "wc:File:Block of butter 20200928 080207.jpg",
    "punch": {
-    "a": 3.3,
+    "a": 2.59,
     "texte": "2,59 €"
    },
    "couches": [
@@ -228,7 +229,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p010",
@@ -258,7 +259,7 @@
    },
    "cote": "gauche",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p011",
@@ -267,7 +268,7 @@
    "ambiance": "tension",
    "media_ref": "pi:518067",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p012",
@@ -277,7 +278,7 @@
    "media_ref": "pi:657332",
    "surtitre": "L'éleveur gagne tout ça ?",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.8
   },
   {
    "id": "p013",
@@ -287,7 +288,7 @@
    "media_ref": "pv:113330",
    "surtitre": "Il vend du lait entier",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p014",
@@ -310,7 +311,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p015",
@@ -319,7 +320,7 @@
    "ambiance": "suspense",
    "media_ref": "wc:File:2023 Maselniczka.jpg",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p016",
@@ -337,7 +338,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.5
   },
   {
    "id": "p017",
@@ -356,7 +357,7 @@
     "secondes": 0
    },
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.5
   },
   {
    "id": "p018",
@@ -365,7 +366,7 @@
    "ambiance": "suspense",
    "media_ref": "pi:3231772",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.8
   },
   {
    "id": "p019",
@@ -386,7 +387,7 @@
    },
    "cote": "gauche",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p020",
@@ -396,7 +397,7 @@
    "media_ref": "pi:3455394",
    "surtitre": "Dans la salle de traite",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p021",
@@ -421,7 +422,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p022",
@@ -449,7 +450,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p023",
@@ -474,7 +475,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p024",
@@ -483,7 +484,7 @@
    "ambiance": "emerveillement",
    "media_ref": "wc:File:Vegan whipped cream.jpg",
    "punch": {
-    "a": 3.1,
+    "a": 2.51,
     "texte": "≈ 500 À 700 G"
    },
    "couches": [
@@ -494,7 +495,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p025",
@@ -522,7 +523,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p026",
@@ -547,7 +548,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p027",
@@ -556,7 +557,7 @@
    "ambiance": "emerveillement",
    "media_ref": "wc:File:Churning butter.jpg",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p028",
@@ -583,7 +584,7 @@
    },
    "cote": "gauche",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p029",
@@ -592,7 +593,7 @@
    "ambiance": "emerveillement",
    "media_ref": "pi:7317387",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p030",
@@ -612,7 +613,7 @@
    },
    "cote": "droite",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.8
   },
   {
    "id": "p031",
@@ -621,7 +622,7 @@
    "ambiance": "suspense",
    "media_ref": "pv:2361",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p032",
@@ -631,7 +632,7 @@
    "media_ref": "pv:129723",
    "surtitre": "Le lait écrémé",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p033",
@@ -648,7 +649,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p034",
@@ -673,7 +674,7 @@
     "source": "Calcul d’après OFPM 2026 et INRAE"
    },
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p035",
@@ -682,7 +683,7 @@
    "ambiance": "suspense",
    "media_ref": "wc:File:Scale and Weights.JPG",
    "punch": {
-    "a": 0.1,
+    "a": 0.06,
     "texte": "× 2"
    },
    "couches": [
@@ -693,7 +694,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.5
   },
   {
    "id": "p036",
@@ -718,7 +719,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p037",
@@ -727,7 +728,7 @@
    "ambiance": "suspense",
    "media_ref": "wc:File:Powdered egg and milk, United States, 1939-1945 Wellcome L0059407.jpg",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p038",
@@ -736,7 +737,7 @@
    "ambiance": "suspense",
    "media_ref": "pv:197209",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.8
   },
   {
    "id": "p039",
@@ -753,7 +754,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p040",
@@ -771,7 +772,7 @@
     "source": "Réussir, 05/02/2026 (cotation Atla)"
    },
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.5
   },
   {
    "id": "p041",
@@ -786,12 +787,12 @@
     "legende": "pour 250 g",
     "decimales": 2,
     "suffixe": " €",
-    "revele_a": 2.9,
+    "revele_a": 2.27,
     "source": "Calcul d’après Réussir, 05/02/2026 (cotation Atla)"
    },
    "cote": "gauche",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p042",
@@ -801,7 +802,7 @@
    "media_ref": "wc:File:2023 Masło w maselniczce.jpg",
    "surtitre": "Sans marque · sans magasin · sans taxe",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p043",
@@ -810,7 +811,7 @@
    "ambiance": "tension",
    "media_ref": "pv:47601",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p044",
@@ -819,7 +820,7 @@
    "ambiance": "tension",
    "media_ref": "pi:4052658",
    "punch": {
-    "a": 2.5,
+    "a": 1.71,
     "texte": "− 5,6 %"
    },
    "surtitre": "Beurre doux, volumes 2025",
@@ -831,7 +832,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p045",
@@ -847,7 +848,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p046",
@@ -862,12 +863,12 @@
     "legende": "le gras, par plaquette",
     "prefixe": "+ ",
     "suffixe": " c",
-    "revele_a": 3.6,
+    "revele_a": 2.61,
     "source": "Calcul d’après WikiAgri (OFPM 2026)"
    },
    "cote": "gauche",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p047",
@@ -892,7 +893,7 @@
     "source": "Calcul d’après WikiAgri (OFPM 2026)"
    },
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p048",
@@ -901,7 +902,7 @@
    "ambiance": "tension",
    "media_ref": "pv:72930",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.8
   },
   {
    "id": "p049",
@@ -910,7 +911,7 @@
    "ambiance": "suspense",
    "media_ref": "wc:File:Melted butter 1 2021-02-13.webm",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p050",
@@ -935,7 +936,7 @@
    ],
    "pause_apres": 0.6,
    "avant_voix": 0.06,
-   "respiration": 0.06
+   "respiration": 0.1
   },
   {
    "id": "p051",
@@ -956,7 +957,7 @@
    },
    "cote": "gauche",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p052",
@@ -973,7 +974,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p053",
@@ -998,7 +999,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p054",
@@ -1015,7 +1016,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p055",
@@ -1024,7 +1025,7 @@
    "ambiance": "suspense",
    "media_ref": "pv:93181",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p056",
@@ -1041,7 +1042,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p057",
@@ -1050,7 +1051,7 @@
    "ambiance": "suspense",
    "media_ref": "wc:File:EMPLOYEE OF THE DONALD DANNHEIM FAMILY WHO OPERATE A DAIRY AND ICE CREAM STORE. BOTTLING MILK IS THE MAJOR PART OF... - NARA - 558353.jpg",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.8
   },
   {
    "id": "p058",
@@ -1080,7 +1081,7 @@
    },
    "cote": "gauche",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.5
   },
   {
    "id": "p059",
@@ -1090,7 +1091,7 @@
    "media_ref": "wc:File:Paris - Ministère de l'Économie et des Finances & Pont de Bercy (23219016895).jpg",
    "surtitre": "Suspect n° 1 : l'État",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.5
   },
   {
    "id": "p060",
@@ -1109,7 +1110,7 @@
     "secondes": 0
    },
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.5
   },
   {
    "id": "p061",
@@ -1118,7 +1119,7 @@
    "ambiance": "humour",
    "media_ref": "pi:10606846",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p062",
@@ -1138,7 +1139,7 @@
    },
    "cote": "gauche",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p063",
@@ -1147,7 +1148,7 @@
    "ambiance": "humour",
    "media_ref": "pv:14239",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p064",
@@ -1165,7 +1166,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p065",
@@ -1180,12 +1181,12 @@
     "legende": "laiterie + magasin",
     "decimales": 2,
     "suffixe": " €",
-    "revele_a": 2.5,
+    "revele_a": 1.84,
     "source": "Calcul d’après OFPM 2026"
    },
    "cote": "gauche",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p066",
@@ -1207,7 +1208,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p067",
@@ -1225,7 +1226,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p068",
@@ -1234,7 +1235,7 @@
    "ambiance": "humour",
    "media_ref": "pv:47600",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.8
   },
   {
    "id": "p069",
@@ -1244,7 +1245,7 @@
    "media_ref": "pi:2110452",
    "surtitre": "Partage 2025 : non trouvé",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p070",
@@ -1254,7 +1255,7 @@
    "media_ref": "pv:215751",
    "surtitre": "Dernier partage trouvé : 2023",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p071",
@@ -1279,7 +1280,7 @@
     "source": "Calcul d’après OFPM 2024 (année 2023)"
    },
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p072",
@@ -1288,7 +1289,7 @@
    "ambiance": "colere",
    "media_ref": "wc:File:Coopérative Laitière Centrale Paris - Ivry-sur-Seine (FR94) - 2021-01-17 - 1.jpg",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p073",
@@ -1297,7 +1298,7 @@
    "ambiance": "colere",
    "media_ref": "pi:2759820",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p074",
@@ -1313,12 +1314,12 @@
     "prefixe": "− ",
     "suffixe": " c",
     "comparaison": "par plaquette",
-    "revele_a": 4.5,
+    "revele_a": 3.36,
     "source": "Calcul d’après WikiAgri (OFPM 2026)"
    },
    "cote": "gauche",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p075",
@@ -1327,7 +1328,7 @@
    "ambiance": "colere",
    "media_ref": "pi:715391",
    "punch": {
-    "a": 1.8,
+    "a": 1.53,
     "texte": "+ 12 CENTIMES"
    },
    "surtitre": "Magasins : marge brute depuis 2021",
@@ -1339,7 +1340,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p076",
@@ -1364,7 +1365,7 @@
     "source": "WikiAgri, d’après OFPM 2026"
    },
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p077",
@@ -1374,7 +1375,7 @@
    "media_ref": "wc:File:Meny supermarket Tønsberg Norway melk melkeprodukter Tine Q Styrk lettmelk i kjøleskap med glassdør glass door refrigerator chiller showcase 2017-09-20 01.jpg",
    "surtitre": "Marge brute : avant les frais",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p078",
@@ -1383,7 +1384,7 @@
    "ambiance": "colere",
    "media_ref": "wc:File:Supermarket (6187061040).jpg",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p079",
@@ -1401,7 +1402,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.8
   },
   {
    "id": "p080",
@@ -1410,7 +1411,7 @@
    "ambiance": "suspense",
    "media_ref": "pv:215188",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p081",
@@ -1420,7 +1421,7 @@
    "media_ref": "wc:File:ESL Price Tag.JPG",
    "surtitre": "Rayon 2026 : aucun relevé public trouvé",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p082",
@@ -1429,7 +1430,7 @@
    "ambiance": "suspense",
    "media_ref": "pi:2619380",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p083",
@@ -1445,7 +1446,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p084",
@@ -1455,7 +1456,7 @@
    "media_ref": "pi:660670",
    "surtitre": "2025 contre 2024",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p085",
@@ -1464,7 +1465,7 @@
    "ambiance": "suspense",
    "media_ref": "wc:File:Antoine Vollon - Mound of Butter - National Gallery of Art.jpg",
    "punch": {
-    "a": 2.7,
+    "a": 2.48,
     "texte": "+ 18,4 %"
    },
    "couches": [
@@ -1475,7 +1476,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p086",
@@ -1502,7 +1503,7 @@
    },
    "cote": "gauche",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p087",
@@ -1511,7 +1512,7 @@
    "ambiance": "suspense",
    "media_ref": "pi:5003297",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p088",
@@ -1529,7 +1530,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.8
   },
   {
    "id": "p089",
@@ -1538,7 +1539,7 @@
    "ambiance": "emerveillement",
    "media_ref": "pv:134908",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p090",
@@ -1547,7 +1548,7 @@
    "ambiance": "emerveillement",
    "media_ref": "wc:File:Wanner's Farm Narvon Pennsylvania milking parlour cows waiting.jpg",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p091",
@@ -1556,7 +1557,7 @@
    "ambiance": "emerveillement",
    "media_ref": "wc:File:Automatic cow milking system at work in Bronów.webm",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.5
   },
   {
    "id": "p092",
@@ -1575,7 +1576,7 @@
     "secondes": 0
    },
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.5
   },
   {
    "id": "p093",
@@ -1585,7 +1586,7 @@
    "media_ref": "wc:File:Milk powder Incolac.jpg",
    "surtitre": "La poudre de lait",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p094",
@@ -1612,7 +1613,7 @@
    },
    "cote": "gauche",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p095",
@@ -1629,7 +1630,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p096",
@@ -1639,7 +1640,7 @@
    "media_ref": "pv:172915",
    "surtitre": "Juillet 2026",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p097",
@@ -1654,12 +1655,12 @@
     "legende": "de beurre, en gros",
     "prefixe": "≈ ",
     "suffixe": " €",
-    "revele_a": 3.0,
+    "revele_a": 2.21,
     "source": "Calcul d’après OFPM 2026 et Atla, juillet 2026"
    },
    "cote": "gauche",
    "avant_voix": 0.06,
-   "respiration": 0.06
+   "respiration": 0.08
   },
   {
    "id": "p098",
@@ -1668,7 +1669,7 @@
    "ambiance": "emerveillement",
    "media_ref": "wc:File:Powdered whole milk, Heino, 1940s.JPG",
    "punch": {
-    "a": 0.7,
+    "a": 0.53,
     "texte": "≈ 253 € DE POUDRE"
    },
    "couches": [
@@ -1679,7 +1680,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p099",
@@ -1704,7 +1705,7 @@
     "source": "Calcul d’après OFPM 2026 et Atla, juillet 2026"
    },
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.8
   },
   {
    "id": "p100",
@@ -1723,7 +1724,7 @@
    ],
    "pause_apres": 0.5,
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.5
   },
   {
    "id": "p101",
@@ -1732,7 +1733,7 @@
    "ambiance": "revelation",
    "media_ref": "pi:9777788",
    "punch": {
-    "a": 0.3,
+    "a": 0.6,
     "texte": "OUI, MAIS AMORTI"
    },
    "sons": [
@@ -1743,7 +1744,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p102",
@@ -1768,7 +1769,7 @@
     "source": "OFPM, rapport 2026"
    },
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p103",
@@ -1777,7 +1778,7 @@
    "ambiance": "revelation",
    "media_ref": "pv:43637",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p104",
@@ -1791,12 +1792,12 @@
     "valeur": 2,
     "legende": "le beurre en gros",
     "prefixe": "÷ ",
-    "revele_a": 4.1,
+    "revele_a": 3.73,
     "source": "Réussir, 05/02/2026 (cotation Atla)"
    },
    "cote": "gauche",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p105",
@@ -1805,7 +1806,7 @@
    "ambiance": "revelation",
    "media_ref": "pi:1809238",
    "punch": {
-    "a": 1.5,
+    "a": 1.3,
     "texte": "− 11 %"
    },
    "surtitre": "Lait : sept. 2025 → févr. 2026",
@@ -1817,7 +1818,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p106",
@@ -1827,7 +1828,7 @@
    "media_ref": "pi:1587258",
    "surtitre": "5,5 litres pour une plaquette",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p107",
@@ -1846,7 +1847,7 @@
    ],
    "pause_apres": 0.6,
    "avant_voix": 0.06,
-   "respiration": 0.06
+   "respiration": 0.1
   },
   {
    "id": "p108",
@@ -1871,7 +1872,7 @@
     "source": "Calcul d’après OFPM 2026"
    },
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p109",
@@ -1888,7 +1889,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p110",
@@ -1897,7 +1898,7 @@
    "ambiance": "revelation",
    "media_ref": "wc:File:Dairy Cows (20220209-FPAC-RockHillDairy021).webm",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.8
   },
   {
    "id": "p111",
@@ -1906,7 +1907,7 @@
    "ambiance": "colere",
    "media_ref": "pi:62482",
    "punch": {
-    "a": 4.5,
+    "a": 3.1,
     "texte": "448 €"
    },
    "surtitre": "Juillet 2026 · 1 000 litres, lait conventionnel",
@@ -1918,7 +1919,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p112",
@@ -1927,7 +1928,7 @@
    "ambiance": "colere",
    "media_ref": "pi:4464199",
    "punch": {
-    "a": 3.0,
+    "a": 2.41,
     "texte": "482 €"
    },
    "surtitre": "Dernier coût moyen trouvé, aides déduites",
@@ -1939,7 +1940,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p113",
@@ -1966,7 +1967,7 @@
    },
    "cote": "gauche",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p114",
@@ -1982,7 +1983,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.8
   },
   {
    "id": "p115",
@@ -1992,7 +1993,7 @@
    "media_ref": "wc:File:Delhaize crunchy muesli price and Nutri-Score.jpg",
    "surtitre": "1 · Le prix au kilo",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p116",
@@ -2002,7 +2003,7 @@
    "media_ref": "pi:4872619",
    "surtitre": "2 · Le taux de gras",
    "punch": {
-    "a": 1.5,
+    "a": 1.66,
     "texte": "82 %"
    },
    "couches": [
@@ -2013,7 +2014,7 @@
     }
    ],
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p117",
@@ -2044,7 +2045,7 @@
    },
    "cote": "gauche",
    "avant_voix": 0.06,
-   "respiration": 0.2
+   "respiration": 0.34
   },
   {
    "id": "p118",

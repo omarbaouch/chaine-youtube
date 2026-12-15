@@ -247,7 +247,16 @@ for s in montage["scenes"]:
         info = json.load(open(meta, encoding="utf-8"))
         if info.get("texte", "").strip() != texte:
             raise SystemExit(f"Voix n°2 périmée pour {sid} (le texte a changé) : relancer « Voix n°2 épisode » avec ids={sid}")
-        traiter(src, dest, EGALISATION_NEURONALE)
+        # "voix": {"vitesse": 0.93} : débit plus posé (atempo, hauteur inchangée) ; minutages recalés
+        v = float(reglages.get("vitesse", 1) or 1)
+        if v != 1:
+            lent = dest[:-4] + ".lent.wav"
+            ffmpeg("-i", src, "-af", f"atempo={v}", lent)
+            traiter(lent, dest, EGALISATION_NEURONALE)
+            os.remove(lent)
+            info["segments"] = [{**g, "debut": round(g["debut"] / v, 3), "fin": round(g["fin"] / v, 3)} for g in info["segments"]]
+        else:
+            traiter(src, dest, EGALISATION_NEURONALE)
         json.dump({"segments": info["segments"]}, open(dest[:-4] + ".json", "w"), ensure_ascii=False)
         print(f"✔ {sid} : voix n°2 ({info['segments'][-1]['fin']:.1f} s)", flush=True)
         continue
