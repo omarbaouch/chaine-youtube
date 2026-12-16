@@ -623,6 +623,23 @@ Relevé du 15/12 9 h 15 Paris (Statistiques run du 15/12 8 h 15 UTC, réussi ; P
 - Correction : aucune. Aucune fiche en échec depuis le dernier relevé (péages q-dEa9luPU8 : privé, commentaire « en attente », normal, mise en ligne le
   26/01/2027). Semaine du 14 au 20/12 : 0 Short programmé à cette heure, pas de dépassement. Doublons des stats = bug d'affichage (même identifiant).
 
+Relevé du 16/12 9 h 15 Paris (Statistiques run du 16/12 8 h 15 UTC, réussi ; Publier : dernier passage 16/12 1 h 21 UTC réussi) :
+**15 abonnés (+0 en 24 h, +2 sur 7 j)**, 16 647 vues (+18 en 24 h ; +1 076 sur 7 j ; vues Shorts 90 j 16 129).
+**Heures de vidéos longues (365 j) : 16,3 / 8 000 (0,2 %), +0,1 depuis hier** ; rythme ≈ 0,06 h/jour (15,9 le 09/12 → 16,3).
+- ⚠️ **L'épisode beurre n'est toujours PAS en ligne** (aucune fiche déposée dans `bmo-studio-link/publications/`, mardi 18 h raté). Le suivi quotidien n'a pas
+  le droit de publier du nouveau : rien déposé. Le Short b1 prévu ce soir 18 h ne sortira donc pas non plus. Décision à prendre par Omar.
+  Si feu vert : vidéo au prochain 18 h, puis décaler les 3 Shorts après elle (3 par semaine maximum), `LIEN_VIDEO` à remplacer dans les fiches.
+- Épisode en ligne le plus récent, électricité ekpOSolGdnQ (11:21) : 13 vues (+1), durée moyenne 3:55 (35 % regardé), 85 impressions sur 7 j, clic 1,18 %
+  (1 clic : trop peu pour conclure).
+- Aucun Short publié depuis le 12/12. Shorts de moins de 7 jours (vues · Restés · abonnés +), figés :
+  e7 dynamique W95iMIIMCFk 68 à ~15 h → 79 à ~63 h → 79 à ~87 h · 11,4 % (< 100 vues) · 0 ; e6 vieux contrat 76 · 14,5 % (< 100 vues) · 0 ;
+  vin P03g3U6irKM 47 → 56 · 17,8 % (< 100 vues) · 0 (meilleure progression d'hier : +9) ; Tempo 60 · 11,7 % (< 100 vues) · 0 ;
+  mutuelles xfoZY5w8nq4 287 · 16,1 % · 2 ; e4 démarchage 113 · 21,2 % · 0 ; Navigo 236 · 18,3 % · 0.
+  Restés de la chaîne : 21,9 % (13 Shorts de 50 vues et plus).
+- **T10** (miniature de l'épisode) : **pas démarré**, l'épisode n'est pas en ligne. Le relevé du 22/12 ne tient plus : mesurer 7 jours après la mise en ligne réelle.
+- Correction : aucune. Aucune fiche en échec (péages q-dEa9luPU8 : privé, commentaire « en attente », normal, mise en ligne le 26/01/2027).
+  Semaine du 14 au 20/12 : 0 Short programmé, pas de dépassement. Doublons des stats = bug d'affichage (même identifiant).
+
 ## Épisode du mardi 15/12 : « Pourquoi le beurre est si cher ? » (à mesurer par le suivi quotidien)
 **Statut : fabriqué et contrôlé, PAS mis en ligne par la tâche** (accès refusé à `bmo-studio-link` et `le-vrai-prix-medias`). Fiches prêtes dans
 `videos/beurre/_workspace/publication/` (voir LISEZMOI). Tant que la vidéo n'est pas en ligne, T10 n'a pas démarré.
