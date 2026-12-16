@@ -627,7 +627,7 @@ Relevé du 16/12 9 h 15 Paris (Statistiques run du 16/12 8 h 15 UTC, réussi ; P
 **15 abonnés (+0 en 24 h, +2 sur 7 j)**, 16 647 vues (+18 en 24 h ; +1 076 sur 7 j ; vues Shorts 90 j 16 129).
 **Heures de vidéos longues (365 j) : 16,3 / 8 000 (0,2 %), +0,1 depuis hier** ; rythme ≈ 0,06 h/jour (15,9 le 09/12 → 16,3).
 - ⚠️ **L'épisode beurre n'est toujours PAS en ligne** (aucune fiche déposée dans `bmo-studio-link/publications/`, mardi 18 h raté). Le suivi quotidien n'a pas
-  le droit de publier du nouveau : rien déposé. Le Short b1 prévu ce soir 18 h ne sortira donc pas non plus. Décision à prendre par Omar.
+  le droit de publier du nouveau : rien déposé par le relevé. **Suite : Omar a donné son accord dans la matinée, tout est programmé** (voir la section de l'épisode plus bas).
   Si feu vert : vidéo au prochain 18 h, puis décaler les 3 Shorts après elle (3 par semaine maximum), `LIEN_VIDEO` à remplacer dans les fiches.
 - Épisode en ligne le plus récent, électricité ekpOSolGdnQ (11:21) : 13 vues (+1), durée moyenne 3:55 (35 % regardé), 85 impressions sur 7 j, clic 1,18 %
   (1 clic : trop peu pour conclure).
@@ -641,14 +641,15 @@ Relevé du 16/12 9 h 15 Paris (Statistiques run du 16/12 8 h 15 UTC, réussi ; P
   Semaine du 14 au 20/12 : 0 Short programmé, pas de dépassement. Doublons des stats = bug d'affichage (même identifiant).
 
 ## Épisode du mardi 15/12 : « Pourquoi le beurre est si cher ? » (à mesurer par le suivi quotidien)
-**Statut : fabriqué et contrôlé, PAS mis en ligne par la tâche** (accès refusé à `bmo-studio-link` et `le-vrai-prix-medias`). Fiches prêtes dans
-`videos/beurre/_workspace/publication/` (voir LISEZMOI). Tant que la vidéo n'est pas en ligne, T10 n'a pas démarré.
+**Statut au 16/12 : PROGRAMMÉ sur YouTube avec l'accord d'Omar (16/12 matin), mise en ligne mercredi 16/12 à 18 h** : https://youtu.be/hARVbSLkS-E
+(miniature ok, playlist « Le vrai prix — la série » ok, commentaire posté après la mise en ligne). Ne rien redéposer.
 - Vidéo : 8 min 09, 1re en voix n°2 (Qwen, vitesse 0,93). Ouverture : « 63 % » dit et affiché dès la 1re image. Réponse à 6:48 (84 %).
 - **T10 miniature** : vraie plaquette + « 63% » seul (`miniature_secours.jpg`, à remplacer par celle d'Omar). Mesure : clic à 7 j (≥ 100 impressions),
-  à compter du jour réel de mise en ligne. Ne pas la faire tourner avec d'autres miniatures avant ce relevé.
-- Bandes-annonces prévues à 18 h : mercredi 16/12 `b1-litres` (5,5 L), vendredi 18/12 `b2-treize` (13 c), dimanche 20/12 `b3-divise` (÷ 2).
+  à compter du 16/12 18 h : relevé le 23/12. Ne pas la faire tourner avec d'autres miniatures avant ce relevé.
+- Bandes-annonces programmées à 18 h : jeudi 17/12 `b1-litres` N75IPDwhn0k (5,5 L), vendredi 18/12 `b2-treize` NqixtfBrt8M (13 c), dimanche 20/12
+  `b3-divise` e04NaMgm4wQ (÷ 2). 3 Shorts cette semaine : maximum atteint.
   Ouverture chiffre choc (règle n°23) : comparer les Restés au témoin 23,8 %.
-- À vérifier un jour : le 63 % (OFPM 2026, graphique 19) vient de la recherche du lot 2, la page n'a pas pu être rouverte le 15/12.
+- 63 % : recoupé le 16/12 par le calcul (6,17 € de gras par kg ÷ 9,80 € hors taxes), page OFPM toujours pas rouverte.
   « 57 % en 2021 » ne cadre pas avec WikiAgri (≈ 50 %) : ne plus l'utiliser.
 - Technique : `"voix": {"vitesse": 0.93}`, texte sur pastille (`fond`), devinettes agrandies, plus de plan vide au début des mosaïques ni de bande
   noire au bord des photos. Commons limite le débit : ≤ 25 médias Commons par vidéo (ici 48 : préparation du 1er rendu en 2 h).

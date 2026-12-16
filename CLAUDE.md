@@ -192,8 +192,8 @@ coupe au milieu, sous-titres calés. L'ancien mode « tout d'un coup avec repris
 de mots : ne plus l'utiliser sans passer par la méthode du skill `cut-video`.
 
 ## Prochaine vidéo (mise à jour du lundi 14/12/2026)
-**15/12 : épisode beurre FABRIQUÉ, pas encore en ligne** (tâche sans accès à `bmo-studio-link`). Ne pas le refaire : déposer les fiches de
-`videos/beurre/_workspace/publication/` (LISEZMOI). Attention, « 57 % en 2021 » ci-dessous est douteux : ne pas l'utiliser.
+**Épisode beurre PUBLIÉ** (programmé le 16/12/2026 à 18 h, https://youtu.be/hARVbSLkS-E ; 3 Shorts les 17, 18 et 20/12). Ne pas le refaire ni redéposer ses fiches.
+Attention, « 57 % en 2021 » ci-dessous est douteux : ne pas l'utiliser.
 
 **Épisode du mardi 15/12, 18 h : « Le vrai prix du beurre »** (choisi par la tâche du lundi selon la stratégie du 11/12).
 - Pourquoi : 1er de la liste d'Omar ; Short beurre mT5YXzhaL9A = 1 021 vues et 30,7 % de Restés (2e Short de la chaîne), pas encore de vidéo longue.
