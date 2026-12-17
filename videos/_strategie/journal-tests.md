@@ -640,8 +640,22 @@ Relevé du 16/12 9 h 15 Paris (Statistiques run du 16/12 8 h 15 UTC, réussi ; P
 - Correction : aucune. Aucune fiche en échec (péages q-dEa9luPU8 : privé, commentaire « en attente », normal, mise en ligne le 26/01/2027).
   Semaine du 14 au 20/12 : 0 Short programmé, pas de dépassement. Doublons des stats = bug d'affichage (même identifiant).
 
+Relevé du 17/12 9 h 15 Paris (Statistiques run du 17/12 8 h 14 UTC, réussi ; Publier : dernier passage 17/12 2 h 31 UTC réussi) :
+**15 abonnés (+0 en 24 h, +0 sur 7 j)**, 16 653 vues (+6 depuis le relevé du 16/12 ; +675 sur 7 j ; vues Shorts 90 j 16 135).
+**Heures de vidéos longues (365 j) : 16,3 / 8 000 (0,2 %), +0,0 depuis hier** (l'Analytics ne compte pas encore l'épisode beurre) ; rythme ≈ 0,05 h/jour (15,9 le 09/12 → 16,3).
+- **Épisode beurre hARVbSLkS-E (8:09) : en ligne, public depuis le 16/12 à 18 h. 3 vues à ~15 h**, 0 like. Durée moyenne, rétention, impressions et taux de clic :
+  pas encore remontés. Trop tôt pour juger.
+- Électricité ekpOSolGdnQ (11:21) : 13 vues (+0), durée moyenne 3:55 (35 % regardé), 99 impressions sur 7 j, clic 2,02 % (≈ 2 clics : trop peu pour conclure).
+- Aucun Short publié hier (dernier : 12/12). Shorts de moins de 7 jours (vues · Restés · abonnés +), figés : e7 dynamique W95iMIIMCFk 79 à ~111 h · 11,4 % · 0 ;
+  e6 vieux contrat 76 · 14,5 % · 0 ; vin P03g3U6irKM 57 · 19,1 % · 0 (tous < 100 vues). Un peu plus anciens : mutuelles 287 · 16,1 % · 2 ; Navigo 239 · 18,6 % · 0.
+  Restés de la chaîne : 21,8 % (12 Shorts de 50 vues et plus).
+- **T10** (miniature de l'épisode) : **démarré le 16/12 à 18 h, à confirmer** ; clic à 7 j (≥ 100 impressions) à relever le 23/12. Témoin au 17/12 : électricité 2,02 %.
+- Correction : aucune. Toutes les fiches ont réussi (épisode : miniature et commentaire « ok »). Bandes-annonces N75IPDwhn0k (aujourd'hui), NqixtfBrt8M (18/12) et
+  e04NaMgm4wQ (20/12) en privé programmé à 18 h, commentaires « en attente » = normal. 3 Shorts cette semaine : pas de dépassement. Aucun épisode bloqué.
+  Doublons des stats = bug d'affichage (même identifiant).
+
 ## Épisode du mardi 15/12 : « Pourquoi le beurre est si cher ? » (à mesurer par le suivi quotidien)
-**Statut au 16/12 : PROGRAMMÉ sur YouTube avec l'accord d'Omar (16/12 matin), mise en ligne mercredi 16/12 à 18 h** : https://youtu.be/hARVbSLkS-E
+**Statut au 17/12 : EN LIGNE depuis le mercredi 16/12 à 18 h (accord d'Omar du 16/12 matin)** : https://youtu.be/hARVbSLkS-E
 (miniature ok, playlist « Le vrai prix — la série » ok, commentaire posté après la mise en ligne). Ne rien redéposer.
 - Vidéo : 8 min 09, 1re en voix n°2 (Qwen, vitesse 0,93). Ouverture : « 63 % » dit et affiché dès la 1re image. Réponse à 6:48 (84 %).
 - **T10 miniature** : vraie plaquette + « 63% » seul (`miniature_secours.jpg`, à remplacer par celle d'Omar). Mesure : clic à 7 j (≥ 100 impressions),
