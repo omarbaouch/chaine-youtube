@@ -654,6 +654,20 @@ Relevé du 17/12 9 h 15 Paris (Statistiques run du 17/12 8 h 14 UTC, réussi ; P
   e04NaMgm4wQ (20/12) en privé programmé à 18 h, commentaires « en attente » = normal. 3 Shorts cette semaine : pas de dépassement. Aucun épisode bloqué.
   Doublons des stats = bug d'affichage (même identifiant).
 
+Relevé du 18/12 9 h 15 Paris (Statistiques run du 18/12 8 h 14 UTC, réussi ; Publier : dernier passage 18/12 6 h 44 UTC réussi) :
+**15 abonnés (+0 en 24 h, +0 sur 7 j)**, 16 741 vues (+88 en 24 h ; +361 sur 7 j ; vues Shorts 90 j 16 149).
+**Heures de vidéos longues (365 j) : 16,4 / 8 000 (0,2 %), +0,1 depuis hier** ; rythme ≈ 0,06 h/jour (15,9 le 09/12 → 16,4).
+- **Épisode beurre hARVbSLkS-E (8:09) : 4 vues à ~39 h**, 126 impressions sur 7 j, **clic 0,79 %** (1 clic) ; durée moyenne et rétention pas encore remontées,
+  aucune source de trafic encore attribuée. Départ très faible : l'épisode ne profite pas encore des Shorts.
+- **Bande-annonce b1 « 5,5 litres » N75IPDwhn0k : 112 vues à ~15 h** (meilleur départ depuis le Short beurre du 30/11) ; Restés et abonnés pas encore calculés.
+  b2 « 13 centimes » NqixtfBrt8M ce soir 18 h, b3 « ÷ 2 » e04NaMgm4wQ dimanche 18 h.
+- Shorts de moins de 7 jours, figés : e7 dynamique W95iMIIMCFk 79 · 11,4 % · 0 ; e6 vieux contrat 76 · 14,5 % · 0 ; vin P03g3U6irKM 58 · 21,4 % · 0 (tous < 100 vues).
+  Restés de la chaîne : 21,7 % (13 Shorts de 50 vues et plus).
+- **T10** (miniature de l'épisode) : **à confirmer** ; clic à ~39 h 0,79 % sur 126 impressions (1 clic), sous le témoin électricité (2,02 % le 17/12). Relevé à 7 j le 23/12.
+- **Ouverture chiffre choc (bandes-annonces)** : b1 à mesurer dès que les Restés remontent (témoin 23,8 %).
+- Correction : aucune. Toutes les fiches de `publications/fait/` ont réussi, aucune fiche en attente. 3 Shorts cette semaine (17, 18, 20/12) : pas de dépassement.
+  Aucun épisode bloqué (beurre déjà en ligne). Doublons des stats = bug d'affichage (même identifiant).
+
 ## Épisode du mardi 15/12 : « Pourquoi le beurre est si cher ? » (à mesurer par le suivi quotidien)
 **Statut au 17/12 : EN LIGNE depuis le mercredi 16/12 à 18 h (accord d'Omar du 16/12 matin)** : https://youtu.be/hARVbSLkS-E
 (miniature ok, playlist « Le vrai prix — la série » ok, commentaire posté après la mise en ligne). Ne rien redéposer.
