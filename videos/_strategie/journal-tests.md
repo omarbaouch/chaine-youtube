@@ -668,6 +668,20 @@ Relevé du 18/12 9 h 15 Paris (Statistiques run du 18/12 8 h 14 UTC, réussi ; P
 - Correction : aucune. Toutes les fiches de `publications/fait/` ont réussi, aucune fiche en attente. 3 Shorts cette semaine (17, 18, 20/12) : pas de dépassement.
   Aucun épisode bloqué (beurre déjà en ligne). Doublons des stats = bug d'affichage (même identifiant).
 
+Relevé du 19/12 9 h 15 Paris (Statistiques run du 19/12 8 h 15 UTC, réussi ; Publier : dernier passage 19/12 8 h 03 UTC réussi) :
+**15 abonnés (+0 en 24 h, +0 sur 7 j)**, 17 050 vues (+309 en 24 h, meilleure journée depuis fin novembre ; +533 sur 7 j ; vues Shorts 90 j 16 158).
+**Heures de vidéos longues (365 j) : 16,5 / 8 000 (0,2 %), +0,1 depuis hier** ; rythme ≈ 0,06 h/jour (15,9 le 09/12 → 16,5).
+- **Épisode beurre hARVbSLkS-E (8:09) : 4 vues à ~63 h**, durée moyenne 4:19 (**53 % regardé**, sur 3 vues : meilleur % de la chaîne mais trop peu pour conclure),
+  127 impressions sur 7 j, clic 0,79 % (1 clic). Sources : recherche 1, suggestions 1, autre page 1 ; **aucune vue venue des Shorts** malgré 760 vues de bandes-annonces.
+- **Bandes-annonces** (vues ~24 h → ~72 h · Restés · abonnés +) : **b1 « 5,5 litres » N75IPDwhn0k 112 à ~15 h → 436 à ~39 h** (4e Short de décembre au-dessus de 400) ;
+  **b2 « 13 centimes » NqixtfBrt8M 324 à ~15 h** (meilleur départ à 15 h depuis le Short beurre du 30/11). Restés et abonnés pas encore calculés par l'Analytics.
+  b3 « ÷ 2 » e04NaMgm4wQ demain 18 h. Shorts électricité/actu (e6, e7, vin) : figés, sous 100 vues.
+- **T10** (miniature) : **à confirmer** ; 0,79 % à ~63 h sur 127 impressions (1 clic), sous le témoin électricité (2,53 % au 19/12). Relevé à 7 j le 23/12.
+- **Ouverture chiffre choc (bandes-annonces)** : vues nettement au-dessus du lot électricité (436 et 324 contre 34 à 452) ; Restés à relever dès qu'ils remontent (témoin 23,8 %).
+- Observation : les bandes-annonces font des vues mais n'en envoient pas à l'épisode → vérifier que la « Vidéo associée » vers hARVbSLkS-E est bien posée sur b1, b2 (et b3).
+- Correction : aucune. Toutes les fiches de `publications/fait/` ont réussi (b3 : commentaire « en attente », normal avant sa sortie). Aucune fiche en attente.
+  3 Shorts cette semaine (17, 18, 20/12) : pas de dépassement. Aucun épisode bloqué. Doublons des stats = bug d'affichage (même identifiant).
+
 ## Épisode du mardi 15/12 : « Pourquoi le beurre est si cher ? » (à mesurer par le suivi quotidien)
 **Statut au 17/12 : EN LIGNE depuis le mercredi 16/12 à 18 h (accord d'Omar du 16/12 matin)** : https://youtu.be/hARVbSLkS-E
 (miniature ok, playlist « Le vrai prix — la série » ok, commentaire posté après la mise en ligne). Ne rien redéposer.
