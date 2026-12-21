@@ -718,6 +718,21 @@ Chaîne : **15 abonnés (+0 en 7 j)**, 17 534 vues (+908 en 7 j ; Shorts 90 j 16
 - **Sujet du mardi 22/12 : le paquet de cigarettes** (Short MJeQRiAzbcc 1 005 vues ; hausse au 01/01/2027). Accroche « 97 centimes ». Détail dans CLAUDE.md.
 - Aucun Short fabriqué ce lundi. Doublons des stats = bug d'affichage (même identifiant).
 
+Relevé du 21/12 9 h 15 Paris (Statistiques run du 21/12 8 h 14 UTC, réussi ; Publier : dernier passage 21/12 2 h 18 UTC réussi) — chiffres identiques au bilan de 7 h 38 :
+**15 abonnés (+0 en 24 h, +0 sur 7 j)**, 17 534 vues (+27 depuis le relevé du 20/12, après +457 la veille ; +908 sur 7 j ; vues Shorts 90 j 16 991).
+**Heures de vidéos longues (365 j) : 16,5 / 8 000 (0,2 %), +0,0 depuis hier** ; rythme ≈ 0,05 h/jour (15,9 le 09/12 → 16,5).
+- **Épisode beurre hARVbSLkS-E (8:09) : 11 vues à ~4 j 15 h (+5 depuis hier)**, durée moyenne 4:19 (53 %, sur 4 vues), 265 impressions sur 7 j (128 hier), clic 1,13 % (3 clics).
+  Sources (4 vues attribuées) : recherche 2, suggestions 1, autre page 1. L'API ne sait pas dire si des vues viennent des Shorts sur cette vidéo (« indisponible ») :
+  aucune n'est visible, sans que ce soit une preuve d'absence.
+- **Bandes-annonces** (vues ~24 h → ~72 h · Restés · abonnés +) : b1 « 5,5 litres » 436 (~39 h) → 469 (~63 h) → 469 (~87 h) · 44,1 % · 0 ;
+  b2 « 13 centimes » 324 (~15 h) → 354 (~39 h) → 355 (~63 h) · 37,7 % · 0 ; **b3 « ÷ 2 » 2 vues à ~15 h** (b1 112, b2 324 au même âge) · Restés pas encore calculés.
+  b3 est bien public, commentaire « ok » : pas de panne de publication visible, rien à corriger ; à revoir demain (~39 h).
+- **T10** (miniature) : **à confirmer** ; 1,13 % sur 265 impressions, provisoirement sans gain. Relevé officiel à 7 j le 23/12.
+- **T11** (titre) : pas démarré, épisode cigarettes prévu mardi 22/12 à 18 h.
+- **Ouverture chiffre choc** : 41,4 % sur b1 + b2 contre 23,8 % (témoin) : favorable, **à confirmer** avec un 3e Short à 100 vues ou plus.
+- Correction : aucune. Toutes les fiches de `publications/fait/` ont réussi, aucune en attente. Semaine du 21 au 27/12 : 0 Short programmé, pas de dépassement
+  (péages q-dEa9luPU8 : privé, 26/01/2027). Aucun épisode bloqué. Doublons des stats = bug d'affichage (même identifiant).
+
 ## Épisode du mardi 15/12 : « Pourquoi le beurre est si cher ? » (à mesurer par le suivi quotidien)
 **Statut au 17/12 : EN LIGNE depuis le mercredi 16/12 à 18 h (accord d'Omar du 16/12 matin)** : https://youtu.be/hARVbSLkS-E
 (miniature ok, playlist « Le vrai prix — la série » ok, commentaire posté après la mise en ligne). Ne rien redéposer.
