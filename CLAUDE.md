@@ -216,7 +216,9 @@ de mots : ne plus l'utiliser sans passer par la méthode du skill `cut-video`.
   https://revuedestabacs.com/quelques-dizaines-de-centimes-en-plus-en-janvier-2027/ ·
   https://www.jechange.fr/banques/news/paquet-13-50-euros-etat-buraliste-fabricant-produit-plus-taxe ·
   https://www.gustaveroussy.fr/sites/default/files/impact_prix_consommation_tabac_2026.pdf
-- Bandes-annonces : 3 Shorts max (mer., ven., dim. 18 h), chiffre choc dès 0 s, un angle différent chacun, ni les 82 % (Short déjà fait) ni la réponse de l'épisode.
+- **Semaine du 21/12 : seulement 2 bandes-annonces cigarettes, vendredi 25 et dimanche 27/12 à 18 h.** Le mercredi 23/12 à 18 h est pris par le Short test
+  « La chute » (accord d'Omar du 21/12). Dès les premières secondes, dire de quoi on parle (règle n°24 de `monteur-chaine`).
+- Bandes-annonces : chiffre choc dès 0 s, un angle différent chacun, ni les 82 % (Short déjà fait) ni la réponse de l'épisode.
 - Après publication : Omar met « Vidéo associée » vers l'épisode sur le Short MJeQRiAzbcc et sur les 3 bandes-annonces.
 
 **Épisode beurre PUBLIÉ** (16/12/2026, https://youtu.be/hARVbSLkS-E ; 3 Shorts les 17, 18 et 20/12). Ne pas le refaire ni redéposer ses fiches.

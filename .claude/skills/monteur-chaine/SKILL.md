@@ -439,3 +439,15 @@ jaune (T7-D), ni la voix d'Omar (T7-B), ni le sujet (T5) n'ont changé la réten
 7. **Exception** : le quiz « Devine le prix » ouvre sur sa question + les 3 réponses dans les 4 premières secondes (le jeu remplace le chiffre).
 `scripts/short_vertical.py` affiche un ⚠ « règle n°23 » si la 1re phrase contient « ? », si le plan 1 n'a pas de `chiffre`, ou si `fin` est lue ;
 quand le plan 1 a un `chiffre`, la carte jaune n'est plus mise par-dessus. Mesure : test T9 du journal.
+
+## Règle n°24 — On doit savoir de quoi on parle dès le début (retour d'Omar, 21/12/2026, sur « La chute »)
+Omar : « J'aime bien la vidéo, elle est pas mal. Sauf qu'il n'y a pas d'introduction, on ne sait pas de quoi on parle, ça dure 30 secondes. »
+« La chute » ouvrait sur « Tout en bas, il y a une chose qui ne devrait pas être là » : ni le lieu, ni le sujet, ni l'enjeu n'étaient dits.
+Application (à vérifier avant chaque rendu) :
+1. La 1re ou la 2e phrase dit clairement **le sujet** : quoi, où, et ce qu'on va découvrir. Exemple pour « La chute » :
+   « Voici l'endroit le plus profond de l'océan : la fosse des Mariannes. On descend voir ce qu'on y a trouvé. »
+2. Le sujet est aussi **écrit à l'écran** dans les 3 premières secondes (lieu ou objet nommé, pas seulement un chiffre).
+3. C'est une phrase, pas un générique : la règle n°23 tient toujours (chiffre fort dès la 1re seconde, pas de logo, pas de blanc). Le mystère porte
+   sur la RÉPONSE, jamais sur le SUJET.
+4. Test : montrer les 4 premières secondes à quelqu'un qui n'a lu ni titre ni description. S'il ne peut pas dire de quoi ça parle, réécrire.
+Ce qui a plu : le plan unique en 3D (`videos/_3d/chute/`).
