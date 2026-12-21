@@ -1,0 +1,57 @@
+name: Short 3D (plan unique Blender)
+
+# Nouveau format testé le 21/12/2026 : un seul plan continu en 3D (Blender Cycles), voix n°2, son fabriqué.
+# etape = voix (voix clonée + minutage) ou rendu (images réparties sur 20 machines). Tout arrive dans la Release « 3d-<slug> ».
+on:
+  workflow_dispatch:
+    inputs:
+      slug: {description: "Dossier dans videos/_3d", required: true}
+      etape: {description: "voix | rendu", required: true}
+      images: {description: "Nombre total d'images", required: false, default: "900"}
+
+permissions:
+  contents: write
+
+jobs:
+  voix:
+    if: inputs.etape == 'voix'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: Voix n°2
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox libsox-dev > /dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q -U qwen-tts soundfile numpy faster-whisper num2words
+          python scripts/voix_qwen_shorts.py "videos/_3d/${{ inputs.slug }}"
+      - name: Publier
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          gh release view "3d-${{ inputs.slug }}" >/dev/null 2>&1 || gh release create "3d-${{ inputs.slug }}" --title "Short 3D ${{ inputs.slug }}" --notes "Fichiers de travail" --prerelease
+          gh release upload "3d-${{ inputs.slug }}" videos/_3d/${{ inputs.slug }}/voix/* --clobber
+  rendu:
+    if: inputs.etape == 'rendu'
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - name: Images
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libxkbcommon0 libsm6 > /dev/null
+          pip install -q bpy==5.3.1 numpy
+          mkdir -p out
+          python "videos/_3d/${{ inputs.slug }}/scene.py" --part ${{ matrix.part }} --parts 20 --images ${{ inputs.images }} --out out
+          tar cf "images-${{ matrix.part }}.tar" -C out .
+      - name: Publier
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: gh release upload "3d-${{ inputs.slug }}" "images-${{ matrix.part }}.tar" --clobber

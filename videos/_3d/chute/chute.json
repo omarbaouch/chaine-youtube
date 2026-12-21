@@ -1,0 +1,26 @@
+{
+ "id": "chute",
+ "titre": "Tout au fond de l'océan, il y avait déjà ça #shorts",
+ "voix_moteur": "qwen",
+ "plans": [
+  {"texte": "Tout en bas, il y a une chose qui ne devrait pas être là.", "pause_apres": 0.35},
+  {"texte": "Laisse-toi tomber.", "pause_apres": 0.7},
+  {"texte": "Deux cents mètres. Le soleil s'efface.", "pause_apres": 0.45},
+  {"texte": "Mille mètres. Il fait noir. Pour toujours.", "pause_apres": 0.7},
+  {"texte": "Ne bouge pas.", "pause_apres": 2.0},
+  {"texte": "Un cachalot. Il chasse ici.", "pause_apres": 0.7},
+  {"texte": "Trois mille huit cents mètres. La profondeur du Titanic.", "pause_apres": 0.8},
+  {"texte": "Huit mille trois cents. Le poisson le plus profond jamais filmé.", "pause_apres": 0.4},
+  {"texte": "Plus bas, on n'en a jamais vu.", "pause_apres": 0.7},
+  {"texte": "Et là, tout au fond...", "pause_apres": 1.4},
+  {"texte": "Un sac plastique.", "pause_apres": 1.1},
+  {"texte": "À l'époque, deux humains seulement étaient descendus au fond.", "pause_apres": 0.35},
+  {"texte": "Notre sac, lui, y était déjà.", "pause_apres": 1.0}
+ ],
+ "sources": [
+  "Sac plastique à 10 898 m, fosse des Mariannes, filmé en 1998 (JAMSTEC) : https://news.mongabay.com/2018/06/the-plastic-crisis-sinks-to-a-new-low-in-the-deep-sea/ ; https://www.guinnessworldrecords.com/world-records/562338-deepest-plastic-debris-found-in-the-sea",
+  "Lumière dans l'océan (200 m, 1 000 m) : https://oceanservice.noaa.gov/facts/light_travel.html",
+  "Poisson filmé à 8 336 m : https://www.guinnessworldrecords.com/world-records/deepest-fish",
+  "Descentes humaines au point le plus profond (1960 : 2 personnes ; suivante en 2012) : https://en.wikipedia.org/wiki/List_of_people_who_descended_to_Challenger_Deep"
+ ]
+}
