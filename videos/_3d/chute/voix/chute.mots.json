@@ -1,0 +1,437 @@
+[
+{
+"texte": "Tout",
+"debut": 0.0,
+"fin": 0.1
+},
+{
+"texte": "en",
+"debut": 0.1,
+"fin": 0.3
+},
+{
+"texte": "bas,",
+"debut": 0.3,
+"fin": 0.5
+},
+{
+"texte": "il",
+"debut": 0.72,
+"fin": 1.0
+},
+{
+"texte": "y",
+"debut": 1.0,
+"fin": 1.1
+},
+{
+"texte": "a",
+"debut": 1.1,
+"fin": 1.16
+},
+{
+"texte": "une",
+"debut": 1.16,
+"fin": 1.24
+},
+{
+"texte": "chose",
+"debut": 1.24,
+"fin": 1.5
+},
+{
+"texte": "qui",
+"debut": 1.5,
+"fin": 1.66
+},
+{
+"texte": "ne",
+"debut": 1.66,
+"fin": 1.78
+},
+{
+"texte": "devrait",
+"debut": 1.78,
+"fin": 2.0
+},
+{
+"texte": "pas",
+"debut": 2.0,
+"fin": 2.2
+},
+{
+"texte": "être",
+"debut": 2.2,
+"fin": 2.4
+},
+{
+"texte": "là.",
+"debut": 2.4,
+"fin": 2.6
+},
+{
+"texte": "Laisse-toi",
+"debut": 3.045,
+"fin": 3.514
+},
+{
+"texte": "tomber.",
+"debut": 3.555,
+"fin": 3.896
+},
+{
+"texte": "Deux",
+"debut": 4.69,
+"fin": 5.07
+},
+{
+"texte": "cents",
+"debut": 5.07,
+"fin": 5.73
+},
+{
+"texte": "mètres.",
+"debut": 5.97,
+"fin": 6.33
+},
+{
+"texte": "Le",
+"debut": 6.33,
+"fin": 6.69
+},
+{
+"texte": "soleil",
+"debut": 6.69,
+"fin": 6.75
+},
+{
+"texte": "s'efface.",
+"debut": 6.75,
+"fin": 7.11
+},
+{
+"texte": "Mille",
+"debut": 7.703,
+"fin": 7.863
+},
+{
+"texte": "mètres.",
+"debut": 7.863,
+"fin": 8.363
+},
+{
+"texte": "Il",
+"debut": 8.623,
+"fin": 8.683
+},
+{
+"texte": "fait",
+"debut": 8.683,
+"fin": 8.823
+},
+{
+"texte": "noir.",
+"debut": 8.823,
+"fin": 9.083
+},
+{
+"texte": "Pour",
+"debut": 9.083,
+"fin": 9.683
+},
+{
+"texte": "toujours.",
+"debut": 9.683,
+"fin": 9.963
+},
+{
+"texte": "Ne",
+"debut": 10.804,
+"fin": 10.964
+},
+{
+"texte": "bouge",
+"debut": 10.964,
+"fin": 11.264
+},
+{
+"texte": "pas.",
+"debut": 11.264,
+"fin": 11.424
+},
+{
+"texte": "Un",
+"debut": 13.506,
+"fin": 13.626
+},
+{
+"texte": "cachalot.",
+"debut": 13.626,
+"fin": 14.166
+},
+{
+"texte": "Il",
+"debut": 14.546,
+"fin": 14.826
+},
+{
+"texte": "chasse",
+"debut": 14.826,
+"fin": 15.126
+},
+{
+"texte": "ici.",
+"debut": 15.126,
+"fin": 15.326
+},
+{
+"texte": "Trois",
+"debut": 16.147,
+"fin": 16.388
+},
+{
+"texte": "mille",
+"debut": 16.409,
+"fin": 16.651
+},
+{
+"texte": "huit",
+"debut": 16.672,
+"fin": 16.879
+},
+{
+"texte": "cents",
+"debut": 16.897,
+"fin": 17.138
+},
+{
+"texte": "mètres.",
+"debut": 17.159,
+"fin": 17.435
+},
+{
+"texte": "La",
+"debut": 17.459,
+"fin": 17.597
+},
+{
+"texte": "profondeur",
+"debut": 17.609,
+"fin": 18.023
+},
+{
+"texte": "du",
+"debut": 18.059,
+"fin": 18.197
+},
+{
+"texte": "Titanic.",
+"debut": 18.209,
+"fin": 18.52
+},
+{
+"texte": "Huit",
+"debut": 19.768,
+"fin": 20.003
+},
+{
+"texte": "mille",
+"debut": 20.023,
+"fin": 20.296
+},
+{
+"texte": "trois",
+"debut": 20.32,
+"fin": 20.593
+},
+{
+"texte": "cents.",
+"debut": 20.617,
+"fin": 20.89
+},
+{
+"texte": "Le",
+"debut": 20.914,
+"fin": 21.07
+},
+{
+"texte": "poisson",
+"debut": 21.084,
+"fin": 21.435
+},
+{
+"texte": "le",
+"debut": 21.466,
+"fin": 21.622
+},
+{
+"texte": "plus",
+"debut": 21.635,
+"fin": 21.87
+},
+{
+"texte": "profond",
+"debut": 21.89,
+"fin": 22.241
+},
+{
+"texte": "jamais",
+"debut": 22.272,
+"fin": 22.584
+},
+{
+"texte": "filmé.",
+"debut": 22.611,
+"fin": 22.885
+},
+{
+"texte": "Plus",
+"debut": 23.33,
+"fin": 23.532
+},
+{
+"texte": "bas,",
+"debut": 23.549,
+"fin": 23.717
+},
+{
+"texte": "on",
+"debut": 23.732,
+"fin": 23.867
+},
+{
+"texte": "n'en",
+"debut": 23.878,
+"fin": 24.047
+},
+{
+"texte": "a",
+"debut": 24.061,
+"fin": 24.162
+},
+{
+"texte": "jamais",
+"debut": 24.171,
+"fin": 24.44
+},
+{
+"texte": "vu.",
+"debut": 24.463,
+"fin": 24.598
+},
+{
+"texte": "Et",
+"debut": 25.382,
+"fin": 25.482
+},
+{
+"texte": "là,",
+"debut": 25.482,
+"fin": 25.622
+},
+{
+"texte": "tout",
+"debut": 25.882,
+"fin": 26.042
+},
+{
+"texte": "au",
+"debut": 26.042,
+"fin": 26.202
+},
+{
+"texte": "fond...",
+"debut": 26.202,
+"fin": 26.362
+},
+{
+"texte": "Un",
+"debut": 27.855,
+"fin": 27.975
+},
+{
+"texte": "sac",
+"debut": 27.975,
+"fin": 28.175
+},
+{
+"texte": "plastique.",
+"debut": 28.175,
+"fin": 28.735
+},
+{
+"texte": "À",
+"debut": 29.932,
+"fin": 30.035
+},
+{
+"texte": "l'époque,",
+"debut": 30.044,
+"fin": 30.353
+},
+{
+"texte": "deux",
+"debut": 30.38,
+"fin": 30.586
+},
+{
+"texte": "humains",
+"debut": 30.604,
+"fin": 30.914
+},
+{
+"texte": "seulement",
+"debut": 30.94,
+"fin": 31.318
+},
+{
+"texte": "étaient",
+"debut": 31.351,
+"fin": 31.661
+},
+{
+"texte": "descendus",
+"debut": 31.688,
+"fin": 32.066
+},
+{
+"texte": "au",
+"debut": 32.098,
+"fin": 32.236
+},
+{
+"texte": "fond.",
+"debut": 32.248,
+"fin": 32.454
+},
+{
+"texte": "Notre",
+"debut": 32.934,
+"fin": 33.154
+},
+{
+"texte": "sac,",
+"debut": 33.154,
+"fin": 33.474
+},
+{
+"texte": "lui,",
+"debut": 33.554,
+"fin": 33.774
+},
+{
+"texte": "y",
+"debut": 34.134,
+"fin": 34.194
+},
+{
+"texte": "était",
+"debut": 34.194,
+"fin": 34.334
+},
+{
+"texte": "déjà.",
+"debut": 34.334,
+"fin": 34.594
+}
+]
