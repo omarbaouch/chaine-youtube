@@ -746,3 +746,9 @@ Relevé du 21/12 9 h 15 Paris (Statistiques run du 21/12 8 h 14 UTC, réussi ; P
   « 57 % en 2021 » ne cadre pas avec WikiAgri (≈ 50 %) : ne plus l'utiliser.
 - Technique : `"voix": {"vitesse": 0.93}`, texte sur pastille (`fond`), devinettes agrandies, plus de plan vide au début des mosaïques ni de bande
   noire au bord des photos. Commons limite le débit : ≤ 25 médias Commons par vidéo (ici 48 : préparation du 1er rendu en 2 h).
+
+## Test T12 — plan unique en 3D, sujet sans aucun prix (21/12/2026, demande d'Omar en direct)
+- « La chute » (36 s) : une descente continue de la surface à 10 898 m, sans coupe. Méduses, cachalot, Titanic, poisson-limace, puis un sac plastique.
+  Blender Cycles calculé sur GitHub Actions (workflow « Short 3D »), voix n°2, son entièrement synthétisé. Fichiers : `videos/_3d/chute/`.
+- **Pas publié : attend l'accord d'Omar.** Fiche prête : `videos/_3d/chute/publication.json`. À la sortie : Restés à 48 h (≥ 100 vues) et abonnés, contre b1/b2 (41,4 %).
+- Limites : hors thème de la chaîne (« Le Vrai Prix ») ; compte dans les 3 Shorts de la semaine. Calcul ≈ 2 h, le sac de près est le plus lent.

@@ -59,7 +59,7 @@ wet = np.stack([fftconvolve(RES[:, i], ir[i])[:n] for i in (0, 1)], 1); gate = n
 M = M0 + (RES + .55 * wet) * np.where((t > NOIR + .12) & (t < P[10] - .07), np.minimum(gate, 1), gate)[:, None]
 # battements de cœur (secs) : ils restent seuls dans le noir
 a = LAMPE + .9; 
-def coeur(): s = S(.4); return np.sin(2 * np.pi * (46 * s + 30 * (1 - np.exp(-s * 30)) / 30)) * np.exp(-s * 13)
+def coeur(): s = S(.4); p = 2 * np.pi * (46 * s + 30 * (1 - np.exp(-s * 30)) / 30); return (np.sin(p) + .55 * np.sin(2 * p) + .3 * np.sin(3 * p)) * np.exp(-s * 13)
 while a < P[10] - .15:
     if not (P[6] - .3 < a < P[7] + .4): g = .5 if a < P[8] else .85; pose(coeur(), a, g); pose(coeur(), a + .2, g * .6)
     a += .98 if a < P[8] else .74
@@ -69,4 +69,9 @@ v = np.pad(v, (0, max(0, n - len(v))))[:n]; e = np.sqrt(np.convolve(v ** 2, np.o
 M = np.tanh(M * .95) * d[:, None]; X = M * .62 + 1.05 * v[:, None]; X[-int(.12 * SR):] *= np.linspace(1, 0, int(.12 * SR))[:, None]
 import wave
 X = X / max(1, np.abs(X).max() / .97); w = wave.open('/tmp/chute-brut.wav', 'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((X * 32767).astype('<i2').tobytes()); w.close()
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', '/tmp/chute-brut.wav', '-af', 'loudnorm=I=-14:TP=-1.2:LRA=14', '-ar', '48000', sys.argv[2]], check=True)
+# niveau : gain fixe + limiteur (le loudnorm dynamique remontait les silences)
+def lufs(x):
+    r = subprocess.run(['ffmpeg', '-i', x, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr; return float(r.rsplit('I:', 1)[1].split('LUFS')[0])
+g = -14 - lufs('/tmp/chute-brut.wav')
+for _ in range(3):
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', '/tmp/chute-brut.wav', '-af', f'volume={g}dB,aresample=192000,alimiter=limit=0.84:attack=4:release=80:level=false,aresample=48000', sys.argv[2]], check=True); g += -14 - lufs(sys.argv[2])
