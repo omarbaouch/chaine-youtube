@@ -191,29 +191,41 @@ dans chaque fiche → `scripts/voix_omar_entier.py` (workflow Shorts) : nettoyag
 coupe au milieu, sous-titres calés. L'ancien mode « tout d'un coup avec reprises » (`decoupe.json`, `scripts/voix_omar.py`) coupait des fins
 de mots : ne plus l'utiliser sans passer par la méthode du skill `cut-video`.
 
-## Prochaine vidéo (mise à jour du lundi 14/12/2026)
-**Épisode beurre PUBLIÉ** (programmé le 16/12/2026 à 18 h, https://youtu.be/hARVbSLkS-E ; 3 Shorts les 17, 18 et 20/12). Ne pas le refaire ni redéposer ses fiches.
-Attention, « 57 % en 2021 » ci-dessous est douteux : ne pas l'utiliser.
+## Prochaine vidéo (mise à jour du lundi 21/12/2026)
+**Épisode du mardi 22/12, 18 h : « Le vrai prix du paquet de cigarettes »** (choisi par la tâche du lundi, 2e de la liste d'Omar).
+- Pourquoi : Short MJeQRiAzbcc = 1 005 vues, pas encore de vidéo longue. Et l'actu tombe pile : nouveaux prix au **01/01/2027** (arrêté du 25/11/2026,
+  JO du 04/12), beaucoup d'articles « prix cigarettes 2027 » en décembre : c'est la requête du moment.
+- Angle « qui touche quoi » sur le paquet à 13,50 € de l'exemple officiel des Douanes (page du 05/01/2026, barème 2026) :
+  État 11,14 € (accise 8,89 € + TVA 2,25 €, soit 82,5 %), buraliste 1,389 € brut, fabricant 0,97 € (ce qui reste, coûts compris : pas un bénéfice).
+  Paquet à 11,50 € : accise 7,791 €, TVA 1,92 €, buraliste 1,183 €, fabricant 0,61 €.
+  Fil rouge (réponse vers 85 %) : quand le paquet prend 50 centimes au 1er janvier, qui les touche ?
+- Chiffre d'accroche (0 s, dit et affiché) : **« 97 centimes »** — sur un paquet à 13,50 €, tout ce qui reste au fabricant pour le tabac,
+  l'usine, le transport et son bénéfice. Les 82 % de l'État (déjà dits dans le Short) viennent juste après.
+- 3 titres (recherche YouTube) : **« Prix des cigarettes 2027 : qui touche quoi ? »** (à utiliser, test T11) · « Pourquoi les cigarettes sont si chères ? » ·
+  « Le vrai prix d'un paquet de cigarettes »
+- Miniature : même recette que le beurre (T10, à ne pas changer cette semaine) : un paquet neutre SANS marque en gros plan + « 0,97 € » seul.
+- À vérifier par le documentaliste : 1) barème 2027 pas encore publié le 05/12 : ne jamais annoncer la répartition 2027 comme officielle, dire « barème 2026 » ;
+  2) hausse du 01/01 : 286 références sur 441 augmentent, +28 centimes en moyenne, une grande marque de 13,50 à 14 € (jechange, presse : à recouper avec la liste
+  des Douanes) ; 3) jechange donne 11,40 € pour l'État contre 11,14 € aux Douanes : sans doute un prélèvement sur la remise du buraliste, à éclaircir ;
+  4) `lot1_recherche.md` §8 dit « 14 € depuis le 1er nov. » : contredit par la presse de décembre (14 € au 01/01), ne pas l'utiliser.
+- Prudence (la loi Évin interdit la publicité pour le tabac, même indirecte) : aucune marque ni logo à l'image, au titre ou dans la voix ; paquets neutres floutés ;
+  pas de fumeur mis en valeur, pas de « bon plan » ni d'achat à l'étranger ; ton factuel, coût pour la santé cité avec source (OFDT, Santé publique France),
+  « Tabac info service : 39 89 » en description.
+- Sources : https://www.douane.gouv.fr/fiche/la-fiscalite-appliquee-aux-tabacs-manufactures-et-la-composition-du-prix-de-vente-au-detail ·
+  https://www.jechange.fr/banques/news/prix-cigarettes-1er-janvier-2027-marlboro-14-euros-paquet-par-jour-5000-euros-liste-par-marque ·
+  https://revuedestabacs.com/quelques-dizaines-de-centimes-en-plus-en-janvier-2027/ ·
+  https://www.jechange.fr/banques/news/paquet-13-50-euros-etat-buraliste-fabricant-produit-plus-taxe ·
+  https://www.gustaveroussy.fr/sites/default/files/impact_prix_consommation_tabac_2026.pdf
+- Bandes-annonces : 3 Shorts max (mer., ven., dim. 18 h), chiffre choc dès 0 s, un angle différent chacun, ni les 82 % (Short déjà fait) ni la réponse de l'épisode.
+- Après publication : Omar met « Vidéo associée » vers l'épisode sur le Short MJeQRiAzbcc et sur les 3 bandes-annonces.
 
-**Épisode du mardi 15/12, 18 h : « Le vrai prix du beurre »** (choisi par la tâche du lundi selon la stratégie du 11/12).
-- Pourquoi : 1er de la liste d'Omar ; Short beurre mT5YXzhaL9A = 1 021 vues et 30,7 % de Restés (2e Short de la chaîne), pas encore de vidéo longue.
-  Recherches des gens : « pourquoi le beurre est si cher », « prix du beurre », flambée et records de 2024-2025, ventes au plus bas en 2025 (Réussir).
-- Angle « qui touche quoi » sur une plaquette de 250 g (~2,60 €) : la matière grasse du lait (et ce qu'en touche vraiment l'éleveur, payé au litre
-  de lait entier), la laiterie / la marque, le magasin, l'État (TVA 5,5 %). Fil rouge : pourquoi le beurre a flambé quand le lait, lui, n'a pas suivi.
-  Attention (recherche du lot 2) : « matière première » ≠ part de l'éleveur ; le 45,2 % de 2024 (Réussir) ne se raccorde pas au 63 % : ne pas mélanger.
-- Chiffre d'accroche (0 s, dit et affiché) : **« 63 % »** — hors taxes, 63 % du prix de ta plaquette paie la seule matière grasse du lait
-  (57 % en 2021 ; OFPM, synthèse 2026, graphique 19). Kilo à 10,34 € en 2025 (9,83 € en 2024). Le documentaliste vérifie s'il y a plus récent.
-- 3 titres (recherche YouTube) : « Pourquoi le beurre est si cher ? » · « Le vrai prix du beurre » · « Prix du beurre : qui touche quoi ? »
-- Miniature (test T10 du journal) : une vraie plaquette de beurre en gros plan + UN chiffre (≤ 3 mots), 30-40 % de vide, rien d'autre.
-- Sources de départ : `videos/_shorts/lot2_recherche.md` §5 et `lot2_fact_check.md`, https://observatoire-prixmarges.franceagrimer.fr/sites/default/files/pictures/2026_ofpm_synthese.pdf,
-  https://observatoire-prixmarges.franceagrimer.fr/sites/default/files/pictures/10_2026_section_5_lait_de_vache_v5.pdf
-- Bandes-annonces : 3 Shorts max (mer., ven., dim. 18 h), un angle différent chacun, jamais la réponse principale de l'épisode.
-- Après publication : Omar met « Vidéo associée » vers l'épisode sur le Short beurre mT5YXzhaL9A et sur les 3 bandes-annonces.
+**Épisode beurre PUBLIÉ** (16/12/2026, https://youtu.be/hARVbSLkS-E ; 3 Shorts les 17, 18 et 20/12). Ne pas le refaire ni redéposer ses fiches.
+« 57 % en 2021 » était douteux : ne jamais l'utiliser.
 
 **Jouets de Noël : EN PAUSE.** Préparés jusqu'aux rushes choisis (`videos/jouets/`, 11/12), jamais rendus ni publiés ; hors règle « Short > 400 vues »
 et périmés après Noël. À reprendre seulement si Omar le demande (ou en novembre 2027).
 Déjà publiés en vidéo longue (ne pas refaire) : baguette, cacao/chocolat, essence, café en capsule, Black Friday (https://youtu.be/4tQfKevyzCM),
-électricité (https://youtu.be/ekpOSolGdnQ). Ordre suivant au 11/12 : cigarettes, livre, steak haché, Doliprane, eau en bouteille, iPhone.
+électricité (https://youtu.be/ekpOSolGdnQ), beurre. Ordre suivant après les cigarettes : livre, steak haché, Doliprane, eau en bouteille, iPhone.
 
 (Historique) **Vidéo du mardi 17/11 : l'électricité, 1re vidéo au format classement** (décision du 15/11, audit `videos/_strategie/audit-2026-11-15.md`) :
 - Angle : « Les offres d'électricité : lesquelles éviter, lesquelles prendre » + la promesse annoncée à la fin de Black Friday

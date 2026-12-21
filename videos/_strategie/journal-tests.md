@@ -697,6 +697,27 @@ Relevé du 20/12 9 h 15 Paris (Statistiques run du 20/12 8 h 14 UTC, réussi ; P
 - Correction : aucune. Toutes les fiches de `publications/fait/` ont réussi (b3 : privé programmé ce soir 18 h, commentaire « en attente », normal). Aucune fiche en attente.
   3 Shorts cette semaine (17, 18, 20/12) : pas de dépassement ; semaine du 21/12 : aucun Short programmé. Aucun épisode bloqué. Doublons des stats = bug d'affichage.
 
+## Bilan du lundi 21/12 (tâche du lundi, stats du 21/12 6 h 38 UTC, run réussi)
+Chaîne : **15 abonnés (+0 en 7 j)**, 17 534 vues (+908 en 7 j ; Shorts 90 j 16 991).
+**Heures de vidéos longues (365 j) : 16,5 / 8 000 (0,2 %), +0,3 h sur la semaine** (16,2 le 14/12 ; l'Analytics ne compte encore que 4 vues du beurre).
+- Vidéos longues : **beurre hARVbSLkS-E 11 vues à ~4,5 jours**, durée moyenne 4:19 (53 %, meilleur % de la chaîne, mais sur 4 vues), 265 impressions, clic 1,13 %.
+  Les autres : électricité 14 vues, 3:41 (32 %) ; cacao 200, 2:56 (38 %), clic 3,39 % sur 118 impressions ; baguette 355, 2:42 (33 %), 0 clic sur 126.
+  Rétention du beurre à 30 s et creux de 0:14 : pas encore remontés.
+- Shorts de la semaine (vues · Restés · abonnés) : **b1 « 5,5 litres » 469 · 44,1 % · 0** (meilleur) ; b2 « 13 centimes » 355 · 37,7 % · 0 ;
+  b3 « ÷ 2 » e04NaMgm4wQ **2 vues à ~13 h 30** (b1 112 et b2 324 à ~15 h) : départ quasi nul, à surveiller, trop tôt pour juger. Restés de la chaîne : 26,2 %.
+- **Ouverture chiffre choc (suite de T9)** : b1 + b2 = 335 engagées / 810 vues = **41,4 %** contre témoin 23,8 % (**+17,6 pts**). Très favorable, mais 2 Shorts sur les
+  3 demandés, même sujet, et ils ont aussi la nouvelle voix n°2 : l'effet n'est pas attribuable au seul chiffre. L'ouverture **reste la règle** ;
+  conclusion définitive avec b3 (≥ 100 vues) ou le 1er Short cigarettes. Encore loin des 60 % visés.
+- **T10 (miniature objet + un chiffre) : conclusion provisoire, pas de gain.** 1,13 % (3 clics / 265 impressions), sous le seuil de 2 %. Relevé officiel à 7 j le 23/12 ;
+  sauf retournement (≥ 3 %), hypothèse rejetée. Prévu par la règle du 14/12 : on passe au titre.
+- **Test de la semaine : T11, le titre de l'épisode** (une seule variable ; miniature gardée dans la recette T10 : objet + un chiffre).
+  A (témoin) = « Pourquoi le beurre est si cher ? » (question générale) ; B = **« Prix des cigarettes 2027 : qui touche quoi ? »** (requête d'actualité datée).
+  Mesure : clic à 7 j (≥ 100 impressions) et vues venues de la recherche YouTube, relevés le 29/12. Décision : clic ≥ 3 % → titre « prix + année » par défaut ;
+  < 2 % → le blocage n'est ni la miniature ni le titre seuls, tester la 1re minute et la distribution. Limite : le sujet change aussi, donc indice, pas preuve.
+- Constat n°1 : les bandes-annonces font 826 vues et **aucune vue attribuée aux Shorts** sur l'épisode → « Vidéo associée » à vérifier par Omar sur b1, b2, b3.
+- **Sujet du mardi 22/12 : le paquet de cigarettes** (Short MJeQRiAzbcc 1 005 vues ; hausse au 01/01/2027). Accroche « 97 centimes ». Détail dans CLAUDE.md.
+- Aucun Short fabriqué ce lundi. Doublons des stats = bug d'affichage (même identifiant).
+
 ## Épisode du mardi 15/12 : « Pourquoi le beurre est si cher ? » (à mesurer par le suivi quotidien)
 **Statut au 17/12 : EN LIGNE depuis le mercredi 16/12 à 18 h (accord d'Omar du 16/12 matin)** : https://youtu.be/hARVbSLkS-E
 (miniature ok, playlist « Le vrai prix — la série » ok, commentaire posté après la mise en ligne). Ne rien redéposer.
