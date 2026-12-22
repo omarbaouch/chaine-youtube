@@ -1,0 +1,607 @@
+{
+ "titre": "Prix des cigarettes 2027 : qui touche quoi ?",
+ "format": {
+  "largeur": 1920,
+  "hauteur": 1080,
+  "fps": 30
+ },
+ "transition_defaut": "coupe",
+ "duree_transition": 8,
+ "voix": {
+  "moteur": "qwen",
+  "vitesse": 0.93
+ },
+ "musique": {
+  "fichier": "../../public/sfx/musique-enquete.wav",
+  "volume": 0.2
+ },
+ "etalonnage": {
+  "contraste": 1.06,
+  "saturation": 1.08,
+  "luminosite": 1
+ },
+ "grain": true,
+ "sous_titres": {
+  "actifs": true,
+  "mots_par_ligne": 4
+ },
+ "respiration": 0.15,
+ "musiques": {
+  "suspense": "public/musique/suspense.mp3",
+  "tension": "public/musique/tension.mp3",
+  "colere": "public/musique/colere.mp3",
+  "emerveillement": "public/musique/emerveillement.mp3",
+  "humour": "public/musique/humour.mp3",
+  "revelation": "public/musique/revelation.mp3",
+  "espoir": "public/musique/espoir.mp3"
+ },
+ "musiques_titres": {
+  "suspense": [
+   "Hitman",
+   "Hidden Agenda",
+   "Investigations"
+  ],
+  "tension": [
+   "Lightless Dawn",
+   "Long Note Four",
+   "Dark Times"
+  ],
+  "colere": [
+   "Volatile Reaction",
+   "The Escalation",
+   "Crusade - Heavy Industry"
+  ],
+  "emerveillement": [
+   "Ascending the Vale",
+   "Heroic Age",
+   "Inspired"
+  ],
+  "humour": [
+   "Monkeys Spinning Monkeys",
+   "Fluffing a Duck",
+   "Sneaky Snitch"
+  ],
+  "revelation": [
+   "Five Armies",
+   "Volatile Reaction",
+   "Heroic Age"
+  ],
+  "espoir": [
+   "Lasting Hope",
+   "Wholesome",
+   "Carefree"
+  ]
+ },
+ "scenes": [
+  {
+   "id": "p001",
+   "texte": "Quatre-vingt-dix-sept centimes. Sur un paquet de cigarettes à treize euros cinquante,",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p002",
+   "texte": "c'est ce qui reste au fabricant. Ton buraliste ? Un euro trente-neuf.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p003",
+   "texte": "Le premier janvier, selon la presse, ce paquet prend cinquante centimes. Qui va les toucher ?",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p004",
+   "texte": "Et ces quatre-vingt-dix-sept centimes, ce n'est pas un bénéfice.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p005",
+   "texte": "Le fabricant doit encore payer le tabac, l'usine, les camions.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p006",
+   "texte": "Et seulement après, il garde sa part. Où part le reste ?",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p007",
+   "texte": "Treize euros cinquante, c'est le prix de l'exemple officiel des Douanes.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p008",
+   "texte": "Retiens un prénom : Béatrice, buraliste en Ariège. On la retrouvera.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p009",
+   "texte": "Premier jeu. Sur tes treize euros cinquante, combien prend l'État ?",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p010",
+   "texte": "Six euros ? Neuf euros ? Ou plus de onze euros ?",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p011",
+   "texte": "Choisis. Et garde ta réponse en tête, elle cache une drôle de mécanique.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p012",
+   "texte": "Plus de onze euros. Onze euros quatorze, exactement, avec le barème deux mille vingt-six.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p013",
+   "texte": "Plus de huit euros sur dix. Comment l'État arrive-t-il à prendre autant ?",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p014",
+   "texte": "D'abord, une taxe fixe : un euro quarante-sept par paquet, quel que soit le prix.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p015",
+   "texte": "Ensuite, une taxe en pourcentage : cinquante-cinq pour cent du prix de vente.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p016",
+   "texte": "Et par-dessus, la T V A, qui se calcule sur le prix final.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p017",
+   "texte": "Oui : sur ton paquet, tu paies aussi de la T V A sur la taxe.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p018",
+   "texte": "Au total, huit euros quatre-vingt-neuf de taxe tabac, et deux euros vingt-cinq de T V A.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p019",
+   "texte": "Tu as peut-être lu onze euros quarante ailleurs. Ce n'est pas faux non plus.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p020",
+   "texte": "Ce calcul compte aussi les vingt-six centimes que le buraliste reverse ensuite.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p021",
+   "texte": "Et le buraliste, avec son euro trente-neuf ? Il est riche, tu crois ?",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p022",
+   "texte": "Le cliché, tu le connais : le buraliste qui roule sur l'or.",
+   "ambiance": "humour"
+  },
+  {
+   "id": "p023",
+   "texte": "Faisons ses comptes, comme lui le soir, devant sa caisse.",
+   "ambiance": "humour"
+  },
+  {
+   "id": "p024",
+   "texte": "Son euro trente-neuf, c'est dix virgule vingt-neuf pour cent du prix. Sa remise.",
+   "ambiance": "humour"
+  },
+  {
+   "id": "p025",
+   "texte": "Sauf qu'il n'empoche pas tout. Il reverse d'abord un droit de licence,",
+   "ambiance": "humour"
+  },
+  {
+   "id": "p026",
+   "texte": "et une petite cotisation pour sa retraite. Il lui reste un euro treize.",
+   "ambiance": "humour"
+  },
+  {
+   "id": "p027",
+   "texte": "Et avec ça, il paie encore son loyer, ses vendeurs, ses factures.",
+   "ambiance": "humour"
+  },
+  {
+   "id": "p028",
+   "texte": "Combien il lui reste, à la fin ? Personne ne publie ce chiffre. Je n'invente rien.",
+   "ambiance": "humour"
+  },
+  {
+   "id": "p029",
+   "texte": "Un euro treize par paquet. Pour devenir riche, il faut en vendre, des paquets.",
+   "ambiance": "humour"
+  },
+  {
+   "id": "p030",
+   "texte": "Il roule sur l'or ? Regarde plutôt combien ils sont encore.",
+   "ambiance": "humour"
+  },
+  {
+   "id": "p031",
+   "texte": "En deux mille deux, la France comptait trente-deux mille huit cent cinquante buralistes.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p032",
+   "texte": "Et en deux mille vingt-cinq ? Vingt-huit mille ? Vingt-deux mille ? Ou quinze mille ?",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p033",
+   "texte": "Pense à ta rue, ton quartier, ton village.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p034",
+   "texte": "Environ vingt-deux mille huit cents. Un bureau de tabac sur trois a disparu.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p035",
+   "texte": "En vingt-trois ans. Pourtant, sa remise est passée de huit à plus de dix pour cent.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p036",
+   "texte": "Une plus grosse part, d'un gâteau qui rétrécit : on vend moins de tabac.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p037",
+   "texte": "La profession, elle, en compte vingt-deux mille cinq cents. Même ordre de grandeur.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p038",
+   "texte": "Béatrice, dans son village de l'Ariège, connaît bien ce problème.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p039",
+   "texte": "En septembre, elle expliquait à La Gazette France que la clé, c'est de se diversifier.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p040",
+   "texte": "Autrement dit : vendre autre chose que du tabac.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p041",
+   "texte": "Alors, si ce n'est pas le buraliste qui encaisse, c'est le fabricant ?",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p042",
+   "texte": "Reviens à ses quatre-vingt-dix-sept centimes. Une cigarette, ça commence dans un champ.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p043",
+   "texte": "De grandes feuilles vertes, cueillies, puis suspendues pour sécher.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p044",
+   "texte": "Ensuite, à l'usine, des machines hachent, roulent, coupent et emballent.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p045",
+   "texte": "Chaque paquet sort fermé, emballé, prêt à partir en camion.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p046",
+   "texte": "Feuille, usine, camion, bénéfice : tout ça tient dans moins d'un euro.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p047",
+   "texte": "Sur treize euros cinquante, ça fait environ sept pour cent du prix.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p048",
+   "texte": "Combien coûte vraiment une cigarette à fabriquer ? Je n'ai trouvé aucun chiffre sérieux.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p049",
+   "texte": "Alors comment on s'en sort, avec si peu ? Grâce au nombre.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p050",
+   "texte": "En deux mille vingt-cinq, les buralistes ont vendu vingt-trois milliards de cigarettes.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p051",
+   "texte": "Plus d'un milliard de paquets. Peu par paquet, énorme au total.",
+   "ambiance": "emerveillement"
+  },
+  {
+   "id": "p052",
+   "texte": "Et là, un détail m'a frappé. Prends un paquet moins cher, à onze euros cinquante.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p053",
+   "texte": "Le fabricant n'y garde plus que soixante et un centimes.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p054",
+   "texte": "Deux euros de plus sur le prix, trente-six centimes de plus pour lui.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p055",
+   "texte": "Plus le paquet est cher, plus le fabricant garde. Retiens bien ça.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p056",
+   "texte": "Parce que pendant ce temps, quelqu'un d'autre ramasse des milliards. Tu vois qui ?",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p057",
+   "texte": "L'État. Nouveau jeu. Combien rapporte la taxe sur le tabac, en un an ?",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p058",
+   "texte": "Cinq milliards d'euros ? Treize milliards ? Ou quarante milliards ?",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p059",
+   "texte": "Pense à tous les paquets vendus chaque jour, dans toute la France.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p060",
+   "texte": "Presque treize milliards. Douze virgule soixante-quatorze, en deux mille vingt-cinq.",
+   "ambiance": "revelation"
+  },
+  {
+   "id": "p061",
+   "texte": "Et c'est sans compter la T V A, qui vient s'ajouter par-dessus.",
+   "ambiance": "revelation"
+  },
+  {
+   "id": "p062",
+   "texte": "Treize milliards, c'est énorme. Mais ce n'est même pas le plus fou.",
+   "ambiance": "revelation"
+  },
+  {
+   "id": "p063",
+   "texte": "Le tabac coûte aussi à la société. Des malades, des vies perdues, du travail perdu.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p064",
+   "texte": "Pour l'année deux mille dix-neuf, la facture est estimée à cent cinquante-six milliards d'euros.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p065",
+   "texte": "Plus de dix fois ce que rapportent les taxes, selon l'Observatoire français des drogues.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p066",
+   "texte": "Attention : ce n'est pas l'État seul qui paie tout ça. C'est toute la société.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p067",
+   "texte": "Et derrière ces milliards, il y a des gens.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p068",
+   "texte": "Plus de soixante-huit mille morts en deux mille vingt-trois. Onze pour cent des décès du pays.",
+   "ambiance": "colere"
+  },
+  {
+   "id": "p069",
+   "texte": "La bonne nouvelle ? En dix ans, quatre millions de fumeurs quotidiens en moins.",
+   "ambiance": "espoir"
+  },
+  {
+   "id": "p070",
+   "texte": "Dix-huit pour cent des adultes fumaient chaque jour en deux mille vingt-quatre.",
+   "ambiance": "espoir"
+  },
+  {
+   "id": "p071",
+   "texte": "Ils étaient vingt-cinq pour cent trois ans plus tôt.",
+   "ambiance": "espoir"
+  },
+  {
+   "id": "p072",
+   "texte": "Pendant ce temps, le prix du paquet, lui, n'arrête pas de monter.",
+   "ambiance": "espoir"
+  },
+  {
+   "id": "p073",
+   "texte": "Dernier jeu. En deux mille, combien coûtait le paquet d'une des marques les plus vendues ?",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p074",
+   "texte": "Converti en euros : trois euros ? Cinq euros ? Ou sept euros ?",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p075",
+   "texte": "Souviens-toi : à l'époque, on payait encore en francs.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p076",
+   "texte": "Trois euros vingt. À peine le quart du prix d'aujourd'hui.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p077",
+   "texte": "Le premier janvier, ce même paquet passera à quatorze euros, selon la presse.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p078",
+   "texte": "Quatre virgule quatre fois plus cher. En vingt-sept ans.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p079",
+   "texte": "Et l'escalier continue. En deux mille vingt-sept, il y a cinq autres dates",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p080",
+   "texte": "où les prix peuvent changer. Alors l'État encaisse toujours plus, non ?",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p081",
+   "texte": "Eh bien, non. En deux mille vingt, la taxe tabac rapportait plus de quatorze milliards.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p082",
+   "texte": "Cinq ans plus tard, malgré les hausses, elle rapporte plus d'un milliard et demi de moins.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p083",
+   "texte": "Première raison : on vend moins. Huit pour cent de tabac en moins, en un an.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p084",
+   "texte": "Deuxième raison : une partie du tabac fumé en France échappe aux taxes françaises.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p085",
+   "texte": "Près de dix-huit pour cent en deux mille vingt-trois, selon les Douanes.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p086",
+   "texte": "Un manque estimé à quatre milliards trois cents millions d'euros pour l'État.",
+   "ambiance": "tension"
+  },
+  {
+   "id": "p087",
+   "texte": "Mais au fait, qui décide que ton paquet passe à quatorze euros ? L'État ?",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p088",
+   "texte": "Non. Ce sont les fabricants qui proposent leurs prix. Les Douanes les valident.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p089",
+   "texte": "Au premier janvier, selon la presse, deux cent quatre-vingt-six références augmentent.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p090",
+   "texte": "Sur quatre cent quarante et une. Aucune ne baisse. Vingt-huit centimes de plus, en moyenne.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p091",
+   "texte": "Les nouveaux prix viennent d'un arrêté du vingt-cinq novembre, publié au Journal officiel le quatre décembre.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p092",
+   "texte": "Et pour certains paquets, la hausse peut atteindre un euro quarante.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p093",
+   "texte": "Revenons à notre paquet à treize euros cinquante, qui passe à quatorze.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p094",
+   "texte": "Un paquet par jour ? Cent quatre-vingt-deux euros cinquante de plus sur l'année.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p095",
+   "texte": "Cinquante centimes de plus. L'État, le buraliste, le fabricant : qui prend quoi ?",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p096",
+   "texte": "Le barème de deux mille vingt-sept n'est pas encore publié.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p097",
+   "texte": "Je calcule donc avec les règles de deux mille vingt-six.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p098",
+   "texte": "Une réserve : si la taxe fixe monte en deux mille vingt-sept, l'État prendra davantage.",
+   "ambiance": "suspense"
+  },
+  {
+   "id": "p099",
+   "texte": "L'État d'abord. Huit centimes de T V A, et vingt-sept et demi de taxe tabac.",
+   "ambiance": "revelation"
+  },
+  {
+   "id": "p100",
+   "texte": "La partie fixe ne bouge pas. Total pour l'État : trente-six centimes.",
+   "ambiance": "revelation"
+  },
+  {
+   "id": "p101",
+   "texte": "Le buraliste ? Cinq centimes. Quatre, une fois reversé ce qu'il doit.",
+   "ambiance": "revelation"
+  },
+  {
+   "id": "p102",
+   "texte": "Et le fabricant ? Neuf centimes. Presque deux fois plus que le buraliste.",
+   "ambiance": "revelation"
+  },
+  {
+   "id": "p103",
+   "texte": "Et Béatrice ? Sur ces cinquante centimes, elle en garde quatre, avant ses frais.",
+   "ambiance": "espoir"
+  },
+  {
+   "id": "p104",
+   "texte": "Un paquet par jour, c'est désormais cinq mille cent dix euros par an.",
+   "ambiance": "espoir"
+  },
+  {
+   "id": "p105",
+   "texte": "Si tu veux arrêter, Tabac info service répond au trente-neuf quatre-vingt-neuf.",
+   "ambiance": "espoir"
+  },
+  {
+   "id": "p106",
+   "texte": "Abonne-toi. Mardi prochain : le vrai prix d'un livre.",
+   "ambiance": "espoir"
+  }
+ ]
+}

@@ -1,0 +1,1879 @@
+[
+ {
+  "id": "p001",
+  "partie": 1,
+  "texte": "Quatre-vingt-dix-sept centimes. Sur un paquet de cigarettes à treize euros cinquante,",
+  "ambiance": "tension",
+  "emotion": "choc, puis curiosité inquiète pour ton argent",
+  "visuel": "Paquet de cigarettes neutre vert olive, sans marque, très gros plan sur un comptoir (image de la miniature)",
+  "recherche": [
+   "plain olive green cigarette pack close up",
+   "cigarette pack on wooden counter",
+   "cigarette packet macro shot"
+  ],
+  "faits": [
+   "F3",
+   "F6"
+  ],
+  "ecran": "PAQUET DE CIGARETTES · 0,97 €",
+  "source": "Douanes, barème 2026"
+ },
+ {
+  "id": "p002",
+  "partie": 1,
+  "texte": "c'est ce qui reste au fabricant. Ton buraliste ? Un euro trente-neuf.",
+  "ambiance": "tension",
+  "emotion": "choc, puis curiosité inquiète pour ton argent",
+  "visuel": "Comptoir de bureau de tabac, main qui rend la monnaie en pièces",
+  "recherche": [
+   "tobacco shop counter cashier",
+   "hand giving coins change counter",
+   "french tabac shop interior"
+  ],
+  "faits": [
+   "F3",
+   "F7"
+  ],
+  "ecran": "Buraliste : 1,39 €",
+  "source": "Douanes, barème 2026"
+ },
+ {
+  "id": "p003",
+  "partie": 1,
+  "texte": "Le premier janvier, selon la presse, ce paquet prend cinquante centimes. Qui va les toucher ?",
+  "ambiance": "tension",
+  "emotion": "choc, puis curiosité inquiète pour ton argent",
+  "visuel": "Page de calendrier « 1er janvier », puis une pièce de cinquante centimes posée sur le paquet neutre",
+  "recherche": [
+   "calendar page january 1",
+   "50 euro cent coin close up",
+   "tear off calendar new year"
+  ],
+  "faits": [
+   "F13"
+  ],
+  "ecran": "+ 0,50 € : QUI LES TOUCHE ?",
+  "source": "jechange, 05/12/2026"
+ },
+ {
+  "id": "p004",
+  "partie": 1,
+  "texte": "Et ces quatre-vingt-dix-sept centimes, ce n'est pas un bénéfice.",
+  "ambiance": "tension",
+  "emotion": "choc, puis curiosité inquiète pour ton argent",
+  "visuel": "Pièces comptées une à une sur une table : 50, 20, 20, 5 et 2 centimes",
+  "recherche": [
+   "counting euro coins table",
+   "euro cents coins hand",
+   "coins stacked close up"
+  ],
+  "faits": [
+   "F6"
+  ],
+  "ecran": "0,97 € ≠ bénéfice",
+  "source": "Douanes, barème 2026"
+ },
+ {
+  "id": "p005",
+  "partie": 1,
+  "texte": "Le fabricant doit encore payer le tabac, l'usine, les camions.",
+  "ambiance": "tension",
+  "emotion": "choc, puis curiosité inquiète pour ton argent",
+  "visuel": "Feuilles de tabac qui sèchent, suspendues dans une grange",
+  "recherche": [
+   "tobacco leaves drying barn",
+   "hanging tobacco leaves",
+   "dried tobacco leaves close up"
+  ],
+  "faits": [
+   "F6"
+  ],
+  "ecran": "Tabac · usine · transport",
+  "source": "Douanes, barème 2026"
+ },
+ {
+  "id": "p006",
+  "partie": 1,
+  "texte": "Et seulement après, il garde sa part. Où part le reste ?",
+  "ambiance": "tension",
+  "emotion": "choc, puis curiosité inquiète pour ton argent",
+  "visuel": "Camion de livraison sur une route, puis le paquet neutre",
+  "recherche": [
+   "delivery truck highway",
+   "cargo truck driving road",
+   "lorry on motorway aerial"
+  ],
+  "faits": [
+   "F6"
+  ],
+  "ecran": "Où partent les 12,53 € ?",
+  "source": "Douanes, barème 2026"
+ },
+ {
+  "id": "p007",
+  "partie": 1,
+  "texte": "Treize euros cinquante, c'est le prix de l'exemple officiel des Douanes.",
+  "ambiance": "tension",
+  "emotion": "choc, puis curiosité inquiète pour ton argent",
+  "visuel": "Capture de la fiche officielle des Douanes « composition du prix de vente », la ligne 13,50 € surlignée",
+  "recherche": [
+   "customs office building france",
+   "official document close up reading",
+   "tax document highlighter"
+  ],
+  "faits": [
+   "F3"
+  ],
+  "ecran": "Exemple officiel : 13,50 €",
+  "source": "douane.gouv.fr, 05/01/2026"
+ },
+ {
+  "id": "p008",
+  "partie": 1,
+  "texte": "Retiens un prénom : Béatrice, buraliste en Ariège. On la retrouvera.",
+  "ambiance": "tension",
+  "emotion": "choc, puis curiosité inquiète pour ton argent",
+  "visuel": "Rue d'un village des Pyrénées ariégeoises, enseigne « tabac » en losange rouge sur une façade",
+  "recherche": [
+   "french village street pyrenees",
+   "red tabac sign france",
+   "small village shop facade france"
+  ],
+  "faits": [
+   "Héros S8"
+  ],
+  "ecran": "Béatrice Fréchou, buraliste (Ariège)",
+  "source": "La Gazette France, 07/09/2026"
+ },
+ {
+  "id": "p009",
+  "partie": 1,
+  "texte": "Premier jeu. Sur tes treize euros cinquante, combien prend l'État ?",
+  "ambiance": "suspense",
+  "emotion": "envie de jouer, intuition",
+  "visuel": "Façade du ministère de l'Économie à Bercy, Paris",
+  "recherche": [
+   "bercy ministry economy paris",
+   "french ministry of finance building",
+   "paris seine bercy"
+  ],
+  "faits": [],
+  "ecran": "L'ÉTAT PREND COMBIEN ?",
+  "source": ""
+ },
+ {
+  "id": "p010",
+  "partie": 1,
+  "texte": "Six euros ? Neuf euros ? Ou plus de onze euros ?",
+  "ambiance": "suspense",
+  "emotion": "envie de jouer, intuition",
+  "visuel": "Billets et pièces en euros répartis en trois tas sur une table",
+  "recherche": [
+   "euro banknotes coins table",
+   "three piles of money",
+   "euro cash on table top view"
+  ],
+  "faits": [
+   "F4"
+  ],
+  "ecran": "6 € · 9 € · 11 € ?",
+  "source": ""
+ },
+ {
+  "id": "p011",
+  "partie": 1,
+  "texte": "Choisis. Et garde ta réponse en tête, elle cache une drôle de mécanique.",
+  "ambiance": "suspense",
+  "emotion": "envie de jouer, intuition",
+  "visuel": "Ticket de caisse qui s'imprime au comptoir",
+  "recherche": [
+   "receipt printing close up",
+   "cash register receipt",
+   "shop receipt printer"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p012",
+  "partie": 1,
+  "texte": "Plus de onze euros. Onze euros quatorze, exactement, avec le barème deux mille vingt-six.",
+  "ambiance": "colere",
+  "emotion": "indignation juste : la taxe qu'on paie sur la taxe",
+  "visuel": "Billet de dix euros et pièces posés sur le paquet neutre",
+  "recherche": [
+   "ten euro banknote close up",
+   "euro bill and coins",
+   "money on cigarette pack"
+  ],
+  "faits": [
+   "F4"
+  ],
+  "ecran": "ÉTAT : 11,14 € (82,5 %)",
+  "source": "Douanes, barème 2026"
+ },
+ {
+  "id": "p013",
+  "partie": 1,
+  "texte": "Plus de huit euros sur dix. Comment l'État arrive-t-il à prendre autant ?",
+  "ambiance": "colere",
+  "emotion": "indignation juste : la taxe qu'on paie sur la taxe",
+  "visuel": "Paquet neutre, lent travelling avant",
+  "recherche": [
+   "plain cigarette pack slow push in",
+   "cigarette pack dark background",
+   "packet on table dramatic light"
+  ],
+  "faits": [
+   "F4"
+  ],
+  "ecran": "8 € sur 10",
+  "source": "Douanes, barème 2026"
+ },
+ {
+  "id": "p014",
+  "partie": 1,
+  "texte": "D'abord, une taxe fixe : un euro quarante-sept par paquet, quel que soit le prix.",
+  "ambiance": "colere",
+  "emotion": "indignation juste : la taxe qu'on paie sur la taxe",
+  "visuel": "Capture du barème des Douanes, ligne « part fixe » surlignée",
+  "recherche": [
+   "tax form close up pen",
+   "official tariff document",
+   "customs stamp paper"
+  ],
+  "faits": [
+   "F1"
+  ],
+  "ecran": "Part fixe : 1,47 € / paquet",
+  "source": "Douanes, barème 2026"
+ },
+ {
+  "id": "p015",
+  "partie": 1,
+  "texte": "Ensuite, une taxe en pourcentage : cinquante-cinq pour cent du prix de vente.",
+  "ambiance": "colere",
+  "emotion": "indignation juste : la taxe qu'on paie sur la taxe",
+  "visuel": "Étiquette de prix sur un présentoir de bureau de tabac (prix seul, aucune marque)",
+  "recherche": [
+   "price tag shop shelf",
+   "price label close up",
+   "shelf price tag euro"
+  ],
+  "faits": [
+   "F1"
+  ],
+  "ecran": "+ 55 % du prix",
+  "source": "Douanes, barème 2026"
+ },
+ {
+  "id": "p016",
+  "partie": 1,
+  "texte": "Et par-dessus, la T V A, qui se calcule sur le prix final.",
+  "ambiance": "colere",
+  "emotion": "indignation juste : la taxe qu'on paie sur la taxe",
+  "visuel": "Ticket de caisse, gros plan sur la ligne TVA",
+  "recherche": [
+   "receipt vat line close up",
+   "shopping receipt detail",
+   "receipt tax amount"
+  ],
+  "faits": [
+   "F2"
+  ],
+  "ecran": "TVA : 1/6 du prix",
+  "source": "Douanes, barème 2026"
+ },
+ {
+  "id": "p017",
+  "partie": 1,
+  "texte": "Oui : sur ton paquet, tu paies aussi de la T V A sur la taxe.",
+  "ambiance": "colere",
+  "emotion": "indignation juste : la taxe qu'on paie sur la taxe",
+  "visuel": "Doigt qui pointe la ligne TVA du ticket",
+  "recherche": [
+   "finger pointing receipt",
+   "reading receipt close up",
+   "receipt in hand"
+  ],
+  "faits": [
+   "F2"
+  ],
+  "ecran": "TVA SUR LA TAXE",
+  "source": "Douanes, barème 2026"
+ },
+ {
+  "id": "p018",
+  "partie": 1,
+  "texte": "Au total, huit euros quatre-vingt-neuf de taxe tabac, et deux euros vingt-cinq de T V A.",
+  "ambiance": "colere",
+  "emotion": "indignation juste : la taxe qu'on paie sur la taxe",
+  "visuel": "Schéma vitré : barre du prix qui se remplit (taxe tabac, TVA) sur le paquet flouté",
+  "recherche": [
+   "euro coins pile growing",
+   "stack of coins close up",
+   "money counting hands"
+  ],
+  "faits": [
+   "F3"
+  ],
+  "ecran": "Taxe tabac 8,89 € · TVA 2,25 €",
+  "source": "Douanes, barème 2026"
+ },
+ {
+  "id": "p019",
+  "partie": 1,
+  "texte": "Tu as peut-être lu onze euros quarante ailleurs. Ce n'est pas faux non plus.",
+  "ambiance": "colere",
+  "emotion": "indignation juste : la taxe qu'on paie sur la taxe",
+  "visuel": "Article de presse sur un téléphone, chiffre 11,40 € surligné (sans marque visible)",
+  "recherche": [
+   "reading news on smartphone",
+   "newspaper article close up",
+   "phone news scrolling"
+  ],
+  "faits": [
+   "F8"
+  ],
+  "ecran": "11,40 € ?",
+  "source": "jechange, 23/11/2026"
+ },
+ {
+  "id": "p020",
+  "partie": 1,
+  "texte": "Ce calcul compte aussi les vingt-six centimes que le buraliste reverse ensuite.",
+  "ambiance": "colere",
+  "emotion": "indignation juste : la taxe qu'on paie sur la taxe",
+  "visuel": "Pièces de vingt et cinq centimes qui glissent du comptoir vers une enveloppe",
+  "recherche": [
+   "coins sliding into envelope",
+   "coins on counter hand",
+   "envelope with coins"
+  ],
+  "faits": [
+   "F8"
+  ],
+  "ecran": "11,14 € + 0,26 € reversés = 11,40 €",
+  "source": "jechange, 23/11/2026 · Douanes"
+ },
+ {
+  "id": "p021",
+  "partie": 1,
+  "texte": "Et le buraliste, avec son euro trente-neuf ? Il est riche, tu crois ?",
+  "ambiance": "colere",
+  "emotion": "indignation juste : la taxe qu'on paie sur la taxe",
+  "visuel": "Façade de bureau de tabac le soir, enseigne rouge allumée",
+  "recherche": [
+   "tabac shop night sign",
+   "shop front at night france",
+   "illuminated shop sign street"
+  ],
+  "faits": [
+   "F3"
+  ],
+  "ecran": "Riche ?",
+  "source": ""
+ },
+ {
+  "id": "p022",
+  "partie": 2,
+  "texte": "Le cliché, tu le connais : le buraliste qui roule sur l'or.",
+  "ambiance": "humour",
+  "emotion": "sourire, le cliché démonté",
+  "visuel": "Buraliste qui range des paquets neutres derrière son comptoir",
+  "recherche": [
+   "shopkeeper stocking shelves",
+   "tobacconist behind counter",
+   "shop owner arranging shelf"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p023",
+  "partie": 2,
+  "texte": "Faisons ses comptes, comme lui le soir, devant sa caisse.",
+  "ambiance": "humour",
+  "emotion": "sourire, le cliché démonté",
+  "visuel": "Tiroir-caisse ouvert, pièces et billets",
+  "recherche": [
+   "open cash drawer",
+   "cash register drawer coins",
+   "counting cash register end of day"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p024",
+  "partie": 2,
+  "texte": "Son euro trente-neuf, c'est dix virgule vingt-neuf pour cent du prix. Sa remise.",
+  "ambiance": "humour",
+  "emotion": "sourire, le cliché démonté",
+  "visuel": "Pièces d'un euro et de vingt centimes dans une paume",
+  "recherche": [
+   "euro coins in palm",
+   "hand holding coins",
+   "coins in hand close up"
+  ],
+  "faits": [
+   "F7"
+  ],
+  "ecran": "Remise : 10,29 %",
+  "source": "douane.gouv.fr, 05/01/2026"
+ },
+ {
+  "id": "p025",
+  "partie": 2,
+  "texte": "Sauf qu'il n'empoche pas tout. Il reverse d'abord un droit de licence,",
+  "ambiance": "humour",
+  "emotion": "sourire, le cliché démonté",
+  "visuel": "Formulaire administratif, tampon officiel",
+  "recherche": [
+   "rubber stamp document",
+   "administrative form stamp",
+   "official paperwork desk"
+  ],
+  "faits": [
+   "F7"
+  ],
+  "ecran": "Licence : 1,78 %",
+  "source": "douane.gouv.fr, 05/01/2026"
+ },
+ {
+  "id": "p026",
+  "partie": 2,
+  "texte": "et une petite cotisation pour sa retraite. Il lui reste un euro treize.",
+  "ambiance": "humour",
+  "emotion": "sourire, le cliché démonté",
+  "visuel": "Main qui retire une pièce de vingt centimes et une de cinq du tas",
+  "recherche": [
+   "removing coins from pile",
+   "hand taking coins away",
+   "coins on table hand"
+  ],
+  "faits": [
+   "F7",
+   "F8"
+  ],
+  "ecran": "Net : 1,13 €",
+  "source": "douane.gouv.fr, 05/01/2026"
+ },
+ {
+  "id": "p027",
+  "partie": 2,
+  "texte": "Et avec ça, il paie encore son loyer, ses vendeurs, ses factures.",
+  "ambiance": "humour",
+  "emotion": "sourire, le cliché démonté",
+  "visuel": "Buraliste au comptoir qui sert un client, factures posées à côté de la caisse",
+  "recherche": [
+   "shop cashier serving customer",
+   "bills paperwork counter",
+   "small business owner invoices"
+  ],
+  "faits": [
+   "F21"
+  ],
+  "ecran": "Loyer · salaires · factures",
+  "source": ""
+ },
+ {
+  "id": "p028",
+  "partie": 2,
+  "texte": "Combien il lui reste, à la fin ? Personne ne publie ce chiffre. Je n'invente rien.",
+  "ambiance": "humour",
+  "emotion": "sourire, le cliché démonté",
+  "visuel": "Calculatrice et cahier de comptes sur le comptoir",
+  "recherche": [
+   "calculator notebook accounts",
+   "shop owner calculator",
+   "bookkeeping notebook desk"
+  ],
+  "faits": [
+   "F21"
+  ],
+  "ecran": "Net après frais : non publié",
+  "source": ""
+ },
+ {
+  "id": "p029",
+  "partie": 2,
+  "texte": "Un euro treize par paquet. Pour devenir riche, il faut en vendre, des paquets.",
+  "ambiance": "humour",
+  "emotion": "sourire, le cliché démonté",
+  "visuel": "Buraliste qui empile des cartouches neutres en réserve",
+  "recherche": [
+   "shopkeeper stacking boxes",
+   "stockroom boxes shelves",
+   "shop storage boxes"
+  ],
+  "faits": [
+   "F8"
+  ],
+  "ecran": "1,13 € / paquet",
+  "source": ""
+ },
+ {
+  "id": "p030",
+  "partie": 2,
+  "texte": "Il roule sur l'or ? Regarde plutôt combien ils sont encore.",
+  "ambiance": "humour",
+  "emotion": "sourire, le cliché démonté",
+  "visuel": "Rideau métallique baissé sur une ancienne boutique de tabac",
+  "recherche": [
+   "closed shop metal shutter",
+   "shutter down shop street",
+   "closed store front france"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p031",
+  "partie": 2,
+  "texte": "En deux mille deux, la France comptait trente-deux mille huit cent cinquante buralistes.",
+  "ambiance": "suspense",
+  "emotion": "intuition, envie de deviner",
+  "visuel": "Enseigne « tabac » ancienne sur une façade de village",
+  "recherche": [
+   "old shop sign village france",
+   "vintage shop facade",
+   "french village square shop"
+  ],
+  "faits": [
+   "F18"
+  ],
+  "ecran": "2002 : 32 850 buralistes",
+  "source": "C. Hill (Gustave-Roussy), 2026"
+ },
+ {
+  "id": "p032",
+  "partie": 2,
+  "texte": "Et en deux mille vingt-cinq ? Vingt-huit mille ? Vingt-deux mille ? Ou quinze mille ?",
+  "ambiance": "suspense",
+  "emotion": "intuition, envie de deviner",
+  "visuel": "Place de village vide, une seule boutique ouverte",
+  "recherche": [
+   "empty village square",
+   "quiet french village street",
+   "village main street shops"
+  ],
+  "faits": [
+   "F18"
+  ],
+  "ecran": "28 000 · 22 000 · 15 000 ?",
+  "source": ""
+ },
+ {
+  "id": "p033",
+  "partie": 2,
+  "texte": "Pense à ta rue, ton quartier, ton village.",
+  "ambiance": "suspense",
+  "emotion": "intuition, envie de deviner",
+  "visuel": "Rue commerçante de petite ville, travelling latéral",
+  "recherche": [
+   "small town shopping street",
+   "french town street walking",
+   "pedestrian street shops"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p034",
+  "partie": 2,
+  "texte": "Environ vingt-deux mille huit cents. Un bureau de tabac sur trois a disparu.",
+  "ambiance": "tension",
+  "emotion": "inquiétude, un métier qui s'efface",
+  "visuel": "Panneau « fermé » accroché à une porte de boutique",
+  "recherche": [
+   "closed sign shop door",
+   "shop closed sign hanging",
+   "door closed sign close up"
+  ],
+  "faits": [
+   "F18"
+  ],
+  "ecran": "2025 : ≈ 22 800 (−1 sur 3)",
+  "source": "C. Hill (Gustave-Roussy), 2026"
+ },
+ {
+  "id": "p035",
+  "partie": 2,
+  "texte": "En vingt-trois ans. Pourtant, sa remise est passée de huit à plus de dix pour cent.",
+  "ambiance": "tension",
+  "emotion": "inquiétude, un métier qui s'efface",
+  "visuel": "Gros plan sur des pièces qu'on empile",
+  "recherche": [
+   "stacking coins close up",
+   "coins pile growing",
+   "euro coins stacked"
+  ],
+  "faits": [
+   "F20"
+  ],
+  "ecran": "Remise : 8 % → 10,29 %",
+  "source": "C. Hill (Gustave-Roussy), 2026 · Douanes"
+ },
+ {
+  "id": "p036",
+  "partie": 2,
+  "texte": "Une plus grosse part, d'un gâteau qui rétrécit : on vend moins de tabac.",
+  "ambiance": "tension",
+  "emotion": "inquiétude, un métier qui s'efface",
+  "visuel": "Présentoir de paquets neutres à moitié vide",
+  "recherche": [
+   "half empty shop shelf",
+   "empty shelves store",
+   "sparse shelf display"
+  ],
+  "faits": [
+   "F20",
+   "F31"
+  ],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p037",
+  "partie": 2,
+  "texte": "La profession, elle, en compte vingt-deux mille cinq cents. Même ordre de grandeur.",
+  "ambiance": "tension",
+  "emotion": "inquiétude, un métier qui s'efface",
+  "visuel": "Rangée de façades de boutiques dans une petite ville",
+  "recherche": [
+   "row of small shops town",
+   "town high street facades",
+   "shopfronts street france"
+  ],
+  "faits": [
+   "F19"
+  ],
+  "ecran": "Profession : 22 500",
+  "source": "Confédération des buralistes, via La Gazette France"
+ },
+ {
+  "id": "p038",
+  "partie": 2,
+  "texte": "Béatrice, dans son village de l'Ariège, connaît bien ce problème.",
+  "ambiance": "tension",
+  "emotion": "inquiétude, un métier qui s'efface",
+  "visuel": "Village de l'Ariège vu de loin, montagnes derrière",
+  "recherche": [
+   "ariege village mountains",
+   "pyrenees village aerial",
+   "french mountain village"
+  ],
+  "faits": [
+   "Héros S8"
+  ],
+  "ecran": "Béatrice, Ariège",
+  "source": "La Gazette France, 07/09/2026"
+ },
+ {
+  "id": "p039",
+  "partie": 2,
+  "texte": "En septembre, elle expliquait à La Gazette France que la clé, c'est de se diversifier.",
+  "ambiance": "tension",
+  "emotion": "inquiétude, un métier qui s'efface",
+  "visuel": "Comptoir de tabac-presse : journaux, jeux, timbres",
+  "recherche": [
+   "newsagent counter newspapers",
+   "newspaper rack shop",
+   "press shop interior"
+  ],
+  "faits": [
+   "Héros S8"
+  ],
+  "ecran": "La clé : se diversifier",
+  "source": "La Gazette France, 07/09/2026"
+ },
+ {
+  "id": "p040",
+  "partie": 2,
+  "texte": "Autrement dit : vendre autre chose que du tabac.",
+  "ambiance": "tension",
+  "emotion": "inquiétude, un métier qui s'efface",
+  "visuel": "Présentoir de journaux et de cartes postales",
+  "recherche": [
+   "newspaper stand close up",
+   "postcards rack shop",
+   "magazines on display"
+  ],
+  "faits": [
+   "Héros S8"
+  ],
+  "ecran": "",
+  "source": "La Gazette France, 07/09/2026"
+ },
+ {
+  "id": "p041",
+  "partie": 2,
+  "texte": "Alors, si ce n'est pas le buraliste qui encaisse, c'est le fabricant ?",
+  "ambiance": "tension",
+  "emotion": "inquiétude, un métier qui s'efface",
+  "visuel": "Cartons empilés sur une palette dans un entrepôt",
+  "recherche": [
+   "cardboard boxes pallet warehouse",
+   "warehouse pallets boxes",
+   "forklift moving pallet"
+  ],
+  "faits": [],
+  "ecran": "Le fabricant ?",
+  "source": ""
+ },
+ {
+  "id": "p042",
+  "partie": 3,
+  "texte": "Reviens à ses quatre-vingt-dix-sept centimes. Une cigarette, ça commence dans un champ.",
+  "ambiance": "emerveillement",
+  "emotion": "émerveillement devant la fabrication, l'échelle",
+  "visuel": "Champ de tabac vert, larges feuilles, plan aérien",
+  "recherche": [
+   "tobacco field aerial",
+   "tobacco plants green field",
+   "tobacco farm drone"
+  ],
+  "faits": [
+   "F6"
+  ],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p043",
+  "partie": 3,
+  "texte": "De grandes feuilles vertes, cueillies, puis suspendues pour sécher.",
+  "ambiance": "emerveillement",
+  "emotion": "émerveillement devant la fabrication, l'échelle",
+  "visuel": "Mains qui cueillent des feuilles de tabac, puis rangées de feuilles suspendues",
+  "recherche": [
+   "harvesting tobacco leaves hands",
+   "tobacco harvest farmer",
+   "tobacco curing barn"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p044",
+  "partie": 3,
+  "texte": "Ensuite, à l'usine, des machines hachent, roulent, coupent et emballent.",
+  "ambiance": "emerveillement",
+  "emotion": "émerveillement devant la fabrication, l'échelle",
+  "visuel": "Machine d'usine qui produit des cigarettes à grande vitesse",
+  "recherche": [
+   "cigarette factory machine",
+   "cigarette production line",
+   "tobacco factory machinery"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p045",
+  "partie": 3,
+  "texte": "Chaque paquet sort fermé, emballé, prêt à partir en camion.",
+  "ambiance": "emerveillement",
+  "emotion": "émerveillement devant la fabrication, l'échelle",
+  "visuel": "Chaîne d'emballage, paquets neutres qui défilent",
+  "recherche": [
+   "packaging line boxes moving",
+   "conveyor belt packages",
+   "factory packaging machine"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p046",
+  "partie": 3,
+  "texte": "Feuille, usine, camion, bénéfice : tout ça tient dans moins d'un euro.",
+  "ambiance": "emerveillement",
+  "emotion": "émerveillement devant la fabrication, l'échelle",
+  "visuel": "Paquet neutre posé à côté d'une pièce d'un euro",
+  "recherche": [
+   "one euro coin close up",
+   "coin next to box",
+   "euro coin macro"
+  ],
+  "faits": [
+   "F6"
+  ],
+  "ecran": "< 1 €",
+  "source": "Douanes, barème 2026"
+ },
+ {
+  "id": "p047",
+  "partie": 3,
+  "texte": "Sur treize euros cinquante, ça fait environ sept pour cent du prix.",
+  "ambiance": "emerveillement",
+  "emotion": "émerveillement devant la fabrication, l'échelle",
+  "visuel": "Schéma vitré : barre de 13,50 € avec la petite part fabricant surlignée, sur la chaîne d'usine floutée",
+  "recherche": [
+   "factory line blurred",
+   "cigarette factory wide",
+   "production line wide shot"
+  ],
+  "faits": [
+   "F3"
+  ],
+  "ecran": "Fabricant : ≈ 7 % du prix",
+  "source": "Douanes, barème 2026"
+ },
+ {
+  "id": "p048",
+  "partie": 3,
+  "texte": "Combien coûte vraiment une cigarette à fabriquer ? Je n'ai trouvé aucun chiffre sérieux.",
+  "ambiance": "emerveillement",
+  "emotion": "émerveillement devant la fabrication, l'échelle",
+  "visuel": "Cigarettes non allumées alignées, gros plan (aucune fumée)",
+  "recherche": [
+   "row of cigarettes close up",
+   "unlit cigarettes macro",
+   "cigarettes lined up"
+  ],
+  "faits": [
+   "F33"
+  ],
+  "ecran": "Coût de fabrication : non publié",
+  "source": ""
+ },
+ {
+  "id": "p049",
+  "partie": 3,
+  "texte": "Alors comment on s'en sort, avec si peu ? Grâce au nombre.",
+  "ambiance": "emerveillement",
+  "emotion": "émerveillement devant la fabrication, l'échelle",
+  "visuel": "Entrepôt immense, rangées de palettes à perte de vue",
+  "recherche": [
+   "huge warehouse aisles",
+   "large warehouse pallets",
+   "distribution center aerial"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p050",
+  "partie": 3,
+  "texte": "En deux mille vingt-cinq, les buralistes ont vendu vingt-trois milliards de cigarettes.",
+  "ambiance": "emerveillement",
+  "emotion": "émerveillement devant la fabrication, l'échelle",
+  "visuel": "Chariot élévateur qui déplace une palette de cartons",
+  "recherche": [
+   "forklift warehouse moving",
+   "forklift pallet boxes",
+   "warehouse forklift driver"
+  ],
+  "faits": [
+   "F31"
+  ],
+  "ecran": "23,3 milliards de cigarettes (2025)",
+  "source": "C. Hill, 2026 (d'après les Douanes)"
+ },
+ {
+  "id": "p051",
+  "partie": 3,
+  "texte": "Plus d'un milliard de paquets. Peu par paquet, énorme au total.",
+  "ambiance": "emerveillement",
+  "emotion": "émerveillement devant la fabrication, l'échelle",
+  "visuel": "Camions alignés sur un quai de chargement",
+  "recherche": [
+   "trucks loading dock",
+   "lorries at warehouse dock",
+   "logistics trucks lineup"
+  ],
+  "faits": [
+   "F31"
+  ],
+  "ecran": "> 1 milliard de paquets",
+  "source": "C. Hill, 2026 (d'après les Douanes)"
+ },
+ {
+  "id": "p052",
+  "partie": 3,
+  "texte": "Et là, un détail m'a frappé. Prends un paquet moins cher, à onze euros cinquante.",
+  "ambiance": "suspense",
+  "emotion": "surprise, une piste qui s'ouvre",
+  "visuel": "Deux paquets neutres côte à côte, étiquettes 13,50 € et 11,50 €",
+  "recherche": [
+   "two boxes side by side",
+   "price tags comparison",
+   "two packs on table"
+  ],
+  "faits": [
+   "F5"
+  ],
+  "ecran": "11,50 € ?",
+  "source": "Douanes, barème 2026"
+ },
+ {
+  "id": "p053",
+  "partie": 3,
+  "texte": "Le fabricant n'y garde plus que soixante et un centimes.",
+  "ambiance": "suspense",
+  "emotion": "surprise, une piste qui s'ouvre",
+  "visuel": "Pièces : 50, 10 et 1 centimes dans une main",
+  "recherche": [
+   "few coins in hand",
+   "small change palm",
+   "euro cents close up"
+  ],
+  "faits": [
+   "F5"
+  ],
+  "ecran": "0,61 €",
+  "source": "Douanes, barème 2026"
+ },
+ {
+  "id": "p054",
+  "partie": 3,
+  "texte": "Deux euros de plus sur le prix, trente-six centimes de plus pour lui.",
+  "ambiance": "suspense",
+  "emotion": "surprise, une piste qui s'ouvre",
+  "visuel": "Schéma vitré : deux barres de prix côte à côte, part du fabricant surlignée",
+  "recherche": [
+   "coins balance scale",
+   "weighing scale coins",
+   "two stacks of coins"
+  ],
+  "faits": [
+   "F3",
+   "F5"
+  ],
+  "ecran": "+2 € de prix → +0,36 € fabricant",
+  "source": "Douanes, barème 2026"
+ },
+ {
+  "id": "p055",
+  "partie": 3,
+  "texte": "Plus le paquet est cher, plus le fabricant garde. Retiens bien ça.",
+  "ambiance": "suspense",
+  "emotion": "surprise, une piste qui s'ouvre",
+  "visuel": "Paquet neutre à 13,50 € poussé vers la caméra",
+  "recherche": [
+   "pushing box across table",
+   "product slide table",
+   "hand pushing package"
+  ],
+  "faits": [
+   "F3",
+   "F5"
+  ],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p056",
+  "partie": 3,
+  "texte": "Parce que pendant ce temps, quelqu'un d'autre ramasse des milliards. Tu vois qui ?",
+  "ambiance": "suspense",
+  "emotion": "surprise, une piste qui s'ouvre",
+  "visuel": "Bercy la nuit, façade éclairée au bord de la Seine",
+  "recherche": [
+   "bercy paris night",
+   "ministry building night lights",
+   "paris seine night building"
+  ],
+  "faits": [],
+  "ecran": "Des milliards ?",
+  "source": ""
+ },
+ {
+  "id": "p057",
+  "partie": 4,
+  "texte": "L'État. Nouveau jeu. Combien rapporte la taxe sur le tabac, en un an ?",
+  "ambiance": "suspense",
+  "emotion": "intuition, envie de deviner",
+  "visuel": "Hémicycle ou façade de Bercy, plan large",
+  "recherche": [
+   "french finance ministry facade",
+   "government building paris",
+   "bercy building wide shot"
+  ],
+  "faits": [],
+  "ecran": "COMBIEN PAR AN ?",
+  "source": ""
+ },
+ {
+  "id": "p058",
+  "partie": 4,
+  "texte": "Cinq milliards d'euros ? Treize milliards ? Ou quarante milliards ?",
+  "ambiance": "suspense",
+  "emotion": "intuition, envie de deviner",
+  "visuel": "Liasses de billets en euros",
+  "recherche": [
+   "stacks of euro banknotes",
+   "bundles of euro bills",
+   "euro money stacks"
+  ],
+  "faits": [
+   "F22"
+  ],
+  "ecran": "5 · 13 · 40 milliards ?",
+  "source": ""
+ },
+ {
+  "id": "p059",
+  "partie": 4,
+  "texte": "Pense à tous les paquets vendus chaque jour, dans toute la France.",
+  "ambiance": "suspense",
+  "emotion": "intuition, envie de deviner",
+  "visuel": "Client qui paie au comptoir d'un bureau de tabac (visage hors champ, aucun fumeur)",
+  "recherche": [
+   "customer paying shop counter",
+   "card payment terminal shop",
+   "paying cash at counter"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p060",
+  "partie": 4,
+  "texte": "Presque treize milliards. Douze virgule soixante-quatorze, en deux mille vingt-cinq.",
+  "ambiance": "revelation",
+  "emotion": "stupeur devant l'échelle",
+  "visuel": "Compteuse de billets qui tourne à toute vitesse",
+  "recherche": [
+   "money counting machine",
+   "banknote counter machine",
+   "cash counting machine euro"
+  ],
+  "faits": [
+   "F22"
+  ],
+  "ecran": "12,74 milliards € (2025)",
+  "source": "C. Hill (Gustave-Roussy), 2026"
+ },
+ {
+  "id": "p061",
+  "partie": 4,
+  "texte": "Et c'est sans compter la T V A, qui vient s'ajouter par-dessus.",
+  "ambiance": "revelation",
+  "emotion": "stupeur devant l'échelle",
+  "visuel": "Ticket de caisse, ligne TVA",
+  "recherche": [
+   "receipt close up vat",
+   "shop receipt detail",
+   "printed receipt macro"
+  ],
+  "faits": [
+   "F22"
+  ],
+  "ecran": "+ TVA",
+  "source": ""
+ },
+ {
+  "id": "p062",
+  "partie": 4,
+  "texte": "Treize milliards, c'est énorme. Mais ce n'est même pas le plus fou.",
+  "ambiance": "revelation",
+  "emotion": "stupeur devant l'échelle",
+  "visuel": "Paquet neutre posé seul sur une table vide",
+  "recherche": [
+   "single box on empty table",
+   "product on dark table",
+   "object alone dramatic light"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p063",
+  "partie": 4,
+  "texte": "Le tabac coûte aussi à la société. Des malades, des vies perdues, du travail perdu.",
+  "ambiance": "colere",
+  "emotion": "indignation juste, puis gravité",
+  "visuel": "Couloir d'hôpital, brancard qui passe",
+  "recherche": [
+   "hospital corridor stretcher",
+   "hospital hallway",
+   "nurse walking hospital corridor"
+  ],
+  "faits": [
+   "F24"
+  ],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p064",
+  "partie": 4,
+  "texte": "Pour l'année deux mille dix-neuf, la facture est estimée à cent cinquante-six milliards d'euros.",
+  "ambiance": "colere",
+  "emotion": "indignation juste, puis gravité",
+  "visuel": "Couloir d'hôpital vide, lumière froide",
+  "recherche": [
+   "empty hospital corridor",
+   "hospital ward lights",
+   "hospital interior wide"
+  ],
+  "faits": [
+   "F24"
+  ],
+  "ecran": "156 milliards € (2019)",
+  "source": "OFDT, juillet 2023"
+ },
+ {
+  "id": "p065",
+  "partie": 4,
+  "texte": "Plus de dix fois ce que rapportent les taxes, selon l'Observatoire français des drogues.",
+  "ambiance": "colere",
+  "emotion": "indignation juste, puis gravité",
+  "visuel": "Schéma vitré : barre « taxes ≈ 13 Md » face à « coût social 156 Md » sur fond hôpital flouté",
+  "recherche": [
+   "hospital building exterior",
+   "hospital entrance france",
+   "medical center facade"
+  ],
+  "faits": [
+   "F23",
+   "F24"
+  ],
+  "ecran": "Taxes ≈ 13 Md · Coût ≈ 156 Md",
+  "source": "OFDT, juillet 2023"
+ },
+ {
+  "id": "p066",
+  "partie": 4,
+  "texte": "Attention : ce n'est pas l'État seul qui paie tout ça. C'est toute la société.",
+  "ambiance": "colere",
+  "emotion": "indignation juste, puis gravité",
+  "visuel": "Salle d'attente d'hôpital",
+  "recherche": [
+   "hospital waiting room",
+   "patients waiting room",
+   "clinic waiting area"
+  ],
+  "faits": [
+   "F25"
+  ],
+  "ecran": "Coût social ≠ coût pour l'État",
+  "source": "vie-publique.fr, 28/08/2023"
+ },
+ {
+  "id": "p067",
+  "partie": 4,
+  "texte": "Et derrière ces milliards, il y a des gens.",
+  "ambiance": "colere",
+  "emotion": "indignation juste, puis gravité",
+  "visuel": "Lit d'hôpital vide près d'une fenêtre",
+  "recherche": [
+   "empty hospital bed window",
+   "hospital bed close up",
+   "hospital room empty"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p068",
+  "partie": 4,
+  "texte": "Plus de soixante-huit mille morts en deux mille vingt-trois. Onze pour cent des décès du pays.",
+  "ambiance": "colere",
+  "emotion": "indignation juste, puis gravité",
+  "visuel": "Bouquet de fleurs posé, lumière douce (touche courte)",
+  "recherche": [
+   "flowers memorial",
+   "bouquet on bench",
+   "white flowers close up"
+  ],
+  "faits": [
+   "F26"
+  ],
+  "ecran": "> 68 000 décès (2023)",
+  "source": "Santé publique France"
+ },
+ {
+  "id": "p069",
+  "partie": 4,
+  "texte": "La bonne nouvelle ? En dix ans, quatre millions de fumeurs quotidiens en moins.",
+  "ambiance": "espoir",
+  "emotion": "soulagement : ça bouge",
+  "visuel": "Personnes qui marchent dans un parc au soleil",
+  "recherche": [
+   "people walking park sunny",
+   "joggers in park",
+   "friends walking outdoors"
+  ],
+  "faits": [
+   "F27"
+  ],
+  "ecran": "− 4 millions de fumeurs quotidiens",
+  "source": "Santé publique France, 15/10/2025"
+ },
+ {
+  "id": "p070",
+  "partie": 4,
+  "texte": "Dix-huit pour cent des adultes fumaient chaque jour en deux mille vingt-quatre.",
+  "ambiance": "espoir",
+  "emotion": "soulagement : ça bouge",
+  "visuel": "Foule dans une rue piétonne",
+  "recherche": [
+   "crowd pedestrian street",
+   "people walking city street",
+   "busy street people"
+  ],
+  "faits": [
+   "F27"
+  ],
+  "ecran": "18-75 ans : 18 % (2024)",
+  "source": "Santé publique France, 15/10/2025"
+ },
+ {
+  "id": "p071",
+  "partie": 4,
+  "texte": "Ils étaient vingt-cinq pour cent trois ans plus tôt.",
+  "ambiance": "espoir",
+  "emotion": "soulagement : ça bouge",
+  "visuel": "Schéma vitré : barre 25 % qui descend à 18 % sur la foule floutée",
+  "recherche": [
+   "crowd blurred background",
+   "city crowd timelapse",
+   "people crossing street"
+  ],
+  "faits": [
+   "F27"
+  ],
+  "ecran": "25 % (2021) → 18 % (2024)",
+  "source": "Santé publique France, 15/10/2025"
+ },
+ {
+  "id": "p072",
+  "partie": 4,
+  "texte": "Pendant ce temps, le prix du paquet, lui, n'arrête pas de monter.",
+  "ambiance": "espoir",
+  "emotion": "soulagement : ça bouge",
+  "visuel": "Étiquettes de prix qu'on remplace sur un présentoir",
+  "recherche": [
+   "changing price tag shelf",
+   "price label replacement",
+   "shop price tag hand"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p073",
+  "partie": 5,
+  "texte": "Dernier jeu. En deux mille, combien coûtait le paquet d'une des marques les plus vendues ?",
+  "ambiance": "suspense",
+  "emotion": "intuition, nostalgie amusée",
+  "visuel": "Calendrier de l'an deux mille",
+  "recherche": [
+   "year 2000 calendar",
+   "old calendar pages",
+   "millennium 2000 sign"
+  ],
+  "faits": [
+   "F29",
+   "F14"
+  ],
+  "ecran": "EN 2000 ?",
+  "source": ""
+ },
+ {
+  "id": "p074",
+  "partie": 5,
+  "texte": "Converti en euros : trois euros ? Cinq euros ? Ou sept euros ?",
+  "ambiance": "suspense",
+  "emotion": "intuition, nostalgie amusée",
+  "visuel": "Anciens billets en francs étalés sur une table",
+  "recherche": [
+   "old french franc banknotes",
+   "french francs money",
+   "vintage banknotes table"
+  ],
+  "faits": [
+   "F29"
+  ],
+  "ecran": "3 € · 5 € · 7 € ?",
+  "source": ""
+ },
+ {
+  "id": "p075",
+  "partie": 5,
+  "texte": "Souviens-toi : à l'époque, on payait encore en francs.",
+  "ambiance": "suspense",
+  "emotion": "intuition, nostalgie amusée",
+  "visuel": "Porte-monnaie avec pièces de francs",
+  "recherche": [
+   "old french franc coins",
+   "vintage coins purse",
+   "franc coins close up"
+  ],
+  "faits": [],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p076",
+  "partie": 5,
+  "texte": "Trois euros vingt. À peine le quart du prix d'aujourd'hui.",
+  "ambiance": "tension",
+  "emotion": "vertige, anxiété pour ton budget",
+  "visuel": "Pièces : trois euros et vingt centimes, posées à côté du paquet neutre",
+  "recherche": [
+   "three euro coins table",
+   "few coins next to box",
+   "coins and package"
+  ],
+  "faits": [
+   "F29"
+  ],
+  "ecran": "2000 : 3,20 €",
+  "source": "C. Hill, 2026 (d'après les Douanes)"
+ },
+ {
+  "id": "p077",
+  "partie": 5,
+  "texte": "Le premier janvier, ce même paquet passera à quatorze euros, selon la presse.",
+  "ambiance": "tension",
+  "emotion": "vertige, anxiété pour ton budget",
+  "visuel": "Calendrier 1er janvier 2027, étiquette « 14 € »",
+  "recherche": [
+   "new year calendar page",
+   "january calendar close up",
+   "calendar flipping"
+  ],
+  "faits": [
+   "F13"
+  ],
+  "ecran": "2027 : 14 €",
+  "source": "jechange, 05/12/2026"
+ },
+ {
+  "id": "p078",
+  "partie": 5,
+  "texte": "Quatre virgule quatre fois plus cher. En vingt-sept ans.",
+  "ambiance": "tension",
+  "emotion": "vertige, anxiété pour ton budget",
+  "visuel": "Escalier qu'on gravit, plan bas",
+  "recherche": [
+   "climbing stairs low angle",
+   "staircase steps going up",
+   "stairs perspective"
+  ],
+  "faits": [
+   "F30"
+  ],
+  "ecran": "× 4,4",
+  "source": ""
+ },
+ {
+  "id": "p079",
+  "partie": 5,
+  "texte": "Et l'escalier continue. En deux mille vingt-sept, il y a cinq autres dates",
+  "ambiance": "tension",
+  "emotion": "vertige, anxiété pour ton budget",
+  "visuel": "Pages de calendrier qui tournent",
+  "recherche": [
+   "calendar pages flipping",
+   "flipping calendar months",
+   "calendar timelapse"
+  ],
+  "faits": [
+   "F16"
+  ],
+  "ecran": "1er fév. · 1er mars · 1er juin · 1er sept. · 1er nov.",
+  "source": "service-public.fr, 09/12/2026"
+ },
+ {
+  "id": "p080",
+  "partie": 5,
+  "texte": "où les prix peuvent changer. Alors l'État encaisse toujours plus, non ?",
+  "ambiance": "tension",
+  "emotion": "vertige, anxiété pour ton budget",
+  "visuel": "Bercy, plan large de jour",
+  "recherche": [
+   "bercy ministry day",
+   "paris ministry building",
+   "government building facade"
+  ],
+  "faits": [
+   "F16"
+  ],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p081",
+  "partie": 5,
+  "texte": "Eh bien, non. En deux mille vingt, la taxe tabac rapportait plus de quatorze milliards.",
+  "ambiance": "tension",
+  "emotion": "vertige, anxiété pour ton budget",
+  "visuel": "Liasses de billets en pile",
+  "recherche": [
+   "piles of banknotes",
+   "money stacks euro",
+   "cash bundles"
+  ],
+  "faits": [
+   "F22"
+  ],
+  "ecran": "2020 : 14,35 Md €",
+  "source": "C. Hill (Gustave-Roussy), 2026"
+ },
+ {
+  "id": "p082",
+  "partie": 5,
+  "texte": "Cinq ans plus tard, malgré les hausses, elle rapporte plus d'un milliard et demi de moins.",
+  "ambiance": "tension",
+  "emotion": "vertige, anxiété pour ton budget",
+  "visuel": "Pile de billets dont on retire des liasses",
+  "recherche": [
+   "removing money from stack",
+   "taking banknotes off pile",
+   "money pile shrinking"
+  ],
+  "faits": [
+   "F22"
+  ],
+  "ecran": "2025 : 12,74 Md € (−1,6 Md)",
+  "source": "C. Hill (Gustave-Roussy), 2026"
+ },
+ {
+  "id": "p083",
+  "partie": 5,
+  "texte": "Première raison : on vend moins. Huit pour cent de tabac en moins, en un an.",
+  "ambiance": "tension",
+  "emotion": "vertige, anxiété pour ton budget",
+  "visuel": "Présentoir de paquets neutres clairsemé",
+  "recherche": [
+   "sparse store shelf",
+   "empty shop shelves",
+   "few products shelf"
+  ],
+  "faits": [
+   "F31"
+  ],
+  "ecran": "− 8 % (2024 → 2025)",
+  "source": "C. Hill, 2026 (d'après les Douanes)"
+ },
+ {
+  "id": "p084",
+  "partie": 5,
+  "texte": "Deuxième raison : une partie du tabac fumé en France échappe aux taxes françaises.",
+  "ambiance": "tension",
+  "emotion": "vertige, anxiété pour ton budget",
+  "visuel": "Douaniers qui contrôlent des cartons",
+  "recherche": [
+   "customs officers inspecting boxes",
+   "customs control cargo",
+   "border customs inspection"
+  ],
+  "faits": [
+   "F32"
+  ],
+  "ecran": "",
+  "source": ""
+ },
+ {
+  "id": "p085",
+  "partie": 5,
+  "texte": "Près de dix-huit pour cent en deux mille vingt-trois, selon les Douanes.",
+  "ambiance": "tension",
+  "emotion": "vertige, anxiété pour ton budget",
+  "visuel": "Saisie de cartons de cigarettes par la douane",
+  "recherche": [
+   "seized cigarettes customs",
+   "customs seizure boxes",
+   "contraband boxes police"
+  ],
+  "faits": [
+   "F32"
+  ],
+  "ecran": "17,7 % (2023)",
+  "source": "Douanes et MILDECA, 31/10/2025"
+ },
+ {
+  "id": "p086",
+  "partie": 5,
+  "texte": "Un manque estimé à quatre milliards trois cents millions d'euros pour l'État.",
+  "ambiance": "tension",
+  "emotion": "vertige, anxiété pour ton budget",
+  "visuel": "Schéma vitré : « − 4,3 Md € » sur les cartons saisis floutés",
+  "recherche": [
+   "customs warehouse",
+   "customs officer scanning",
+   "customs boxes warehouse"
+  ],
+  "faits": [
+   "F32"
+  ],
+  "ecran": "− 4,3 milliards €",
+  "source": "Douanes et MILDECA, 31/10/2025"
+ },
+ {
+  "id": "p087",
+  "partie": 6,
+  "texte": "Mais au fait, qui décide que ton paquet passe à quatorze euros ? L'État ?",
+  "ambiance": "suspense",
+  "emotion": "soupçon, la question qui brûle",
+  "visuel": "Paquet neutre, étiquette 14 €, plan serré",
+  "recherche": [
+   "price tag 14 euro",
+   "price label close up",
+   "shop label hand"
+  ],
+  "faits": [],
+  "ecran": "Qui décide ?",
+  "source": ""
+ },
+ {
+  "id": "p088",
+  "partie": 6,
+  "texte": "Non. Ce sont les fabricants qui proposent leurs prix. Les Douanes les valident.",
+  "ambiance": "suspense",
+  "emotion": "soupçon, la question qui brûle",
+  "visuel": "Usine (chaîne d'emballage) puis tampon officiel sur un document",
+  "recherche": [
+   "factory packaging line",
+   "official stamp document",
+   "stamping paper close up"
+  ],
+  "faits": [
+   "F15"
+  ],
+  "ecran": "Prix proposé par le fabricant → validé par les Douanes",
+  "source": "Économie Matin, 11/12/2026"
+ },
+ {
+  "id": "p089",
+  "partie": 6,
+  "texte": "Au premier janvier, selon la presse, deux cent quatre-vingt-six références augmentent.",
+  "ambiance": "suspense",
+  "emotion": "soupçon, la question qui brûle",
+  "visuel": "Rayonnage de paquets neutres derrière un comptoir",
+  "recherche": [
+   "shelf of boxes behind counter",
+   "shop shelves rows",
+   "store shelving close up"
+  ],
+  "faits": [
+   "F10"
+  ],
+  "ecran": "286 références en hausse",
+  "source": "jechange, 05/12/2026"
+ },
+ {
+  "id": "p090",
+  "partie": 6,
+  "texte": "Sur quatre cent quarante et une. Aucune ne baisse. Vingt-huit centimes de plus, en moyenne.",
+  "ambiance": "suspense",
+  "emotion": "soupçon, la question qui brûle",
+  "visuel": "Schéma vitré : 286 / 441, flèches vers le haut",
+  "recherche": [
+   "price increase arrow",
+   "shop shelves wide",
+   "price tags rows"
+  ],
+  "faits": [
+   "F10",
+   "F11"
+  ],
+  "ecran": "286 / 441 · + 0,28 € en moyenne",
+  "source": "jechange, 05/12/2026"
+ },
+ {
+  "id": "p091",
+  "partie": 6,
+  "texte": "Les nouveaux prix viennent d'un arrêté du vingt-cinq novembre, publié au Journal officiel le quatre décembre.",
+  "ambiance": "suspense",
+  "emotion": "soupçon, la question qui brûle",
+  "visuel": "Pages du Journal officiel (capture), date surlignée",
+  "recherche": [
+   "official gazette pages",
+   "government document pages",
+   "reading legal document"
+  ],
+  "faits": [
+   "F9"
+  ],
+  "ecran": "Arrêté du 25/11/2026 · JO du 04/12",
+  "source": "service-public.fr, 09/12/2026"
+ },
+ {
+  "id": "p092",
+  "partie": 6,
+  "texte": "Et pour certains paquets, la hausse peut atteindre un euro quarante.",
+  "ambiance": "suspense",
+  "emotion": "soupçon, la question qui brûle",
+  "visuel": "Étiquette de prix arrachée et remplacée par une plus chère",
+  "recherche": [
+   "price tag replaced",
+   "new price label shelf",
+   "changing price sticker"
+  ],
+  "faits": [
+   "F12"
+  ],
+  "ecran": "jusqu'à + 1,40 €",
+  "source": "service-public.fr, 09/12/2026"
+ },
+ {
+  "id": "p093",
+  "partie": 6,
+  "texte": "Revenons à notre paquet à treize euros cinquante, qui passe à quatorze.",
+  "ambiance": "suspense",
+  "emotion": "soupçon, la question qui brûle",
+  "visuel": "Le paquet neutre du début, même cadrage que la 1re image",
+  "recherche": [
+   "plain cigarette pack close up",
+   "pack on wooden counter",
+   "packet macro shot"
+  ],
+  "faits": [
+   "F13"
+  ],
+  "ecran": "13,50 € → 14 €",
+  "source": "jechange, 05/12/2026"
+ },
+ {
+  "id": "p094",
+  "partie": 6,
+  "texte": "Un paquet par jour ? Cent quatre-vingt-deux euros cinquante de plus sur l'année.",
+  "ambiance": "suspense",
+  "emotion": "soupçon, la question qui brûle",
+  "visuel": "Calendrier mural, jours barrés un par un",
+  "recherche": [
+   "calendar days crossed out",
+   "wall calendar marking days",
+   "calendar close up pen"
+  ],
+  "faits": [
+   "F17"
+  ],
+  "ecran": "+ 182,50 € / an",
+  "source": "jechange, 05/12/2026"
+ },
+ {
+  "id": "p095",
+  "partie": 6,
+  "texte": "Cinquante centimes de plus. L'État, le buraliste, le fabricant : qui prend quoi ?",
+  "ambiance": "suspense",
+  "emotion": "soupçon, la question qui brûle",
+  "visuel": "Pièce de cinquante centimes qui tourne sur la table",
+  "recherche": [
+   "spinning coin table",
+   "coin spinning slow motion",
+   "50 cent coin"
+  ],
+  "faits": [],
+  "ecran": "0,50 € : QUI ?",
+  "source": ""
+ },
+ {
+  "id": "p096",
+  "partie": 6,
+  "texte": "Le barème de deux mille vingt-sept n'est pas encore publié.",
+  "ambiance": "suspense",
+  "emotion": "soupçon, la question qui brûle",
+  "visuel": "Capture de la fiche des Douanes, date « 05/01/2026 » surlignée",
+  "recherche": [
+   "official document reading",
+   "tax document close up",
+   "document on desk"
+  ],
+  "faits": [
+   "F1"
+  ],
+  "ecran": "Barème 2027 : pas encore publié",
+  "source": "jechange, 05/12/2026"
+ },
+ {
+  "id": "p097",
+  "partie": 6,
+  "texte": "Je calcule donc avec les règles de deux mille vingt-six.",
+  "ambiance": "suspense",
+  "emotion": "soupçon, la question qui brûle",
+  "visuel": "Capture de la fiche des Douanes, date « 05/01/2026 » surlignée",
+  "recherche": [
+   "calculator hand close up",
+   "calculating on paper",
+   "official document reading"
+  ],
+  "faits": [
+   "F1",
+   "F2",
+   "F7"
+  ],
+  "ecran": "Calcul : règles 2026",
+  "source": "Douanes, barème 2026"
+ },
+ {
+  "id": "p098",
+  "partie": 6,
+  "texte": "Une réserve : si la taxe fixe monte en deux mille vingt-sept, l'État prendra davantage.",
+  "ambiance": "suspense",
+  "emotion": "soupçon, la question qui brûle",
+  "visuel": "Tampon officiel, document",
+  "recherche": [
+   "rubber stamp official",
+   "stamp on paper",
+   "administrative stamp"
+  ],
+  "faits": [
+   "F1"
+  ],
+  "ecran": "Barème 2027 : publié en janvier",
+  "source": "jechange, 05/12/2026"
+ },
+ {
+  "id": "p099",
+  "partie": 6,
+  "texte": "L'État d'abord. Huit centimes de T V A, et vingt-sept et demi de taxe tabac.",
+  "ambiance": "revelation",
+  "emotion": "révélation, le pic de la vidéo",
+  "visuel": "Pièce de cinquante centimes ; schéma vitré qui la découpe en parts",
+  "recherche": [
+   "50 cent coin macro",
+   "coin close up",
+   "euro cent coin"
+  ],
+  "faits": [
+   "F2",
+   "F1"
+  ],
+  "ecran": "TVA 8 c · taxe 27,5 c",
+  "source": "Douanes, barème 2026"
+ },
+ {
+  "id": "p100",
+  "partie": 6,
+  "texte": "La partie fixe ne bouge pas. Total pour l'État : trente-six centimes.",
+  "ambiance": "revelation",
+  "emotion": "révélation, le pic de la vidéo",
+  "visuel": "Bercy, plan serré",
+  "recherche": [
+   "bercy building close",
+   "ministry facade detail",
+   "paris government building"
+  ],
+  "faits": [
+   "F1"
+  ],
+  "ecran": "ÉTAT : 36 c",
+  "source": "Douanes, barème 2026"
+ },
+ {
+  "id": "p101",
+  "partie": 6,
+  "texte": "Le buraliste ? Cinq centimes. Quatre, une fois reversé ce qu'il doit.",
+  "ambiance": "revelation",
+  "emotion": "révélation, le pic de la vidéo",
+  "visuel": "Comptoir du bureau de tabac, pièce de cinq centimes",
+  "recherche": [
+   "five cent coin",
+   "small coin on counter",
+   "shop counter coin"
+  ],
+  "faits": [
+   "F7"
+  ],
+  "ecran": "BURALISTE : 5 c (4 c net)",
+  "source": "douane.gouv.fr, 05/01/2026"
+ },
+ {
+  "id": "p102",
+  "partie": 6,
+  "texte": "Et le fabricant ? Neuf centimes. Presque deux fois plus que le buraliste.",
+  "ambiance": "revelation",
+  "emotion": "révélation, le pic de la vidéo",
+  "visuel": "Chaîne d'emballage d'usine, paquets neutres ; barre complète affichée",
+  "recherche": [
+   "factory packaging line",
+   "conveyor belt boxes",
+   "factory production line"
+  ],
+  "faits": [
+   "F3"
+  ],
+  "ecran": "FABRICANT : 9 c",
+  "source": "Douanes, barème 2026"
+ },
+ {
+  "id": "p103",
+  "partie": 6,
+  "texte": "Et Béatrice ? Sur ces cinquante centimes, elle en garde quatre, avant ses frais.",
+  "ambiance": "espoir",
+  "emotion": "soulagement, pouvoir rendu au spectateur",
+  "visuel": "Village de l'Ariège au coucher du soleil, enseigne tabac allumée",
+  "recherche": [
+   "village sunset pyrenees",
+   "french village evening",
+   "shop sign evening street"
+  ],
+  "faits": [
+   "F7",
+   "Héros S8"
+  ],
+  "ecran": "Béatrice : 4 c (avant frais)",
+  "source": "La Gazette France, 07/09/2026"
+ },
+ {
+  "id": "p104",
+  "partie": 6,
+  "texte": "Un paquet par jour, c'est désormais cinq mille cent dix euros par an.",
+  "ambiance": "espoir",
+  "emotion": "soulagement, pouvoir rendu au spectateur",
+  "visuel": "Billets et pièces qui s'empilent jusqu'à 5 110 €",
+  "recherche": [
+   "stack of euro banknotes",
+   "money pile growing",
+   "euro savings jar"
+  ],
+  "faits": [
+   "F17"
+  ],
+  "ecran": "5 110 € / an",
+  "source": "jechange, 05/12/2026"
+ },
+ {
+  "id": "p105",
+  "partie": 6,
+  "texte": "Si tu veux arrêter, Tabac info service répond au trente-neuf quatre-vingt-neuf.",
+  "ambiance": "espoir",
+  "emotion": "soulagement, pouvoir rendu au spectateur",
+  "visuel": "Main qui compose un numéro sur un téléphone",
+  "recherche": [
+   "dialing phone number",
+   "hand holding smartphone call",
+   "phone call close up"
+  ],
+  "faits": [],
+  "ecran": "Tabac info service : 39 89",
+  "source": ""
+ },
+ {
+  "id": "p106",
+  "partie": 6,
+  "texte": "Abonne-toi. Mardi prochain : le vrai prix d'un livre.",
+  "ambiance": "espoir",
+  "emotion": "soulagement, pouvoir rendu au spectateur",
+  "visuel": "Livre posé sur une table, pages qui tournent",
+  "recherche": [
+   "book pages turning",
+   "open book on table",
+   "bookshop shelves"
+  ],
+  "faits": [],
+  "ecran": "Mardi prochain : le livre",
+  "source": ""
+ }
+]
