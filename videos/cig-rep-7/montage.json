@@ -1,0 +1,69 @@
+{
+ "titre": "cig-rep-7",
+ "scenes": [
+  {
+   "id": "usine3",
+   "texte": "usine3",
+   "recherche": [
+    "cigarette making machine",
+    "Zigarettenfabrik"
+   ]
+  },
+  {
+   "id": "usine4",
+   "texte": "usine4",
+   "recherche": [
+    "tobacco factory",
+    "cigarette production line"
+   ]
+  },
+  {
+   "id": "comptoir2",
+   "texte": "comptoir2",
+   "recherche": [
+    "bureau de tabac intérieur",
+    "tabac presse comptoir"
+   ]
+  },
+  {
+   "id": "comptoir3",
+   "texte": "comptoir3",
+   "recherche": [
+    "buraliste",
+    "débit de tabac"
+   ]
+  },
+  {
+   "id": "neutre2",
+   "texte": "neutre2",
+   "recherche": [
+    "plain packaging Australia cigarettes",
+    "plain tobacco packaging"
+   ]
+  },
+  {
+   "id": "neutre3",
+   "texte": "neutre3",
+   "recherche": [
+    "paquet de cigarettes neutre France",
+    "cigarette packet health warning"
+   ]
+  },
+  {
+   "id": "pieces2",
+   "texte": "pieces2",
+   "recherche": [
+    "50 cent euro coin",
+    "pièce 50 centimes euro"
+   ]
+  },
+  {
+   "id": "francs",
+   "texte": "francs",
+   "recherche": [
+    "anciens francs billets",
+    "French franc coins"
+   ]
+  }
+ ]
+}
