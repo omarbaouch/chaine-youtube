@@ -42,7 +42,7 @@
    "chiffre_mot": "bureau"
   },
   {
-   "texte": "Le premier janvier, le paquet prend cinquante centimes. Qui les touche ? Réponse dans l'épisode.",
+   "texte": "Le premier janvier, selon la presse, ce paquet prend cinquante centimes. Qui les touche ? Réponse dans l'épisode.",
    "medias": [
     "pi:400248"
    ],
@@ -52,7 +52,7 @@
  ],
  "sources": [
   "Douanes, composition du prix de vente au détail (05/01/2026, barème 2026)",
-  "Cour des comptes / Douanes : nombre de buralistes 2002 et 2025"
+  "C. Hill (Gustave-Roussy), impact du prix sur la consommation de tabac, 2026 : nombre de buralistes 2002 et 2025"
  ],
  "commentaire": "Tu pensais que le buraliste gardait combien ? 👇",
  "voix_moteur": "qwen",
