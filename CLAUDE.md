@@ -40,6 +40,11 @@ en mode autonome : on décide, on journalise la décision, on continue. Exceptio
   Voix = **n°2, Qwen3-TTS clonée** (choix d'Omar du 06/12/2026, skill `voix-off-emotion`, remplace Edge Vivienne) ; tout gratuit
   (budget 0 $) ; ce qu'on voit = ce qu'on dit.
 
+## Objectif d'Omar (22/12/2026, en direct) — paliers de vues par vidéo
+**1) 1 000 · 2) 5 000 · 3) 10 000 · 4) 100 000 · 5) 1 million.** Il veut vraiment aller jusqu'au bout. Point de départ : meilleur Short 1 137 vues,
+meilleure vidéo longue 355. Il juge les résultats actuels « nuls » et veut revoir toute la stratégie ; épisode cigarettes EN PAUSE, ne pas le publier sans son accord.
+Proposition faite le 22/12, PAS ENCORE VALIDÉE : nouvelle chaîne « profondeurs et prédateurs géants » (vidéos longues à la 2e personne + Shorts 3D).
+
 ## Stratégie au 11/12/2026 (décision d'Omar, prioritaire sur tout le reste du dépôt)
 - Modèle : la série « So Expensive » d'Insider Business. **UNE série unique, « Le vrai prix de… »**, un épisode long par semaine,
   le **mardi à 18 h**, 8 à 12 min, un produit du quotidien décortiqué « qui touche quoi » (producteur, transformateur, marque, magasin, État).
