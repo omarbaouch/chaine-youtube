@@ -75,533 +75,1968 @@
  "scenes": [
   {
    "id": "p001",
+   "format": "rush",
    "texte": "Quatre-vingt-dix-sept centimes. Sur un paquet de cigarettes à treize euros cinquante,",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pi:3796607",
+   "surtitre": "Le paquet de cigarettes",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "0,97 €",
+     "position": "centre",
+     "a": -0.3,
+     "fond": true,
+     "taille": 330,
+     "heros": "0,97 €"
+    },
+    {
+     "type": "source",
+     "texte": "Douanes, barème 2026",
+     "a": 0.2
+    }
+   ],
+   "sons": [
+    {
+     "nom": "impact",
+     "a": 0.03,
+     "volume": 0.45
+    }
+   ],
+   "zoom": "avant",
+   "avant_voix": 0.03,
+   "respiration": 0.08
   },
   {
    "id": "p002",
+   "format": "rush",
    "texte": "c'est ce qui reste au fabricant. Ton buraliste ? Un euro trente-neuf.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pi:66672",
+   "punch": {
+    "a": 2.84,
+    "texte": "1,39 €"
+   },
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Douanes, barème 2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p003",
+   "format": "rush",
    "texte": "Le premier janvier, selon la presse, ce paquet prend cinquante centimes. Qui va les toucher ?",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pi:2592043",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "+ 0,50 € : QUI LES TOUCHE ?",
+     "position": "haut",
+     "a": 2.94,
+     "fond": true,
+     "taille": 120,
+     "heros": "QUI LES TOUCHE ?"
+    },
+    {
+     "type": "source",
+     "texte": "jechange, 05/12/2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.5
   },
   {
    "id": "p004",
+   "format": "rush",
    "texte": "Et ces quatre-vingt-dix-sept centimes, ce n'est pas un bénéfice.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pi:7041601",
+   "surtitre": "0,97 € : pas un bénéfice",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Douanes, barème 2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p005",
+   "format": "mosaique",
    "texte": "Le fabricant doit encore payer le tabac, l'usine, les camions.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "medias": [
+    {
+     "media_ref": "pi:5503988",
+     "legende": "Le tabac"
+    },
+    {
+     "media_ref": "pi:5044036",
+     "legende": "L'usine"
+    },
+    {
+     "media_ref": "pv:90727",
+     "legende": "Les camions"
+    }
+   ],
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Douanes, barème 2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p006",
+   "format": "rush",
    "texte": "Et seulement après, il garde sa part. Où part le reste ?",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pi:1642232",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "OÙ PARTENT LES 12,53 € ?",
+     "position": "haut",
+     "a": 2.09,
+     "fond": true,
+     "taille": 120,
+     "heros": "12,53 €"
+    },
+    {
+     "type": "source",
+     "texte": "Douanes, barème 2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.5
   },
   {
    "id": "p007",
+   "format": "rush",
    "texte": "Treize euros cinquante, c'est le prix de l'exemple officiel des Douanes.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pi:3196481",
+   "surtitre": "Exemple officiel des Douanes · barème 2026",
+   "punch": {
+    "a": 0.06,
+    "texte": "13,50 €"
+   },
+   "couches": [
+    {
+     "type": "source",
+     "texte": "douane.gouv.fr, 05/01/2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p008",
+   "format": "rush",
    "texte": "Retiens un prénom : Béatrice, buraliste en Ariège. On la retrouvera.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pi:819787",
+   "surtitre": "Béatrice Fréchou, buraliste en Ariège",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "La Gazette France, 07/09/2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.8
   },
   {
    "id": "p009",
+   "format": "rush",
    "texte": "Premier jeu. Sur tes treize euros cinquante, combien prend l'État ?",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pi:974735",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "L'ÉTAT PREND COMBIEN ?",
+     "position": "haut",
+     "a": 0.6,
+     "fond": true,
+     "taille": 120,
+     "heros": "COMBIEN ?"
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.5
   },
   {
    "id": "p010",
+   "format": "schema",
    "texte": "Six euros ? Neuf euros ? Ou plus de onze euros ?",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pi:1963184",
+   "etiquette_schema": "À toi de jouer",
+   "schema": {
+    "type": "devine",
+    "question": "Sur 13,50 €, l'État prend…",
+    "choix": [
+     "6 €",
+     "9 €",
+     "11 € ou +"
+    ],
+    "secondes": 0
+   },
+   "avant_voix": 0.06,
+   "respiration": 0.5
   },
   {
    "id": "p011",
+   "format": "rush",
    "texte": "Choisis. Et garde ta réponse en tête, elle cache une drôle de mécanique.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pi:256310",
+   "pause_apres": 0.6,
+   "avant_voix": 0.06,
+   "respiration": 0.8
   },
   {
    "id": "p012",
+   "format": "ecran_partage",
    "texte": "Plus de onze euros. Onze euros quatorze, exactement, avec le barème deux mille vingt-six.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "pi:1005464",
+   "etiquette_schema": "Ton paquet à 13,50 €",
+   "schema": {
+    "type": "chiffre",
+    "valeur": 11.14,
+    "legende": "pour l'État, barème 2026",
+    "decimales": 2,
+    "suffixe": " €",
+    "comparaison": "82,5 % du prix",
+    "revele_a": 0.1,
+    "source": "Douanes, barème 2026"
+   },
+   "cote": "gauche",
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p013",
+   "format": "rush",
    "texte": "Plus de huit euros sur dix. Comment l'État arrive-t-il à prendre autant ?",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "pv:133501",
+   "punch": {
+    "a": 0.47,
+    "texte": "8 € SUR 10"
+   },
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Douanes, barème 2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.5
   },
   {
    "id": "p014",
+   "format": "schema",
    "texte": "D'abord, une taxe fixe : un euro quarante-sept par paquet, quel que soit le prix.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "etiquette_schema": "Taxe n° 1 : la part fixe",
+   "schema": {
+    "type": "chiffre",
+    "valeur": 1.47,
+    "legende": "par paquet, quel que soit le prix",
+    "decimales": 2,
+    "suffixe": " €",
+    "revele_a": 1.55,
+    "source": "Douanes, barème 2026"
+   },
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p015",
+   "format": "rush",
    "texte": "Ensuite, une taxe en pourcentage : cinquante-cinq pour cent du prix de vente.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "wc:File:Loto PMU Presse Tabac La Tribune.jpg",
+   "punch": {
+    "a": 1.82,
+    "texte": "+ 55 % DU PRIX"
+   },
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Douanes, barème 2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p016",
+   "format": "rush",
    "texte": "Et par-dessus, la T V A, qui se calcule sur le prix final.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "pi:2846140",
+   "surtitre": "TVA : 1/6 du prix final",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Douanes, barème 2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p017",
+   "format": "rush",
    "texte": "Oui : sur ton paquet, tu paies aussi de la T V A sur la taxe.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "pi:4764501",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "TVA SUR LA TAXE",
+     "position": "haut",
+     "a": 2.95,
+     "fond": true,
+     "taille": 120,
+     "heros": "SUR LA TAXE"
+    },
+    {
+     "type": "source",
+     "texte": "Douanes, barème 2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p018",
+   "format": "ecran_partage",
    "texte": "Au total, huit euros quatre-vingt-neuf de taxe tabac, et deux euros vingt-cinq de T V A.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "wc:File:5 cigarettes in a row.jpg",
+   "etiquette_schema": "Ton paquet à 13,50 €",
+   "schema": {
+    "type": "decomposition",
+    "titre": "",
+    "total": 13.5,
+    "unite": " €",
+    "decimales": 2,
+    "parts": [
+     {
+      "label": "Taxe tabac",
+      "valeur": 8.89,
+      "heros": true
+     },
+     {
+      "label": "TVA",
+      "valeur": 2.25
+     },
+     {
+      "label": "Buraliste",
+      "valeur": 1.39
+     },
+     {
+      "label": "Fabricant",
+      "valeur": 0.97
+     }
+    ],
+    "source": "Douanes, barème 2026"
+   },
+   "cote": "gauche",
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p019",
+   "format": "rush",
    "texte": "Tu as peut-être lu onze euros quarante ailleurs. Ce n'est pas faux non plus.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "pv:38084",
+   "surtitre": "11,40 € ?",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "jechange, 23/11/2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p020",
+   "format": "rush",
    "texte": "Ce calcul compte aussi les vingt-six centimes que le buraliste reverse ensuite.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "pv:138315",
+   "surtitre": "11,14 € + 0,26 € reversés par le buraliste = 11,40 €",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "jechange, 23/11/2026 · Douanes",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p021",
+   "format": "rush",
    "texte": "Et le buraliste, avec son euro trente-neuf ? Il est riche, tu crois ?",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "pi:2440324",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "RICHE ?",
+     "position": "centre",
+     "a": 0.8,
+     "fond": true,
+     "taille": 190,
+     "heros": "RICHE ?"
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.8
   },
   {
    "id": "p022",
+   "format": "rush",
    "texte": "Le cliché, tu le connais : le buraliste qui roule sur l'or.",
-   "ambiance": "humour"
+   "ambiance": "humour",
+   "media_ref": "pv:153986",
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p023",
+   "format": "rush",
    "texte": "Faisons ses comptes, comme lui le soir, devant sa caisse.",
-   "ambiance": "humour"
+   "ambiance": "humour",
+   "media_ref": "pi:1654471",
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p024",
+   "format": "ecran_partage",
    "texte": "Son euro trente-neuf, c'est dix virgule vingt-neuf pour cent du prix. Sa remise.",
-   "ambiance": "humour"
+   "ambiance": "humour",
+   "media_ref": "pi:6679069",
+   "etiquette_schema": "Sa remise",
+   "schema": {
+    "type": "chiffre",
+    "valeur": 10.29,
+    "legende": "du prix du paquet",
+    "decimales": 2,
+    "suffixe": " %",
+    "comparaison": "= 1,39 € sur 13,50 €",
+    "revele_a": 1.29,
+    "source": "douane.gouv.fr, 05/01/2026"
+   },
+   "cote": "gauche",
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p025",
+   "format": "rush",
    "texte": "Sauf qu'il n'empoche pas tout. Il reverse d'abord un droit de licence,",
-   "ambiance": "humour"
+   "ambiance": "humour",
+   "media_ref": "wc:File:JOURNAL OFFICIEL.jpg",
+   "surtitre": "Droit de licence : 1,78 %",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "douane.gouv.fr, 05/01/2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.08
   },
   {
    "id": "p026",
+   "format": "rush",
    "texte": "et une petite cotisation pour sa retraite. Il lui reste un euro treize.",
-   "ambiance": "humour"
+   "ambiance": "humour",
+   "media_ref": "pi:400247",
+   "punch": {
+    "a": 3.04,
+    "texte": "NET : 1,13 €"
+   },
+   "surtitre": "+ cotisation retraite : 0,16 %",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "douane.gouv.fr, 05/01/2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p027",
+   "format": "mosaique",
    "texte": "Et avec ça, il paie encore son loyer, ses vendeurs, ses factures.",
-   "ambiance": "humour"
+   "ambiance": "humour",
+   "medias": [
+    {
+     "media_ref": "pi:3632544",
+     "legende": "Le loyer"
+    },
+    {
+     "media_ref": "wc:File:Hands reach toward a dollar bill beside a calculator on a wooden table.jpg",
+     "legende": "Les factures"
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p028",
+   "format": "rush",
    "texte": "Combien il lui reste, à la fin ? Personne ne publie ce chiffre. Je n'invente rien.",
-   "ambiance": "humour"
+   "ambiance": "humour",
+   "media_ref": "pi:1248088",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "NET APRÈS FRAIS : NON PUBLIÉ",
+     "position": "haut",
+     "a": 2.25,
+     "fond": true,
+     "taille": 120,
+     "heros": "NON PUBLIÉ"
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p029",
+   "format": "rush",
    "texte": "Un euro treize par paquet. Pour devenir riche, il faut en vendre, des paquets.",
-   "ambiance": "humour"
+   "ambiance": "humour",
+   "media_ref": "pi:79657",
+   "punch": {
+    "a": 0.06,
+    "texte": "1,13 € / PAQUET"
+   },
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p030",
+   "format": "rush",
    "texte": "Il roule sur l'or ? Regarde plutôt combien ils sont encore.",
-   "ambiance": "humour"
+   "ambiance": "humour",
+   "media_ref": "wc:File:Carotte du tabac rue du Château-d'eau (Paris, 10e arrondissement) percée des balles de la Commune du 18 mars 1871 - btv1b531091592.jpg",
+   "avant_voix": 0.06,
+   "respiration": 0.8
   },
   {
    "id": "p031",
+   "format": "ecran_partage",
    "texte": "En deux mille deux, la France comptait trente-deux mille huit cent cinquante buralistes.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "wc:File:Carotte du tabac rue du Château-d'eau (Paris, 10e arrondissement) percée des balles de la Commune du 18 mars 1871 - btv1b53109158m.jpg",
+   "etiquette_schema": "Les buralistes",
+   "schema": {
+    "type": "chiffre",
+    "valeur": 32850,
+    "legende": "en France en 2002",
+    "revele_a": 1.73,
+    "source": "C. Hill (Gustave-Roussy), 2026"
+   },
+   "cote": "gauche",
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p032",
+   "format": "schema",
    "texte": "Et en deux mille vingt-cinq ? Vingt-huit mille ? Vingt-deux mille ? Ou quinze mille ?",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pi:7924559",
+   "etiquette_schema": "À toi de jouer",
+   "schema": {
+    "type": "devine",
+    "question": "Et en 2025 ?",
+    "choix": [
+     "28 000",
+     "22 000",
+     "15 000"
+    ],
+    "secondes": 0
+   },
+   "avant_voix": 0.06,
+   "respiration": 0.5
   },
   {
    "id": "p033",
+   "format": "rush",
    "texte": "Pense à ta rue, ton quartier, ton village.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pv:63001",
+   "avant_voix": 0.06,
+   "respiration": 0.8
   },
   {
    "id": "p034",
+   "format": "rush",
    "texte": "Environ vingt-deux mille huit cents. Un bureau de tabac sur trois a disparu.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "wc:File:Lourmarin - cafe - hidden fountain (5829946387).jpg",
+   "punch": {
+    "a": 1.86,
+    "texte": "− 1 SUR 3"
+   },
+   "surtitre": "2025 : ≈ 22 800 buralistes",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "C. Hill (Gustave-Roussy), 2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p035",
+   "format": "rush",
    "texte": "En vingt-trois ans. Pourtant, sa remise est passée de huit à plus de dix pour cent.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pv:51722",
+   "surtitre": "Remise : 8 % → 10,29 %",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "C. Hill (Gustave-Roussy), 2026 · Douanes",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p036",
+   "format": "rush",
    "texte": "Une plus grosse part, d'un gâteau qui rétrécit : on vend moins de tabac.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pi:3986870",
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p037",
+   "format": "rush",
    "texte": "La profession, elle, en compte vingt-deux mille cinq cents. Même ordre de grandeur.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "wc:File:Restaurants Rue Bonivard à Chambéry en soirée (été 2019) 1.JPG",
+   "surtitre": "Chiffre de la profession : 22 500",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Confédération des buralistes, via La Gazette France",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p038",
+   "format": "rush",
    "texte": "Béatrice, dans son village de l'Ariège, connaît bien ce problème.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pi:6858013",
+   "surtitre": "Béatrice, buraliste en Ariège",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "La Gazette France, 07/09/2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p039",
+   "format": "rush",
    "texte": "En septembre, elle expliquait à La Gazette France que la clé, c'est de se diversifier.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pv:26771",
+   "surtitre": "La Gazette France, 07/09/2026",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "LA CLÉ : SE DIVERSIFIER",
+     "position": "haut",
+     "a": 2.86,
+     "fond": true,
+     "taille": 120,
+     "heros": "SE DIVERSIFIER"
+    },
+    {
+     "type": "source",
+     "texte": "La Gazette France, 07/09/2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p040",
+   "format": "rush",
    "texte": "Autrement dit : vendre autre chose que du tabac.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pi:4415589",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "La Gazette France, 07/09/2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p041",
+   "format": "rush",
    "texte": "Alors, si ce n'est pas le buraliste qui encaisse, c'est le fabricant ?",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pi:10172907",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "LE FABRICANT ?",
+     "position": "haut",
+     "a": 1.4,
+     "fond": true,
+     "taille": 120,
+     "heros": "FABRICANT ?"
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.8
   },
   {
    "id": "p042",
+   "format": "rush",
    "texte": "Reviens à ses quatre-vingt-dix-sept centimes. Une cigarette, ça commence dans un champ.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "pi:7331580",
+   "zoom": "avant",
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p043",
+   "format": "mosaique",
    "texte": "De grandes feuilles vertes, cueillies, puis suspendues pour sécher.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "medias": [
+    {
+     "media_ref": "wc:File:Petani Tembakau memeriksa daun Tembakau yang akan dipanen.jpg",
+     "legende": "La cueillette"
+    },
+    {
+     "media_ref": "pi:16773",
+     "legende": "Le séchage"
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p044",
+   "format": "rush",
    "texte": "Ensuite, à l'usine, des machines hachent, roulent, coupent et emballent.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "wc:File:Shag-tobacco-01 (xndr).jpg",
+   "surtitre": "Hacher · rouler · couper · emballer",
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p045",
+   "format": "rush",
    "texte": "Chaque paquet sort fermé, emballé, prêt à partir en camion.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "pv:8686",
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p046",
+   "format": "ecran_partage",
    "texte": "Feuille, usine, camion, bénéfice : tout ça tient dans moins d'un euro.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "pi:517114",
+   "etiquette_schema": "Il reste au fabricant",
+   "schema": {
+    "type": "chiffre",
+    "valeur": 0.97,
+    "legende": "tabac, usine, transport, bénéfice",
+    "decimales": 2,
+    "suffixe": " €",
+    "revele_a": 0.1,
+    "source": "Douanes, barème 2026"
+   },
+   "cote": "gauche",
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p047",
+   "format": "schema",
    "texte": "Sur treize euros cinquante, ça fait environ sept pour cent du prix.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "pi:2260560",
+   "etiquette_schema": "Ton paquet à 13,50 €",
+   "schema": {
+    "type": "decomposition",
+    "titre": "",
+    "total": 13.5,
+    "unite": " €",
+    "decimales": 2,
+    "parts": [
+     {
+      "label": "Taxe tabac",
+      "valeur": 8.89
+     },
+     {
+      "label": "TVA",
+      "valeur": 2.25
+     },
+     {
+      "label": "Buraliste",
+      "valeur": 1.39
+     },
+     {
+      "label": "Fabricant ≈ 7 %",
+      "valeur": 0.97,
+      "heros": true
+     }
+    ],
+    "source": "Douanes, barème 2026"
+   },
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p048",
+   "format": "rush",
    "texte": "Combien coûte vraiment une cigarette à fabriquer ? Je n'ai trouvé aucun chiffre sérieux.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "pi:1081388",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "COÛT DE FABRICATION : NON PUBLIÉ",
+     "position": "haut",
+     "a": 2.7,
+     "fond": true,
+     "taille": 120,
+     "heros": "NON PUBLIÉ"
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p049",
+   "format": "rush",
    "texte": "Alors comment on s'en sort, avec si peu ? Grâce au nombre.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "pv:267363",
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p050",
+   "format": "rush",
    "texte": "En deux mille vingt-cinq, les buralistes ont vendu vingt-trois milliards de cigarettes.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "pv:154950",
+   "punch": {
+    "a": 2.6,
+    "texte": "23 MILLIARDS"
+   },
+   "surtitre": "Cigarettes vendues par les buralistes, 2025",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "C. Hill, 2026 (d'après les Douanes)",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p051",
+   "format": "rush",
    "texte": "Plus d'un milliard de paquets. Peu par paquet, énorme au total.",
-   "ambiance": "emerveillement"
+   "ambiance": "emerveillement",
+   "media_ref": "wc:File:2024-01 Truck Queue on E372 near the Polish border point Hrebenne.jpg",
+   "surtitre": "Plus d'un milliard de paquets",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "C. Hill, 2026 (d'après les Douanes)",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.8
   },
   {
    "id": "p052",
+   "format": "rush",
    "texte": "Et là, un détail m'a frappé. Prends un paquet moins cher, à onze euros cinquante.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pi:4862981",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "11,50 €",
+     "position": "centre",
+     "a": 3.51,
+     "fond": true,
+     "taille": 190,
+     "heros": "11,50 €"
+    },
+    {
+     "type": "source",
+     "texte": "Douanes, barème 2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p053",
+   "format": "rush",
    "texte": "Le fabricant n'y garde plus que soixante et un centimes.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "wc:File:Various euro coins.jpg",
+   "punch": {
+    "a": 1.66,
+    "texte": "0,61 €"
+   },
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Douanes, barème 2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p054",
+   "format": "schema",
    "texte": "Deux euros de plus sur le prix, trente-six centimes de plus pour lui.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "wc:File:Ashtray with cigarette butts.JPG",
+   "etiquette_schema": "Ce qui reste au fabricant",
+   "schema": {
+    "type": "comparaison",
+    "titre": "",
+    "unite": " €",
+    "decimales": 2,
+    "heros": "b",
+    "a": {
+     "label": "Paquet à 11,50 €",
+     "valeur": 0.61
+    },
+    "b": {
+     "label": "Paquet à 13,50 €",
+     "valeur": 0.97
+    },
+    "source": "Douanes, barème 2026"
+   },
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p055",
+   "format": "rush",
    "texte": "Plus le paquet est cher, plus le fabricant garde. Retiens bien ça.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pv:46287",
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p056",
+   "format": "rush",
    "texte": "Parce que pendant ce temps, quelqu'un d'autre ramasse des milliards. Tu vois qui ?",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "wc:File:Assemblée nationale (visite septembre 2024) 41.jpg",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "DES MILLIARDS ?",
+     "position": "haut",
+     "a": 2.79,
+     "fond": true,
+     "taille": 120,
+     "heros": "MILLIARDS ?"
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.5
   },
   {
    "id": "p057",
+   "format": "rush",
    "texte": "L'État. Nouveau jeu. Combien rapporte la taxe sur le tabac, en un an ?",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pi:143841",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "COMBIEN PAR AN ?",
+     "position": "haut",
+     "a": 1.81,
+     "fond": true,
+     "taille": 120,
+     "heros": "PAR AN ?"
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.5
   },
   {
    "id": "p058",
+   "format": "schema",
    "texte": "Cinq milliards d'euros ? Treize milliards ? Ou quarante milliards ?",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pi:7850299",
+   "etiquette_schema": "À toi de jouer",
+   "schema": {
+    "type": "devine",
+    "question": "La taxe tabac rapporte, par an…",
+    "choix": [
+     "5 milliards",
+     "13 milliards",
+     "40 milliards"
+    ],
+    "secondes": 0
+   },
+   "avant_voix": 0.06,
+   "respiration": 0.5
   },
   {
    "id": "p059",
+   "format": "rush",
    "texte": "Pense à tous les paquets vendus chaque jour, dans toute la France.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pv:6387",
+   "pause_apres": 0.6,
+   "avant_voix": 0.06,
+   "respiration": 0.8
   },
   {
    "id": "p060",
+   "format": "rush",
    "texte": "Presque treize milliards. Douze virgule soixante-quatorze, en deux mille vingt-cinq.",
-   "ambiance": "revelation"
+   "ambiance": "revelation",
+   "media_ref": "pv:173623",
+   "punch": {
+    "a": 1.71,
+    "texte": "12,74 MILLIARDS"
+   },
+   "surtitre": "Taxe tabac, 2025",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "C. Hill (Gustave-Roussy), 2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p061",
+   "format": "rush",
    "texte": "Et c'est sans compter la T V A, qui vient s'ajouter par-dessus.",
-   "ambiance": "revelation"
+   "ambiance": "revelation",
+   "media_ref": "pi:4762569",
+   "surtitre": "+ la TVA",
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p062",
+   "format": "rush",
    "texte": "Treize milliards, c'est énorme. Mais ce n'est même pas le plus fou.",
-   "ambiance": "revelation"
+   "ambiance": "revelation",
+   "media_ref": "pi:3112660",
+   "avant_voix": 0.06,
+   "respiration": 0.8
   },
   {
    "id": "p063",
+   "format": "rush",
    "texte": "Le tabac coûte aussi à la société. Des malades, des vies perdues, du travail perdu.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "pi:5979689",
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p064",
+   "format": "rush",
    "texte": "Pour l'année deux mille dix-neuf, la facture est estimée à cent cinquante-six milliards d'euros.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "wc:File:Hôpital-de-La-Pitié-Salpétrière-Paris-DSC 5290.jpg",
+   "punch": {
+    "a": 2.6,
+    "texte": "156 MILLIARDS"
+   },
+   "surtitre": "Coût social du tabac, année 2019",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "OFDT, juillet 2023",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p065",
+   "format": "schema",
    "texte": "Plus de dix fois ce que rapportent les taxes, selon l'Observatoire français des drogues.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "pi:2607295",
+   "etiquette_schema": "Taxes contre coût social",
+   "schema": {
+    "type": "comparaison",
+    "titre": "",
+    "unite": " Md €",
+    "decimales": 0,
+    "heros": "b",
+    "a": {
+     "label": "Taxe tabac (2025)",
+     "valeur": 12.74
+    },
+    "b": {
+     "label": "Coût social (2019)",
+     "valeur": 156
+    },
+    "source": "OFDT, juillet 2023"
+   },
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p066",
+   "format": "rush",
    "texte": "Attention : ce n'est pas l'État seul qui paie tout ça. C'est toute la société.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "pi:9628974",
+   "surtitre": "Coût social ≠ coût pour l'État",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "vie-publique.fr, 28/08/2023",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p067",
+   "format": "rush",
    "texte": "Et derrière ces milliards, il y a des gens.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "pv:100934",
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p068",
+   "format": "ecran_partage",
    "texte": "Plus de soixante-huit mille morts en deux mille vingt-trois. Onze pour cent des décès du pays.",
-   "ambiance": "colere"
+   "ambiance": "colere",
+   "media_ref": "pi:1476620",
+   "etiquette_schema": "Décès liés au tabac, 2023",
+   "schema": {
+    "type": "chiffre",
+    "valeur": 68000,
+    "legende": "plus de",
+    "prefixe": "> ",
+    "comparaison": "11 % des décès en France",
+    "revele_a": 0.1,
+    "source": "Santé publique France"
+   },
+   "cote": "gauche",
+   "avant_voix": 0.06,
+   "respiration": 0.8
   },
   {
    "id": "p069",
+   "format": "rush",
    "texte": "La bonne nouvelle ? En dix ans, quatre millions de fumeurs quotidiens en moins.",
-   "ambiance": "espoir"
+   "ambiance": "espoir",
+   "media_ref": "pi:400811",
+   "punch": {
+    "a": 1.86,
+    "texte": "− 4 MILLIONS"
+   },
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Santé publique France, 15/10/2025",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p070",
+   "format": "rush",
    "texte": "Dix-huit pour cent des adultes fumaient chaque jour en deux mille vingt-quatre.",
-   "ambiance": "espoir"
+   "ambiance": "espoir",
+   "media_ref": "wc:File:Terrasses de café place Jean Jaurès au bord du kiosque à musique.jpg",
+   "surtitre": "Fumeurs quotidiens, 18-75 ans, 2024",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Santé publique France, 15/10/2025",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p071",
+   "format": "schema",
    "texte": "Ils étaient vingt-cinq pour cent trois ans plus tôt.",
-   "ambiance": "espoir"
+   "ambiance": "espoir",
+   "media_ref": "pv:36510",
+   "etiquette_schema": "Fumeurs quotidiens (18-75 ans)",
+   "schema": {
+    "type": "comparaison",
+    "titre": "",
+    "unite": " %",
+    "decimales": 0,
+    "heros": "b",
+    "a": {
+     "label": "2021",
+     "valeur": 25
+    },
+    "b": {
+     "label": "2024",
+     "valeur": 18
+    },
+    "source": "Santé publique France, 15/10/2025"
+   },
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p072",
+   "format": "rush",
    "texte": "Pendant ce temps, le prix du paquet, lui, n'arrête pas de monter.",
-   "ambiance": "espoir"
+   "ambiance": "espoir",
+   "media_ref": "pi:2180330",
+   "avant_voix": 0.06,
+   "respiration": 0.8
   },
   {
    "id": "p073",
+   "format": "rush",
    "texte": "Dernier jeu. En deux mille, combien coûtait le paquet d'une des marques les plus vendues ?",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pi:3045826",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "EN 2000 ?",
+     "position": "haut",
+     "a": 0.8,
+     "fond": true,
+     "taille": 120,
+     "heros": "2000 ?"
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.5
   },
   {
    "id": "p074",
+   "format": "schema",
    "texte": "Converti en euros : trois euros ? Cinq euros ? Ou sept euros ?",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pi:9363965",
+   "etiquette_schema": "À toi de jouer",
+   "schema": {
+    "type": "devine",
+    "question": "En 2000, le paquet coûtait…",
+    "choix": [
+     "3 €",
+     "5 €",
+     "7 €"
+    ],
+    "secondes": 0
+   },
+   "avant_voix": 0.06,
+   "respiration": 0.5
   },
   {
    "id": "p075",
+   "format": "rush",
    "texte": "Souviens-toi : à l'époque, on payait encore en francs.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pi:1794403",
+   "pause_apres": 0.5,
+   "avant_voix": 0.06,
+   "respiration": 0.8
   },
   {
    "id": "p076",
+   "format": "ecran_partage",
    "texte": "Trois euros vingt. À peine le quart du prix d'aujourd'hui.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pi:10609804",
+   "etiquette_schema": "En 2000 (converti en euros)",
+   "schema": {
+    "type": "chiffre",
+    "valeur": 3.2,
+    "legende": "le paquet le plus vendu",
+    "decimales": 2,
+    "suffixe": " €",
+    "comparaison": "¼ du prix d'aujourd'hui",
+    "revele_a": 0.1,
+    "source": "C. Hill, 2026 (d'après les Douanes)"
+   },
+   "cote": "gauche",
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p077",
+   "format": "rush",
    "texte": "Le premier janvier, ce même paquet passera à quatorze euros, selon la presse.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pi:3045825",
+   "punch": {
+    "a": 2.4,
+    "texte": "14 €"
+   },
+   "couches": [
+    {
+     "type": "source",
+     "texte": "jechange, 05/12/2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p078",
+   "format": "rush",
    "texte": "Quatre virgule quatre fois plus cher. En vingt-sept ans.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pv:166285",
+   "punch": {
+    "a": 0.06,
+    "texte": "× 4,4"
+   },
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p079",
+   "format": "rush",
    "texte": "Et l'escalier continue. En deux mille vingt-sept, il y a cinq autres dates",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pv:9085",
+   "surtitre": "2027 : 1er fév. · 1er mars · 1er juin · 1er sept. · 1er nov.",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "service-public.fr, 09/12/2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p080",
+   "format": "rush",
    "texte": "où les prix peuvent changer. Alors l'État encaisse toujours plus, non ?",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "wc:File:Assemblée Nationale - Hémicycle.JPG",
+   "avant_voix": 0.06,
+   "respiration": 0.5
   },
   {
    "id": "p081",
+   "format": "rush",
    "texte": "Eh bien, non. En deux mille vingt, la taxe tabac rapportait plus de quatorze milliards.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pv:4853",
+   "punch": {
+    "a": 3.54,
+    "texte": "14,35 MILLIARDS"
+   },
+   "surtitre": "Taxe tabac, 2020",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "C. Hill (Gustave-Roussy), 2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p082",
+   "format": "rush",
    "texte": "Cinq ans plus tard, malgré les hausses, elle rapporte plus d'un milliard et demi de moins.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "pv:133502",
+   "surtitre": "2025 : 12,74 Md € (− 1,6 Md)",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "C. Hill (Gustave-Roussy), 2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p083",
+   "format": "rush",
    "texte": "Première raison : on vend moins. Huit pour cent de tabac en moins, en un an.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "wc:File:Tobacco distributor after plain tobacco packaging.jpg",
+   "punch": {
+    "a": 2.47,
+    "texte": "− 8 %"
+   },
+   "surtitre": "Tabac vendu, 2025 contre 2024",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "C. Hill, 2026 (d'après les Douanes)",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p084",
+   "format": "rush",
    "texte": "Deuxième raison : une partie du tabac fumé en France échappe aux taxes françaises.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "wc:File:Controle van de smokkelwaar, Bestanddeelnr 918-2844.jpg",
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p085",
+   "format": "rush",
    "texte": "Près de dix-huit pour cent en deux mille vingt-trois, selon les Douanes.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "wc:File:Cigarettes hidden in a concrete block BA1.jpg",
+   "punch": {
+    "a": 0.43,
+    "texte": "17,7 %"
+   },
+   "surtitre": "Tabac fumé en France hors taxes françaises, 2023",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Douanes et MILDECA, 31/10/2025",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p086",
+   "format": "schema",
    "texte": "Un manque estimé à quatre milliards trois cents millions d'euros pour l'État.",
-   "ambiance": "tension"
+   "ambiance": "tension",
+   "media_ref": "wc:File:Two amateur smugglers posing with a large quantity of Bosnian cigarette cartons, faces blurred and photographed with consent - apartment in Slovenia.jpg",
+   "etiquette_schema": "Le manque pour l'État",
+   "schema": {
+    "type": "chiffre",
+    "valeur": 4.3,
+    "legende": "de taxes en moins (estimation)",
+    "prefixe": "− ",
+    "suffixe": " Md €",
+    "decimales": 1,
+    "revele_a": 0.9,
+    "source": "Douanes et MILDECA, 31/10/2025"
+   },
+   "avant_voix": 0.06,
+   "respiration": 0.8
   },
   {
    "id": "p087",
+   "format": "rush",
    "texte": "Mais au fait, qui décide que ton paquet passe à quatorze euros ? L'État ?",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pi:3112656",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "QUI DÉCIDE ?",
+     "position": "haut",
+     "a": 0.74,
+     "fond": true,
+     "taille": 120,
+     "heros": "QUI DÉCIDE ?"
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.5
   },
   {
    "id": "p088",
+   "format": "mosaique",
    "texte": "Non. Ce sont les fabricants qui proposent leurs prix. Les Douanes les valident.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "medias": [
+    {
+     "media_ref": "pi:10489741",
+     "legende": "Le fabricant propose"
+    },
+    {
+     "media_ref": "pi:514854",
+     "legende": "Les Douanes valident"
+    }
+   ],
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Économie Matin, 11/12/2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p089",
+   "format": "rush",
    "texte": "Au premier janvier, selon la presse, deux cent quatre-vingt-six références augmentent.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "wc:File:Cigarettes plain packaging in Australia, 2024 mi.jpg",
+   "surtitre": "1er janvier 2027, selon la presse",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "jechange, 05/12/2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p090",
+   "format": "schema",
    "texte": "Sur quatre cent quarante et une. Aucune ne baisse. Vingt-huit centimes de plus, en moyenne.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pi:4780548",
+   "etiquette_schema": "Au 1er janvier (selon la presse)",
+   "schema": {
+    "type": "liste",
+    "titre": "",
+    "elements": [
+     {
+      "texte": "Références en hausse",
+      "valeur": "286 / 441",
+      "heros": true
+     },
+     {
+      "texte": "Références en baisse",
+      "valeur": "0"
+     },
+     {
+      "texte": "Hausse moyenne",
+      "valeur": "+ 0,28 €"
+     }
+    ],
+    "source": "jechange, 05/12/2026"
+   },
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p091",
+   "format": "rush",
    "texte": "Les nouveaux prix viennent d'un arrêté du vingt-cinq novembre, publié au Journal officiel le quatre décembre.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "wc:File:Journal officiel de la République française. Lois et décrets. Journaux officiels (Paris) 1907-10-07.jpg",
+   "surtitre": "Arrêté du 25/11/2026 · Journal officiel du 04/12/2026",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "service-public.fr, 09/12/2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p092",
+   "format": "rush",
    "texte": "Et pour certains paquets, la hausse peut atteindre un euro quarante.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pi:7311286",
+   "punch": {
+    "a": 2.76,
+    "texte": "JUSQU'À + 1,40 €"
+   },
+   "couches": [
+    {
+     "type": "source",
+     "texte": "service-public.fr, 09/12/2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p093",
+   "format": "ecran_partage",
    "texte": "Revenons à notre paquet à treize euros cinquante, qui passe à quatorze.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pi:9273430",
+   "etiquette_schema": "Notre paquet",
+   "schema": {
+    "type": "chiffre",
+    "valeur": 14,
+    "legende": "au 1er janvier, selon la presse",
+    "decimales": 2,
+    "suffixe": " €",
+    "comparaison": "contre 13,50 € aujourd'hui",
+    "revele_a": 3.17,
+    "source": "jechange, 05/12/2026"
+   },
+   "cote": "gauche",
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p094",
+   "format": "rush",
    "texte": "Un paquet par jour ? Cent quatre-vingt-deux euros cinquante de plus sur l'année.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pv:197973",
+   "punch": {
+    "a": 1.36,
+    "texte": "+ 182,50 € / AN"
+   },
+   "couches": [
+    {
+     "type": "source",
+     "texte": "jechange, 05/12/2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p095",
+   "format": "rush",
    "texte": "Cinquante centimes de plus. L'État, le buraliste, le fabricant : qui prend quoi ?",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pi:400248",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "0,50 € : QUI ?",
+     "position": "haut",
+     "a": 1.88,
+     "fond": true,
+     "taille": 120,
+     "heros": "QUI ?"
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.5
   },
   {
    "id": "p096",
+   "format": "rush",
    "texte": "Le barème de deux mille vingt-sept n'est pas encore publié.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "wc:File:Journal officiel de la République Française du 28 avril 1923.jpg",
+   "surtitre": "Barème 2027 : pas encore publié",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "jechange, 05/12/2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p097",
+   "format": "rush",
    "texte": "Je calcule donc avec les règles de deux mille vingt-six.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pi:1841158",
+   "surtitre": "Calcul avec le barème 2026 (Douanes, 05/01/2026)",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "Douanes, barème 2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p098",
+   "format": "rush",
    "texte": "Une réserve : si la taxe fixe monte en deux mille vingt-sept, l'État prendra davantage.",
-   "ambiance": "suspense"
+   "ambiance": "suspense",
+   "media_ref": "pv:273927",
+   "surtitre": "Le barème 2027 sera publié en janvier",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "jechange, 05/12/2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.8
   },
   {
    "id": "p099",
+   "format": "schema",
    "texte": "L'État d'abord. Huit centimes de T V A, et vingt-sept et demi de taxe tabac.",
-   "ambiance": "revelation"
+   "ambiance": "revelation",
+   "media_ref": "pv:9091",
+   "etiquette_schema": "Sur les 50 centimes",
+   "schema": {
+    "type": "liste",
+    "titre": "",
+    "elements": [
+     {
+      "texte": "TVA",
+      "valeur": "8 c"
+     },
+     {
+      "texte": "Taxe tabac",
+      "valeur": "27,5 c",
+      "heros": true
+     }
+    ],
+    "source": "Douanes, barème 2026"
+   },
+   "pause_apres": 0.6,
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p100",
+   "format": "ecran_partage",
    "texte": "La partie fixe ne bouge pas. Total pour l'État : trente-six centimes.",
-   "ambiance": "revelation"
+   "ambiance": "revelation",
+   "media_ref": "pv:3816",
+   "etiquette_schema": "Sur les 50 centimes",
+   "schema": {
+    "type": "chiffre",
+    "valeur": 36,
+    "legende": "pour l'État",
+    "suffixe": " c",
+    "comparaison": "la part fixe ne bouge pas",
+    "revele_a": 2.81,
+    "source": "Douanes, barème 2026"
+   },
+   "cote": "gauche",
+   "sons": [
+    {
+     "nom": "impact",
+     "a": 2.81,
+     "volume": 0.4
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p101",
+   "format": "ecran_partage",
    "texte": "Le buraliste ? Cinq centimes. Quatre, une fois reversé ce qu'il doit.",
-   "ambiance": "revelation"
+   "ambiance": "revelation",
+   "media_ref": "pi:3527225",
+   "etiquette_schema": "Sur les 50 centimes",
+   "schema": {
+    "type": "chiffre",
+    "valeur": 5,
+    "legende": "pour le buraliste",
+    "suffixe": " c",
+    "comparaison": "4 c une fois reversé ce qu'il doit",
+    "revele_a": 1.27,
+    "source": "douane.gouv.fr, 05/01/2026"
+   },
+   "cote": "droite",
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p102",
+   "format": "ecran_partage",
    "texte": "Et le fabricant ? Neuf centimes. Presque deux fois plus que le buraliste.",
-   "ambiance": "revelation"
+   "ambiance": "revelation",
+   "media_ref": "pv:267359",
+   "etiquette_schema": "Sur les 50 centimes",
+   "schema": {
+    "type": "chiffre",
+    "valeur": 9,
+    "legende": "pour le fabricant",
+    "suffixe": " c",
+    "comparaison": "presque 2 × le buraliste",
+    "revele_a": 1.36,
+    "source": "Douanes, barème 2026"
+   },
+   "cote": "gauche",
+   "avant_voix": 0.06,
+   "respiration": 0.8
   },
   {
    "id": "p103",
+   "format": "rush",
    "texte": "Et Béatrice ? Sur ces cinquante centimes, elle en garde quatre, avant ses frais.",
-   "ambiance": "espoir"
+   "ambiance": "espoir",
+   "media_ref": "pv:93550",
+   "surtitre": "Béatrice : 4 c sur 50 (avant ses frais)",
+   "couches": [
+    {
+     "type": "source",
+     "texte": "La Gazette France, 07/09/2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p104",
+   "format": "rush",
    "texte": "Un paquet par jour, c'est désormais cinq mille cent dix euros par an.",
-   "ambiance": "espoir"
+   "ambiance": "espoir",
+   "media_ref": "pi:2180338",
+   "punch": {
+    "a": 1.89,
+    "texte": "5 110 € / AN"
+   },
+   "couches": [
+    {
+     "type": "source",
+     "texte": "jechange, 05/12/2026",
+     "a": 0.2
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p105",
+   "format": "rush",
    "texte": "Si tu veux arrêter, Tabac info service répond au trente-neuf quatre-vingt-neuf.",
-   "ambiance": "espoir"
+   "ambiance": "espoir",
+   "media_ref": "pi:564155",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "TABAC INFO SERVICE : 39 89",
+     "position": "haut",
+     "a": 0.4,
+     "fond": true,
+     "taille": 120,
+     "heros": "39 89"
+    }
+   ],
+   "avant_voix": 0.06,
+   "respiration": 0.34
   },
   {
    "id": "p106",
+   "format": "rush",
    "texte": "Abonne-toi. Mardi prochain : le vrai prix d'un livre.",
-   "ambiance": "espoir"
+   "ambiance": "espoir",
+   "media_ref": "pi:3088775",
+   "surtitre": "Abonne-toi",
+   "couches": [
+    {
+     "type": "mots",
+     "texte": "MARDI PROCHAIN : LE LIVRE",
+     "position": "centre",
+     "a": 0.6,
+     "fond": true,
+     "taille": 150,
+     "heros": "LE LIVRE"
+    }
+   ],
+   "respiration": 1.2,
+   "avant_voix": 0.06
   }
  ]
 }
