@@ -733,6 +733,21 @@ Relevé du 21/12 9 h 15 Paris (Statistiques run du 21/12 8 h 14 UTC, réussi ; P
 - Correction : aucune. Toutes les fiches de `publications/fait/` ont réussi, aucune en attente. Semaine du 21 au 27/12 : 0 Short programmé, pas de dépassement
   (péages q-dEa9luPU8 : privé, 26/01/2027). Aucun épisode bloqué. Doublons des stats = bug d'affichage (même identifiant).
 
+Relevé du 22/12 9 h 15 Paris (Statistiques run du 22/12 8 h 14 UTC, réussi ; Publier : dernier passage 22/12 1 h 34 UTC réussi) :
+**15 abonnés (+0 en 24 h, +0 sur 7 j)**, 17 537 vues (+3 en 24 h ; +908 sur 7 j ; vues Shorts 90 j 17 018).
+**Heures de vidéos longues (365 j) : 16,7 / 8 000 (0,2 %), +0,2 depuis hier** ; rythme ≈ 0,06 h/jour (15,9 le 09/12 → 16,7). À ce rythme, 8 000 h hors d'atteinte.
+- **Épisode beurre hARVbSLkS-E (8:09) : 19 vues à ~5 j 15 h (+8 depuis hier, meilleure journée de l'épisode)**, durée moyenne 4:54 (**60 % regardé**, meilleur % de la chaîne),
+  293 impressions sur 7 j, clic 1,02 %. Sources : suggestions 3, recherche 2, autre page 1 ; aucune vue attribuée aux Shorts.
+- Shorts de moins de 7 jours (vues ~24 h → ~72 h · Restés · abonnés +) : b1 « 5,5 litres » 470 · 44,0 % · 0 ; b2 « 13 centimes » 356 · 38,5 % · 0 ;
+  **b3 « ÷ 2 » e04NaMgm4wQ : 2 (~15 h) → 4 (~39 h)** · 50 % sur 4 vues · 0 → départ raté, il ne sera pas mesurable (< 100 vues).
+  « La chute » MD2fUta6CwM : privé, sortie demain 23/12 18 h. Restés de la chaîne : 26,4 % (13 Shorts de 50 vues et plus).
+- **T10** (miniature) : **à confirmer**, provisoirement sans gain : 1,02 % sur 293 impressions (témoin électricité ≈ 2 %). Relevé officiel à 7 j demain 23/12.
+- **T11** (titre) : pas démarré (épisode cigarettes en fabrication ce mardi : voix en cours à 9 h 15). Relevé le 29/12.
+- **Ouverture chiffre choc** : b3 n'apportera pas le 3e point (4 vues). Reste 41,4 % sur b1 + b2 : **à confirmer** avec la 1re bande-annonce cigarettes (25/12).
+- Correction : aucune. Toutes les fiches de `publications/fait/` ont réussi (« La chute » : privé programmé 23/12 18 h, commentaire « en attente », normal).
+  Semaine du 21 au 27/12 : 1 Short programmé (23/12), pas de dépassement. Épisode cigarettes : tâche du mardi en cours, pas de fiche bloquée → étape 4 bis sans objet.
+  Doublons des stats = bug d'affichage (même identifiant).
+
 ## Épisode du mardi 15/12 : « Pourquoi le beurre est si cher ? » (à mesurer par le suivi quotidien)
 **Statut au 17/12 : EN LIGNE depuis le mercredi 16/12 à 18 h (accord d'Omar du 16/12 matin)** : https://youtu.be/hARVbSLkS-E
 (miniature ok, playlist « Le vrai prix — la série » ok, commentaire posté après la mise en ligne). Ne rien redéposer.
