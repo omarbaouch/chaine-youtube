@@ -1,0 +1,66 @@
+{
+ "id": "s1-buraliste",
+ "titre": "Ton buraliste touche combien sur un paquet ? #shorts",
+ "accroche": "PAQUET DE CIGARETTES : 1,39 € POUR LE BURALISTE",
+ "plans": [
+  {
+   "texte": "Un euro trente-neuf. C'est ce que touche ton buraliste sur un paquet de cigarettes.",
+   "medias": [
+    "pi:66672"
+   ],
+   "chiffre": "1,39 €",
+   "chiffre_mot": "euro"
+  },
+  {
+   "texte": "Sur un paquet à treize euros cinquante.",
+   "medias": [
+    "pi:3796607"
+   ],
+   "chiffre": "13,50 €",
+   "chiffre_mot": "treize"
+  },
+  {
+   "texte": "Il reverse une licence et sa retraite : il lui reste un euro treize.",
+   "medias": [
+    "pi:400247"
+   ],
+   "chiffre": "1,13 €",
+   "chiffre_mot": "reste"
+  },
+  {
+   "texte": "Et il paie encore son loyer, ses vendeurs, ses factures.",
+   "medias": [
+    "pi:1654471"
+   ]
+  },
+  {
+   "texte": "En vingt-trois ans, un bureau de tabac sur trois a disparu.",
+   "medias": [
+    "wc:File:Carotte du tabac rue du Château-d'eau (Paris, 10e arrondissement) percée des balles de la Commune du 18 mars 1871 - btv1b531091592.jpg"
+   ],
+   "chiffre": "− 1 SUR 3",
+   "chiffre_mot": "bureau"
+  },
+  {
+   "texte": "Le premier janvier, le paquet prend cinquante centimes. Qui les touche ? Réponse dans l'épisode.",
+   "medias": [
+    "pi:400248"
+   ],
+   "chiffre": "+ 0,50 €",
+   "chiffre_mot": "cinquante"
+  }
+ ],
+ "sources": [
+  "Douanes, composition du prix de vente au détail (05/01/2026, barème 2026)",
+  "Cour des comptes / Douanes : nombre de buralistes 2002 et 2025"
+ ],
+ "commentaire": "Tu pensais que le buraliste gardait combien ? 👇",
+ "voix_moteur": "qwen",
+ "carte_accroche": false,
+ "tags": [
+  "prix cigarettes 2027",
+  "buraliste",
+  "paquet de cigarettes",
+  "le vrai prix"
+ ]
+}

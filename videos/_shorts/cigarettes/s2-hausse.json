@@ -1,0 +1,59 @@
+{
+ "id": "s2-hausse",
+ "titre": "Cigarettes 2027 : 286 paquets augmentent #shorts",
+ "accroche": "CIGARETTES AU 1ER JANVIER : 286 PAQUETS AUGMENTENT",
+ "plans": [
+  {
+   "texte": "Deux cent quatre-vingt-six paquets de cigarettes augmentent au premier janvier.",
+   "medias": [
+    "wc:File:Cigarettes plain packaging in Australia, 2024 mi.jpg"
+   ],
+   "chiffre": "286",
+   "chiffre_mot": "Deux"
+  },
+  {
+   "texte": "Sur quatre cent quarante et un, selon la presse. Aucun ne baisse.",
+   "medias": [
+    "pi:2592043"
+   ],
+   "chiffre": "286 / 441",
+   "chiffre_mot": "quatre cent"
+  },
+  {
+   "texte": "En moyenne, vingt-huit centimes de plus par paquet.",
+   "medias": [
+    "wc:File:Various euro coins.jpg"
+   ],
+   "chiffre": "+ 0,28 €",
+   "chiffre_mot": "vingt-huit"
+  },
+  {
+   "texte": "Un paquet par jour, de treize cinquante à quatorze euros : cent quatre-vingt-deux euros de plus par an.",
+   "medias": [
+    "pi:3045825"
+   ],
+   "chiffre": "+ 182 €/AN",
+   "chiffre_mot": "cent"
+  },
+  {
+   "texte": "Ces cinquante centimes, qui les garde ? Réponse dans l'épisode. Deux cent quatre-vingt-six paquets, une seule réponse.",
+   "medias": [
+    "pi:400248"
+   ],
+   "chiffre": "?",
+   "chiffre_mot": "qui"
+  }
+ ],
+ "sources": [
+  "Arrêté du 25/11/2026 (JO du 04/12/2026) ; jechange.fr, décembre 2026"
+ ],
+ "commentaire": "Ton paquet fait partie des 286 ? 👇",
+ "voix_moteur": "qwen",
+ "carte_accroche": false,
+ "tags": [
+  "prix cigarettes 2027",
+  "hausse cigarettes 1er janvier 2027",
+  "paquet de cigarettes",
+  "le vrai prix"
+ ]
+}
