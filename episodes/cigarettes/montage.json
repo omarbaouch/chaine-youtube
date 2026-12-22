@@ -180,7 +180,7 @@
      "legende": "Le tabac"
     },
     {
-     "media_ref": "pi:5044036",
+     "media_ref": "wc:File:Industries of War - Tobacco & Ciagrettes - Manufacturing cigarette paper books - NARA - 45489983.jpg",
      "legende": "L'usine"
     },
     {
@@ -1556,22 +1556,20 @@
   },
   {
    "id": "p083",
-   "format": "rush",
+   "format": "schema",
    "texte": "Première raison : on vend moins. Huit pour cent de tabac en moins, en un an.",
    "ambiance": "tension",
    "media_ref": "wc:File:Tobacco distributor after plain tobacco packaging.jpg",
-   "punch": {
-    "a": 2.47,
-    "texte": "− 8 %"
+   "etiquette_schema": "Tabac vendu, 2025 contre 2024",
+   "schema": {
+    "type": "chiffre",
+    "valeur": 8,
+    "legende": "de tabac vendu en moins, en un an",
+    "prefixe": "− ",
+    "suffixe": " %",
+    "revele_a": 2.47,
+    "source": "C. Hill, 2026 (d'après les Douanes)"
    },
-   "surtitre": "Tabac vendu, 2025 contre 2024",
-   "couches": [
-    {
-     "type": "source",
-     "texte": "C. Hill, 2026 (d'après les Douanes)",
-     "a": 0.2
-    }
-   ],
    "avant_voix": 0.06,
    "respiration": 0.34
   },
@@ -1672,18 +1670,18 @@
   },
   {
    "id": "p089",
-   "format": "rush",
+   "format": "schema",
    "texte": "Au premier janvier, selon la presse, deux cent quatre-vingt-six références augmentent.",
    "ambiance": "suspense",
    "media_ref": "wc:File:Cigarettes plain packaging in Australia, 2024 mi.jpg",
-   "surtitre": "1er janvier 2027, selon la presse",
-   "couches": [
-    {
-     "type": "source",
-     "texte": "jechange, 05/12/2026",
-     "a": 0.2
-    }
-   ],
+   "etiquette_schema": "1er janvier 2027, selon la presse",
+   "schema": {
+    "type": "chiffre",
+    "valeur": 286,
+    "legende": "références de cigarettes en hausse",
+    "revele_a": 1.91,
+    "source": "jechange, 05/12/2026"
+   },
    "avant_voix": 0.06,
    "respiration": 0.34
   },
@@ -1945,7 +1943,7 @@
    "format": "ecran_partage",
    "texte": "Et le fabricant ? Neuf centimes. Presque deux fois plus que le buraliste.",
    "ambiance": "revelation",
-   "media_ref": "pv:267359",
+   "media_ref": "pi:8818051",
    "etiquette_schema": "Sur les 50 centimes",
    "schema": {
     "type": "chiffre",

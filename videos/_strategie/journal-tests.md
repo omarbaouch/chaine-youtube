@@ -768,3 +768,16 @@ Relevé du 22/12 9 h 15 Paris (Statistiques run du 22/12 8 h 14 UTC, réussi ; P
 - **Accord d'Omar le 21/12 : programmé le mercredi 23/12 à 18 h** (à la place d'une bande-annonce cigarettes). Son retour : il aime, mais il manque une
   introduction, on ne sait pas de quoi on parle (règle n°24). Une autre vidéo suivra. Mesure : Restés à 48 h (≥ 100 vues) et abonnés, contre b1/b2 (41,4 %).
 - Limites : hors thème de la chaîne (« Le Vrai Prix ») ; compte dans les 3 Shorts de la semaine. Calcul ≈ 2 h, le sac de près est le plus lent.
+
+## Épisode du mardi 22/12 : « Prix des cigarettes 2027 : qui touche quoi ? » (à mesurer par le suivi quotidien)
+**Statut au 22/12 : EN PAUSE (Omar, en direct le 22/12, veut revoir toute la stratégie). Rien n'est publié ni déposé, ne pas publier sans son accord.**
+Script, voix et montage faits ; corrections de la relecture appliquées au montage mais pas encore rendues ; miniature, chapitres et fiches pas faits.
+La tâche du mardi n'avait pas accès en écriture à bmo-studio-link ni à le-vrai-prix-medias. Ce qui suit était le plan prévu.
+- Sujet : le paquet de cigarettes, « qui touche quoi » sur le paquet à 13,50 € (barème 2026 des Douanes). Accroche « 0,97 € » dite et affichée à 0 s,
+  fil rouge « qui touche les 50 centimes du 1er janvier ? », réponse à ~92 % (État 36 c, buraliste 5 c, fabricant 9 c, règles 2026). Héroïne : Béatrice Fréchou, buraliste (Ariège).
+- Vidéo : ~7 min 50, voix n°2 (Qwen, vitesse 0,93), 106 plans, aucune marque à l'image (loi Évin, planches vérifiées une à une).
+- **T11 (titre « requête d'actualité datée »)** : « Prix des cigarettes 2027 : qui touche quoi ? ». Miniature : recette T10 inchangée (paquet + « 0,97 € »,
+  `miniature_secours.jpg` en attendant celle d'Omar). Mesure : clic à 7 j (≥ 100 impressions) et vues venues de la recherche, relevé le 29/12.
+- Bandes-annonces (règles 23-24, chiffre choc à 0 s) : vendredi 25/12 18 h `s1-buraliste` (« 1,39 € », 23 s) ; dimanche 27/12 18 h `s2-hausse` (« 286 », 22 s).
+  Mercredi 23/12 18 h : « La chute » (T12). 3 Shorts cette semaine : maximum atteint. Mesure : Restés contre b1/b2 (41,4 %).
+- Geste d'Omar : « Vidéo associée » vers l'épisode sur MJeQRiAzbcc, s1 et s2.
