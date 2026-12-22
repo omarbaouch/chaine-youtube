@@ -1,0 +1,69 @@
+{
+ "titre": "cig-rep-6",
+ "scenes": [
+  {
+   "id": "telephone",
+   "texte": "telephone",
+   "recherche": [
+    "phone call hand smartphone",
+    "calling phone"
+   ]
+  },
+  {
+   "id": "balance",
+   "texte": "balance",
+   "recherche": [
+    "balance scale",
+    "scales weighing coins"
+   ]
+  },
+  {
+   "id": "frontiere",
+   "texte": "frontiere",
+   "recherche": [
+    "border crossing europe",
+    "border checkpoint"
+   ]
+  },
+  {
+   "id": "lycee",
+   "texte": "lycee",
+   "recherche": [
+    "teenagers street",
+    "young people walking city"
+   ]
+  },
+  {
+   "id": "chiffres",
+   "texte": "chiffres",
+   "recherche": [
+    "stock market numbers screen",
+    "financial data screen"
+   ]
+  },
+  {
+   "id": "bureau",
+   "texte": "bureau",
+   "recherche": [
+    "documents desk",
+    "stack of papers desk"
+   ]
+  },
+  {
+   "id": "cigarette_main",
+   "texte": "cigarette_main",
+   "recherche": [
+    "hand holding cigarette",
+    "cigarette between fingers"
+   ]
+  },
+  {
+   "id": "briquet",
+   "texte": "briquet",
+   "recherche": [
+    "lighter flame",
+    "lighting a cigarette"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "titre": "cig-rep-4",
+ "scenes": [
+  {
+   "id": "euros2",
+   "texte": "euros2",
+   "recherche": [
+    "euro banknotes",
+    "paying cash euro"
+   ]
+  },
+  {
+   "id": "centimes",
+   "texte": "centimes",
+   "recherche": [
+    "euro cent coins",
+    "one euro coin"
+   ]
+  },
+  {
+   "id": "bercy",
+   "texte": "bercy",
+   "recherche": [
+    "Ministère de l'Économie et des Finances Bercy",
+    "Bercy Paris"
+   ]
+  },
+  {
+   "id": "assemblee",
+   "texte": "assemblee",
+   "recherche": [
+    "Assemblée nationale hémicycle",
+    "Palais Bourbon"
+   ]
+  },
+  {
+   "id": "hopital",
+   "texte": "hopital",
+   "recherche": [
+    "hospital corridor",
+    "hospital France"
+   ]
+  },
+  {
+   "id": "poumons",
+   "texte": "poumons",
+   "recherche": [
+    "lungs x-ray",
+    "doctor looking x-ray"
+   ]
+  },
+  {
+   "id": "medecin",
+   "texte": "medecin",
+   "recherche": [
+    "doctor stethoscope",
+    "doctor patient consultation"
+   ]
+  },
+  {
+   "id": "secu",
+   "texte": "secu",
+   "recherche": [
+    "carte vitale",
+    "health insurance card"
+   ]
+  }
+ ]
+}

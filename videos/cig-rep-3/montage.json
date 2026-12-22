@@ -1,0 +1,69 @@
+{
+ "titre": "cig-rep-3",
+ "scenes": [
+  {
+   "id": "usine1",
+   "texte": "usine1",
+   "recherche": [
+    "cigarette factory",
+    "cigarette manufacturing"
+   ]
+  },
+  {
+   "id": "usine2",
+   "texte": "usine2",
+   "recherche": [
+    "factory production line machine",
+    "packaging machine factory"
+   ]
+  },
+  {
+   "id": "rouler",
+   "texte": "rouler",
+   "recherche": [
+    "rolling tobacco",
+    "tobacco shredded"
+   ]
+  },
+  {
+   "id": "entrepot",
+   "texte": "entrepot",
+   "recherche": [
+    "logistics warehouse forklift",
+    "warehouse pallets boxes"
+   ]
+  },
+  {
+   "id": "camion",
+   "texte": "camion",
+   "recherche": [
+    "delivery truck highway",
+    "truck road europe"
+   ]
+  },
+  {
+   "id": "douane1",
+   "texte": "douane1",
+   "recherche": [
+    "douane française",
+    "customs officers France"
+   ]
+  },
+  {
+   "id": "douane2",
+   "texte": "douane2",
+   "recherche": [
+    "customs seizure",
+    "cigarette smuggling"
+   ]
+  },
+  {
+   "id": "euros1",
+   "texte": "euros1",
+   "recherche": [
+    "euro coins close up",
+    "counting euro coins"
+   ]
+  }
+ ]
+}

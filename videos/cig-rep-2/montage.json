@@ -1,0 +1,69 @@
+{
+ "titre": "cig-rep-2",
+ "scenes": [
+  {
+   "id": "tabac1",
+   "texte": "tabac1",
+   "recherche": [
+    "bureau de tabac",
+    "tabac France"
+   ]
+  },
+  {
+   "id": "tabac2",
+   "texte": "tabac2",
+   "recherche": [
+    "tobacconist shop",
+    "tobacco shop"
+   ]
+  },
+  {
+   "id": "comptoir",
+   "texte": "comptoir",
+   "recherche": [
+    "shop counter cash register",
+    "shopkeeper counter"
+   ]
+  },
+  {
+   "id": "tabacfr",
+   "texte": "tabacfr",
+   "recherche": [
+    "tabac presse façade",
+    "carotte tabac enseigne"
+   ]
+  },
+  {
+   "id": "feuille1",
+   "texte": "feuille1",
+   "recherche": [
+    "tobacco leaves",
+    "tobacco leaf close up"
+   ]
+  },
+  {
+   "id": "feuille2",
+   "texte": "feuille2",
+   "recherche": [
+    "tobacco drying barn",
+    "drying tobacco leaves"
+   ]
+  },
+  {
+   "id": "champ",
+   "texte": "champ",
+   "recherche": [
+    "tobacco plantation",
+    "tobacco field"
+   ]
+  },
+  {
+   "id": "planteur",
+   "texte": "planteur",
+   "recherche": [
+    "tobacco farmer harvest",
+    "tobacco harvest"
+   ]
+  }
+ ]
+}

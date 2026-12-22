@@ -1,0 +1,69 @@
+{
+ "titre": "cig-rep-1",
+ "scenes": [
+  {
+   "id": "paquet1",
+   "texte": "paquet1",
+   "recherche": [
+    "cigarette pack",
+    "pack of cigarettes table"
+   ]
+  },
+  {
+   "id": "paquet2",
+   "texte": "paquet2",
+   "recherche": [
+    "cigarettes box close up",
+    "open cigarette pack"
+   ]
+  },
+  {
+   "id": "neutre",
+   "texte": "neutre",
+   "recherche": [
+    "plain packaging cigarettes",
+    "paquet neutre cigarettes"
+   ]
+  },
+  {
+   "id": "cig1",
+   "texte": "cig1",
+   "recherche": [
+    "cigarettes close up macro",
+    "row of cigarettes"
+   ]
+  },
+  {
+   "id": "cig2",
+   "texte": "cig2",
+   "recherche": [
+    "single cigarette white background",
+    "cigarette filter"
+   ]
+  },
+  {
+   "id": "cendrier",
+   "texte": "cendrier",
+   "recherche": [
+    "ashtray cigarette butts",
+    "cigarette butts"
+   ]
+  },
+  {
+   "id": "casse",
+   "texte": "casse",
+   "recherche": [
+    "broken cigarette",
+    "quit smoking"
+   ]
+  },
+  {
+   "id": "fumee",
+   "texte": "fumee",
+   "recherche": [
+    "smoke black background",
+    "cigarette smoke close up"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "titre": "cig-rep-5",
+ "scenes": [
+  {
+   "id": "calendrier",
+   "texte": "calendrier",
+   "recherche": [
+    "calendar january",
+    "calendar pages"
+   ]
+  },
+  {
+   "id": "nouvelan",
+   "texte": "nouvelan",
+   "recherche": [
+    "new year fireworks",
+    "new year 2027"
+   ]
+  },
+  {
+   "id": "journal",
+   "texte": "journal",
+   "recherche": [
+    "journal officiel",
+    "reading newspaper"
+   ]
+  },
+  {
+   "id": "ticket",
+   "texte": "ticket",
+   "recherche": [
+    "receipt hand",
+    "calculator bills"
+   ]
+  },
+  {
+   "id": "tirelire",
+   "texte": "tirelire",
+   "recherche": [
+    "piggy bank coins",
+    "saving money jar"
+   ]
+  },
+  {
+   "id": "portem",
+   "texte": "portem",
+   "recherche": [
+    "empty wallet",
+    "wallet coins hand"
+   ]
+  },
+  {
+   "id": "hausse",
+   "texte": "hausse",
+   "recherche": [
+    "price increase",
+    "rising arrow chart"
+   ]
+  },
+  {
+   "id": "rue",
+   "texte": "rue",
+   "recherche": [
+    "paris street people walking",
+    "french street cafe terrace"
+   ]
+  }
+ ]
+}
