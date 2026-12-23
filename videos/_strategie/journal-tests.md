@@ -756,7 +756,7 @@ Relevé du 23/12 9 h 15 Paris (Statistiques run du 23/12 8 h 15 UTC, réussi ; P
 - Shorts de moins de 7 jours (vues · Restés · abonnés +) : b1 « 5,5 litres » 473 · 44,1 % · 0 ; b2 « 13 centimes » 356 · 38,5 % · 0 ; b3 « ÷ 2 » 4 (~63 h) · 50 % · 0.
   « La chute » MD2fUta6CwM : privé, sortie ce soir 18 h (T12). Restés de la chaîne : 26,4 %.
 - **T10 (miniature objet + un chiffre) : CLOS, hypothèse rejetée.** Clic à 7 j = 2,45 % sur 368 impressions, à peine au-dessus du témoin électricité (≈ 2 %)
-  et sous le seuil de 3 % fixé le 21/12. Remonté tard (1,02 % hier, 25 impressions de plus en 24 h). Décision : recette gardée faute de mieux,
+  et sous le seuil de 3 % fixé le 21/12. Remonté tard (1,02 % hier, 75 impressions de plus en 24 h). Décision : recette gardée faute de mieux,
   mais ce n'est pas le levier ; on passe au titre (T11, en attente de l'épisode cigarettes, EN PAUSE par Omar).
 - **T11** (titre) : pas démarré, épisode cigarettes en pause (Omar, 22/12). **T12** (« La chute ») : sortie ce soir, Restés à 48 h le 25/12.
 - **Ouverture chiffre choc** : toujours 41,4 % sur b1 + b2, **à confirmer** (3e point : « La chute » ou la prochaine bande-annonce).
