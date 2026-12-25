@@ -21,7 +21,7 @@ def texte(sur, xy, s, f, fill=(255, 255, 255), a=1.):
     sur.alpha_composite(L)
 f_cpt, f_pt, f_su, f_mi = pol(104), pol(27, 600), pol(47, 800), pol(38, 700)
 yy, xx = np.mgrid[0:H//4, 0:W//4].astype(np.float32); R2 = ((xx-W/8)/(W/8))**2 + ((yy-H/8)/(H/8))**2; vig = cv2.resize(1-.26*np.clip(R2-.35, 0, 1.4), (W, H))[..., None]; rg = np.random.default_rng(1)
-OMB = (.55*np.exp(-((np.arange(H)-290)/150)**2)).astype(np.float32)[:, None, None]                        # ombre derrière le compteur, seulement si l'image est claire
+OMB = (.48*np.exp(-(np.maximum(np.arange(H)-290, 0)/190)**2)).astype(np.float32)[:, None, None]                        # ombre derrière le compteur, seulement si l'image est claire
 def lire(f): return cv2.resize(cv2.imread(f'{IM}/{f:05d}.jpg'), (W, H), interpolation=cv2.INTER_CUBIC).astype(np.float32)/255
 def finir(f):
     t = f/FPS; I = lire(f); q = cv2.resize(I, (W//4, H//4), interpolation=cv2.INTER_AREA); b = cv2.GaussianBlur(np.clip(q-.60, 0, 1), (0, 0), 10); I = I + cv2.resize(b, (W, H))*.38

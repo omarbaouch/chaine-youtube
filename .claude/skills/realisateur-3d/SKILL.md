@@ -70,3 +70,15 @@ Grille de critique (tout doit être vrai) :
   le monde, la couleur, le mouvement de caméra et la construction du récit.
 - Cocher « contenu modifié ou synthétique » quand une scène peut passer pour une vraie image.
 - Pas de choc gratuit : la peur vient de la vérité, jamais du gore.
+
+## 8. Leçons de « Kola » (film n°1, 25/12/2026)
+- Partir de `_atelier/outils.py` (courbes, matières, formes, lumières, caméra continue même à la verticale) et de `kola/scene.py`.
+- **Sortie par changement d'échelle** : la caméra finit dans le noir, puis recule de façon exponentielle hors d'un détail minuscule (0,3 mm → 60 cm)
+  jusqu'au cadre de la 1re image. C'est la boucle parfaite, à réinventer à chaque film, pas à recopier.
+- Faire vérifier le script AVANT la voix : l'agent fact-checker a trouvé une phrase fausse (la peau de la pomme) et trois à nuancer.
+- Taches blanches sur la roche = reflet du vernis (`Coat`) non relié au relief : brancher le relief sur `Coat Normal` ou mettre `coat=0`.
+- Deux maillages qui se suivent dans le même plan doivent partager la même fonction de relief à la jonction, sinon une couture apparaît :
+  regarder 8 images serrées autour de CHAQUE jonction avant le rendu complet.
+- Rendu à 75 % avec 22 échantillons, agrandi au montage. 987 images : 2 h 10 réelles sur 20 machines. Correction d'une seule plage :
+  entrée `plage` du workflow (`--de 505 --a 670`), 25 min.
+- `temps.py` calcule `temps.json` depuis la voix. Un score de fidélité bas sur la 1re phrase = la réécrire, pas seulement la relancer.
