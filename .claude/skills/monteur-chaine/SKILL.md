@@ -5,6 +5,9 @@ description: Règles de montage de la chaîne YouTube d'Omar (vidéos "comment c
 
 # Monteur de la chaîne — règles validées par Omar
 
+> **Depuis le 25/12/2026, toutes les vidéos sont en 3D Blender (décision d'Omar) : charger d'abord `realisateur-3d`.** Ici, seules les règles
+> n°1, 14 et 21 à 24 restent actives ; le reste (rushes Pixabay, Remotion, formats de plan) décrit l'ancien style.
+
 Ces règles viennent des retours d'Omar sur les premiers tests. Elles passent AVANT le goût personnel.
 Pour la technique d'animation, charger aussi `remotion-motion-graphics` (courbes, ressorts, couches, vérification).
 

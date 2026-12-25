@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       slug: {description: "Dossier dans videos/_3d", required: true}
-      etape: {description: "voix | rendu", required: true}
+      etape: {description: "voix | planche | rendu", required: true}
       images: {description: "Nombre total d'images", required: false, default: "900"}
 
 permissions:
@@ -32,6 +32,28 @@ jobs:
         run: |
           gh release view "3d-${{ inputs.slug }}" >/dev/null 2>&1 || gh release create "3d-${{ inputs.slug }}" --title "Short 3D ${{ inputs.slug }}" --notes "Fichiers de travail" --prerelease
           gh release upload "3d-${{ inputs.slug }}" videos/_3d/${{ inputs.slug }}/voix/* --clobber
+  # 12 images réparties sur le film, en petit : à REGARDER avant tout rendu complet (skill realisateur-3d, §4)
+  planche:
+    if: inputs.etape == 'planche'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - name: Images
+        env: {SLUG: "${{ inputs.slug }}", IMAGES: "${{ inputs.images }}"}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libxkbcommon0 libsm6 > /dev/null
+          pip install -q bpy==5.3.1 numpy
+          LISTE=$(python -c "import os; n=int(os.environ['IMAGES']); print(','.join(str(int((i+.5)*n/12)) for i in range(12)))")
+          python "videos/_3d/$SLUG/scene.py" --only "$LISTE" --images "$IMAGES" --scale 33 --spp 12 --out out
+          ffmpeg -v error -y -pattern_type glob -i 'out/*.jpg' -vf tile=6x2 -frames:v 1 planche.jpg
+      - name: Publier
+        env: {GH_TOKEN: "${{ github.token }}", SLUG: "${{ inputs.slug }}"}
+        run: |
+          gh release view "3d-$SLUG" >/dev/null 2>&1 || gh release create "3d-$SLUG" --title "Short 3D $SLUG" --notes "Fichiers de travail" --prerelease
+          gh release upload "3d-$SLUG" planche.jpg --clobber
   rendu:
     if: inputs.etape == 'rendu'
     strategy:

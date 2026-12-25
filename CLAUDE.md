@@ -40,6 +40,17 @@ en mode autonome : on décide, on journalise la décision, on continue. Exceptio
   Voix = **n°2, Qwen3-TTS clonée** (choix d'Omar du 06/12/2026, skill `voix-off-emotion`, remplace Edge Vivienne) ; tout gratuit
   (budget 0 $) ; ce qu'on voit = ce qu'on dit.
 
+## DIRECTION ARTISTIQUE AU 25/12/2026 (décision d'Omar en direct) — PRIORITAIRE sur tout le reste du dépôt
+« On va changer notre direction artistique, on va faire que ce genre de vidéo » (« La chute »). **Toutes les nouvelles vidéos sont des
+plans-séquences en 3D Blender.** Charger le skill **`realisateur-3d`** en premier ; idées et ordre dans `videos/_strategie/brainstorm-3d.md`.
+- Modèle pour écrire et réaliser : **Claude Opus 5.6** (demande d'Omar).
+- Plus de vidéo en rushes Pixabay + schémas, ni d'épisode « Le vrai prix de… » dans l'ancien style, sauf demande d'Omar.
+- En attente de sa réponse : la chaîne (Le Vrai Prix ou la nouvelle) et le premier film. Ne rien publier de nouveau avant.
+- **Skills utiles** : `realisateur-3d`, `voix-off-emotion`, `monteur-chaine` (n°1, 14, 21 à 24), `hook-writing`, `narrative-structure`,
+  `emotional-narrative`, `investigative-research`, `thumbnail-psychology`, `youtube-croissance`.
+  **En sommeil** (ancien style, ne pas charger) : `b-roll-finder`, `cut-video`, `video-shotcraft`, tous les `remotion-*`, `youtube-production`,
+  `last30days` (sauf recherche de sujet).
+
 ## Objectif d'Omar (22/12/2026, en direct) — paliers de vues par vidéo
 **1) 1 000 · 2) 5 000 · 3) 10 000 · 4) 100 000 · 5) 1 million.** Il veut vraiment aller jusqu'au bout. Point de départ : meilleur Short 1 137 vues,
 meilleure vidéo longue 355. Il juge les résultats actuels « nuls » et veut revoir toute la stratégie ; épisode cigarettes EN PAUSE, ne pas le publier sans son accord.
