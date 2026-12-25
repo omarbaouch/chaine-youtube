@@ -46,7 +46,7 @@ plans-séquences en 3D Blender.** Charger le skill **`realisateur-3d`** en premi
 - Modèle pour écrire et réaliser : **Claude Opus 5.6** (demande d'Omar).
 - Plus de vidéo en rushes Pixabay + schémas, ni d'épisode « Le vrai prix de… » dans l'ancien style, sauf demande d'Omar.
 - **Accord d'Omar du 25/12** : on publie sur Le Vrai Prix ; premier film = `videos/_3d/kola/` (le trou le plus profond du monde), TERMINÉ et envoyé à Omar le 25/12, en attente de son avis.
-  MP4 : Release `3d-kola`, `kola.mp4`. Fiche prête : `videos/_3d/kola/publication.json` (date à fixer).
+  MP4 : `le-vrai-prix-medias/shorts/kola/kola.mp4` (rien sur YouTube). Fiche prête : `videos/_3d/kola/publication.json` (date à fixer).
   Omar doit le VOIR avant toute mise en ligne : tant que ce fichier ne dit pas « Premier film 3D validé par Omar », ne rien publier.
 - **Skills utiles** : `realisateur-3d`, `voix-off-emotion`, `monteur-chaine` (n°1, 14, 21 à 24), `hook-writing`, `narrative-structure`,
   `emotional-narrative`, `investigative-research`, `thumbnail-psychology`, `youtube-croissance`.

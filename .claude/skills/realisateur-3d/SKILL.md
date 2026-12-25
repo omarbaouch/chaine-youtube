@@ -80,5 +80,5 @@ Grille de critique (tout doit être vrai) :
 - Deux maillages qui se suivent dans le même plan doivent partager la même fonction de relief à la jonction, sinon une couture apparaît :
   regarder 8 images serrées autour de CHAQUE jonction avant le rendu complet.
 - Rendu à 75 % avec 22 échantillons, agrandi au montage. 987 images : 2 h 10 réelles sur 20 machines. Correction d'une seule plage :
-  entrée `plage` du workflow (`--de 505 --a 670`), 25 min.
+  entrée `plage` du workflow (`--de 505 --a 670`), 25 min. ATTENTION : elle remplace les images-*.tar de la Release, télécharger d'abord les premières.
 - `temps.py` calcule `temps.json` depuis la voix. Un score de fidélité bas sur la 1re phrase = la réécrire, pas seulement la relancer.
