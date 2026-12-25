@@ -21,11 +21,12 @@ def texte(sur, xy, s, f, fill=(255, 255, 255), a=1.):
     sur.alpha_composite(L)
 f_cpt, f_pt, f_su, f_mi = pol(104), pol(27, 600), pol(47, 800), pol(38, 700)
 yy, xx = np.mgrid[0:H//4, 0:W//4].astype(np.float32); R2 = ((xx-W/8)/(W/8))**2 + ((yy-H/8)/(H/8))**2; vig = cv2.resize(1-.26*np.clip(R2-.35, 0, 1.4), (W, H))[..., None]; rg = np.random.default_rng(1)
+OMB = (.55*np.exp(-((np.arange(H)-290)/150)**2)).astype(np.float32)[:, None, None]                        # ombre derrière le compteur, seulement si l'image est claire
 def lire(f): return cv2.resize(cv2.imread(f'{IM}/{f:05d}.jpg'), (W, H), interpolation=cv2.INTER_CUBIC).astype(np.float32)/255
 def finir(f):
     t = f/FPS; I = lire(f); q = cv2.resize(I, (W//4, H//4), interpolation=cv2.INTER_AREA); b = cv2.GaussianBlur(np.clip(q-.60, 0, 1), (0, 0), 10); I = I + cv2.resize(b, (W, H))*.38
     I = I*(vig if P[3] < t < P[8] else .5+.5*vig); I = I + rg.standard_normal((H//2, W//2)).astype(np.float32).repeat(2, 0).repeat(2, 1)[..., None]*.010
-    x = liss(FIN-.22, FIN-.02, t); I = I*(1-x) + BOUCLE*x if x > 0 else I
+    I = I*(1 - OMB*min(1, max(0, float(I[180:360, 200:880].mean())-.42)*2.2)); x = liss(FIN-.22, FIN-.02, t); I = I*(1-x) + BOUCLE*x if x > 0 else I
     A = Image.fromarray((np.clip(I, 0, 1)[..., ::-1]*255).astype(np.uint8)).convert('RGBA'); fin = 1-liss(FIN-.45, FIN-.15, t)
     # accroche : la profondeur et le sujet, dès la 1re image (et au raccord de boucle)
     hk = 1-liss(P[2]+.3, P[2]+.65, t) if t < P[3] else liss(FIN-.18, FIN-.02, t)

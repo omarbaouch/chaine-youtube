@@ -4,7 +4,7 @@ import sys, os, json, argparse
 ICI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, ICI + '/../_atelier')
 from outils import *
 A = argparse.ArgumentParser(); A.add_argument('--part', type=int, default=0); A.add_argument('--parts', type=int, default=1); A.add_argument('--images', type=int, default=0); A.add_argument('--out', default='out')
-A.add_argument('--only', default=''); A.add_argument('--scale', type=int, default=100); A.add_argument('--spp', type=int, default=20); A = A.parse_args()
+A.add_argument('--only', default=''); A.add_argument('--scale', type=int, default=100); A.add_argument('--spp', type=int, default=20); A.add_argument('--de', type=int, default=0); A.add_argument('--a', type=int, default=10**6); A = A.parse_args()
 FPS = 30; T_ = json.load(open(ICI + '/temps.json')); P = T_['p']; FIN = T_['fin']; random.seed(4); np.random.seed(4); S = neuf(); C = S.collection
 R0 = .115                                                             # rayon du trou (23 cm)
 ZFO, ZTU, ZMO = -5.0, -8.0, -12.0                                     # fossiles, tube cassé, roche qui flue
@@ -163,12 +163,14 @@ def tige():
 TIGE = u_(obj('tige', tige(), mac))
 # zone qui flue : maillage recalculé à chaque image
 NZ, NA_ = 420, 180; zg = np.linspace(ZMO+.04, ZMO-2.2, NZ)[:, None]; ag = np.linspace(0, math.tau, NA_, endpoint=False)[None]; mfl = roche('flue', flue=True); ph0 = np.array([[mn.noise(Vector((math.cos(a)*1.3, math.sin(a)*1.3, z*6))) for a in ag[0]] for z in zg[:, 0]]); ph1 = np.array([[mn.noise(Vector((math.cos(a)*3.2, math.sin(a)*3.2, z*17))) for a in ag[0]] for z in zg[:, 0]])
+def mur(z, q): c, s_ = math.cos(q), math.sin(q); return R0 + .002 + .020*(1-lisse(.012, .050, 9)) + .006*mn.noise(Vector((0, 0, z*5))) + .003*mn.noise(Vector((3, 0, z*23))) + .010*mn.noise(Vector((c*1.5, s_*1.5, z*7))) + .0045*mn.noise(Vector((c*5, s_*5, z*28))) + .0016*mn.noise(Vector((c*14, s_*14, z*90)))
+RAC = np.array([[mur(z, a) for a in ag[0]] if z > ZMO-.36 else [R0]*NA_ for z in zg[:, 0]])          # même relief que la paroi : raccord invisible
 FLUE = u_(obj('flue', maille('fl', np.zeros((NZ*NA_, 3)), grille(NZ, NA_, True)), mfl))
 zc = courbe([(0, .60), (PLONGE, .60), (PLONGE+.55, .20), (PLONGE+.95, -.25), (P[4]+.05, -3.5), (P[4]+.95, ZFO+.17), (P[4]+1.6, ZFO+.03), (P[5]-.45, ZFO-.012), (P[5]+.12, ZFO-.9), (P[5]+.75, ZTU+.42), (P[5]+2.0, ZTU+.20), (P[5]+3.0, ZTU-.25), (P[6]-.5, ZTU-2.6), (P[6]+.5, ZMO+.25), (P[6]+1.6, ZMO-.12), (P[7], ZMO-.62), (P[8], ZMO-.80), (FIN, ZMO-.80)])
 def anime_flue(t):
     a = lisse(P[6]+.2, P[7]+.5, t); c = lisse(P[6]+3.0, NOIR-.05, t)**1.25; z = zg; e = np.clip((ZMO+.04-z)/.35, 0, 1); e = e*e*(3-2*e); tt = t-P[6]
     r = R0 + .006*ph0 + e*(.020*ph0*(1+a) + .010*ph1 - a*.024*(.5+.5*np.sin(3*ag + z*9 + tt*.9 + 2*ph0)) - a*.012*(.5+.5*np.sin(z*46 + 4*ph0 + tt*1.6)))
-    zi = zc(t) - .30; g = np.exp(-((z-zi)/.24)**2); r = r*(1-c*g*(1.0+.0*ph1)) ; r = np.maximum(r, .0008); cx = c*g*.0
+    r = r + (1-e)*(RAC - R0 - .006*ph0); zi = zc(t) - .30; g = np.exp(-((z-zi)/.24)**2); r = r*(1-c*g*(1.0+.0*ph1)) ; r = np.maximum(r, .0008); cx = c*g*.0
     V = np.stack([r*np.cos(ag)+cx, r*np.sin(ag), np.broadcast_to(z, r.shape)], -1); FLUE.data.vertices.foreach_set('co', V.astype(np.float32).ravel()); FLUE.data.update()
 u_(obj('bouchon', tour([(.0001, ZMO-2.1), (.3, ZMO-2.1)], 24), mro)); mpo, *_ = mat('poud', (.9, .85, .8), .5, emi=(1, .8, .6), ef=.12); PP = []; RR = []
 while len(PP) < 9000:
@@ -196,7 +198,7 @@ def pose(f):
         a = .5*(1-lisse(PLONGE-.3, PLONGE+.2, t))*lisse(0, 1.2, t); p = Vector(cp(t)) + Vector((b(1, .5), b(2, .5), b(3, .5)))*.02*a; av, ha = direction(paz(t)+1.5*a*b(4, .5), ppi(t)+1.2*a*b(5, .5)); return p, av, ha, .75 if t < P[2] else .75 + 6*lisse(P[2], P[2]+1.5, t)*(1-lisse(PLONGE-.3, PLONGE+.3, t))
     az = paz(t); av, ha = direction(az, ppi(t)); h, _ = direction(az, 0); q = pr(t); p = h*q + Vector((.006*b(1, 1.1), .006*b(2, 1.1), zc(t))); dw = (R0-q) if ppi(t) < 40 else .34
     return p, av, ha, dw
-N_ = A.images or int(round(FIN*FPS)); ORD = [int(x) for x in A.only.split(',')] if A.only else [f for f in range(N_) if (f*A.parts)//N_ == A.part]
+N_ = A.images or int(round(FIN*FPS)); ORD = [int(x) for x in A.only.split(',')] if A.only else [f for i, f in enumerate(range(A.de, min(A.a, N_))) if i % A.parts == A.part] if A.de or A.a < N_ else [f for f in range(N_) if (f*A.parts)//N_ == A.part]
 bpy.context.preferences.edit.keyframe_new_interpolation_type = 'LINEAR'
 COUPE = int(math.ceil((NOIR+.1)*FPS))                                 # changement de décor, dans le noir complet
 for f in sorted({g+d for g in ORD for d in (-1, 0, 1)}):

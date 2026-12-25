@@ -9,6 +9,7 @@ on:
       etape: {description: "voix | planche | rendu", required: true}
       images: {description: "Nombre total d'images", required: false, default: "900"}
       echelle: {description: "Taille du rendu en % (75 = bien plus rapide, agrandi au montage)", required: false, default: "100"}
+      plage: {description: "Ne recalculer qu'une plage : --de 510 --a 665 (vide = tout)", required: false, default: ""}
       echantillons: {description: "Echantillons par pixel", required: false, default: "20"}
 
 permissions:
@@ -74,7 +75,7 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libxkbcommon0 libsm6 > /dev/null
           pip install -q bpy==5.3.1 numpy
           mkdir -p out
-          python "videos/_3d/${{ inputs.slug }}/scene.py" --part ${{ matrix.part }} --parts 20 --images ${{ inputs.images }} --scale ${{ inputs.echelle }} --spp ${{ inputs.echantillons }} --out out
+          python "videos/_3d/${{ inputs.slug }}/scene.py" --part ${{ matrix.part }} --parts 20 --images ${{ inputs.images }} --scale ${{ inputs.echelle }} --spp ${{ inputs.echantillons }} ${{ inputs.plage }} --out out
           tar cf "images-${{ matrix.part }}.tar" -C out .
       - name: Publier
         env: {GH_TOKEN: "${{ github.token }}"}
