@@ -4,11 +4,11 @@
  "voix_moteur": "qwen",
  "plans": [
   {
-   "texte": "Ce trou fait douze kilomètres de profondeur.",
-   "pause_apres": 0.2
+   "texte": "Douze kilomètres de profondeur.",
+   "pause_apres": 0.25
   },
   {
-   "texte": "Et il est large comme une assiette.",
+   "texte": "Et c'est large comme une assiette.",
    "pause_apres": 0.5
   },
   {
@@ -17,7 +17,7 @@
   },
   {
    "texte": "On descend.",
-   "pause_apres": 1.1
+   "pause_apres": 1.6
   },
   {
    "texte": "Plus de six mille mètres. Des fossiles de plancton, vieux de deux milliards d'années.",
@@ -41,7 +41,7 @@
   },
   {
    "texte": "ils auraient à peine entamé la peau.",
-   "pause_apres": 1.4
+   "pause_apres": 1.8
   }
  ],
  "sources": [
