@@ -1,0 +1,11 @@
+mode long
+0.75	Douze kilomètres de profondeur.	→ 12 km de profondeur.
+1.00	Et c'est large comme une assiette.	→ et c'est large comme une assiette.
+1.00	C'est le trou le plus profond du monde, en Russie.	→ C'est le trou le plus profond du monde en Russie.
+1.00	On descend.	→ On descend.
+0.93	Plus de six mille mètres. Des fossiles de plancton, vieux de deux milliards d'années.	→ plus de 6 000 mètres des fossiles de plankton vieux de 2 milliards d'années.
+0.93	Sept mille mètres. Le tube a cassé. Cinq kilomètres de métal sont coincés dessous.	→ 7 000 mètres. Le tube a cassé. 5 km de métal sont coincés dessous.
+0.96	Douze mille mètres. Environ deux cents degrés. La roche se déforme, comme du plastique.	→ 12 000 mètres, environ 200°, la roche se déforme comme du plastique.
+1.00	Après plus de vingt ans, ils abandonnent.	→ Après plus de 20 ans, ils abandonnent.
+1.00	Mais si la Terre était une pomme...	→ Mais si la Terre était une pomme...
+1.00	ils auraient à peine entamé la peau.	→ Ils auraient à peine entamé la peau.

@@ -1,0 +1,427 @@
+[
+{
+"texte": "Douze",
+"debut": 0.0,
+"fin": 0.26
+},
+{
+"texte": "kilomètres",
+"debut": 0.26,
+"fin": 0.58
+},
+{
+"texte": "de",
+"debut": 0.58,
+"fin": 0.9
+},
+{
+"texte": "profondeur.",
+"debut": 0.9,
+"fin": 1.5
+},
+{
+"texte": "Et",
+"debut": 1.772,
+"fin": 1.893
+},
+{
+"texte": "c'est",
+"debut": 1.903,
+"fin": 2.084
+},
+{
+"texte": "large",
+"debut": 2.1,
+"fin": 2.312
+},
+{
+"texte": "comme",
+"debut": 2.33,
+"fin": 2.541
+},
+{
+"texte": "une",
+"debut": 2.56,
+"fin": 2.711
+},
+{
+"texte": "assiette.",
+"debut": 2.724,
+"fin": 3.026
+},
+{
+"texte": "C'est",
+"debut": 3.587,
+"fin": 3.815
+},
+{
+"texte": "le",
+"debut": 3.835,
+"fin": 3.987
+},
+{
+"texte": "trou",
+"debut": 4.001,
+"fin": 4.229
+},
+{
+"texte": "le",
+"debut": 4.249,
+"fin": 4.401
+},
+{
+"texte": "plus",
+"debut": 4.415,
+"fin": 4.643
+},
+{
+"texte": "profond",
+"debut": 4.663,
+"fin": 5.005
+},
+{
+"texte": "du",
+"debut": 5.035,
+"fin": 5.187
+},
+{
+"texte": "monde,",
+"debut": 5.201,
+"fin": 5.467
+},
+{
+"texte": "en",
+"debut": 5.49,
+"fin": 5.643
+},
+{
+"texte": "Russie.",
+"debut": 5.656,
+"fin": 5.96
+},
+{
+"texte": "On",
+"debut": 6.376,
+"fin": 6.496
+},
+{
+"texte": "descend.",
+"debut": 6.496,
+"fin": 6.736
+},
+{
+"texte": "Plus",
+"debut": 8.508,
+"fin": 8.732
+},
+{
+"texte": "de",
+"debut": 8.751,
+"fin": 8.901
+},
+{
+"texte": "six",
+"debut": 8.914,
+"fin": 9.101
+},
+{
+"texte": "mille",
+"debut": 9.117,
+"fin": 9.379
+},
+{
+"texte": "mètres.",
+"debut": 9.401,
+"fin": 9.7
+},
+{
+"texte": "Des",
+"debut": 9.726,
+"fin": 9.913
+},
+{
+"texte": "fossiles",
+"debut": 9.929,
+"fin": 10.303
+},
+{
+"texte": "de",
+"debut": 10.336,
+"fin": 10.485
+},
+{
+"texte": "plancton,",
+"debut": 10.498,
+"fin": 10.872
+},
+{
+"texte": "vieux",
+"debut": 10.904,
+"fin": 11.166
+},
+{
+"texte": "de",
+"debut": 11.189,
+"fin": 11.338
+},
+{
+"texte": "deux",
+"debut": 11.351,
+"fin": 11.576
+},
+{
+"texte": "milliards",
+"debut": 11.595,
+"fin": 12.006
+},
+{
+"texte": "d'années.",
+"debut": 12.042,
+"fin": 12.378
+},
+{
+"texte": "Sept",
+"debut": 13.069,
+"fin": 13.309
+},
+{
+"texte": "mille",
+"debut": 13.309,
+"fin": 13.569
+},
+{
+"texte": "mètres.",
+"debut": 13.569,
+"fin": 13.989
+},
+{
+"texte": "Le",
+"debut": 14.249,
+"fin": 14.309
+},
+{
+"texte": "tube",
+"debut": 14.309,
+"fin": 14.569
+},
+{
+"texte": "a",
+"debut": 14.569,
+"fin": 14.689
+},
+{
+"texte": "cassé.",
+"debut": 14.689,
+"fin": 15.069
+},
+{
+"texte": "Cinq",
+"debut": 15.549,
+"fin": 15.749
+},
+{
+"texte": "kilomètres",
+"debut": 15.749,
+"fin": 16.049
+},
+{
+"texte": "de",
+"debut": 16.049,
+"fin": 16.329
+},
+{
+"texte": "métal",
+"debut": 16.329,
+"fin": 16.669
+},
+{
+"texte": "sont",
+"debut": 16.669,
+"fin": 16.789
+},
+{
+"texte": "coincés",
+"debut": 16.789,
+"fin": 17.149
+},
+{
+"texte": "dessous.",
+"debut": 17.149,
+"fin": 17.489
+},
+{
+"texte": "Douze",
+"debut": 18.114,
+"fin": 18.467
+},
+{
+"texte": "mille",
+"debut": 18.498,
+"fin": 18.852
+},
+{
+"texte": "mètres.",
+"debut": 18.883,
+"fin": 19.287
+},
+{
+"texte": "Environ",
+"debut": 19.322,
+"fin": 19.776
+},
+{
+"texte": "deux",
+"debut": 19.816,
+"fin": 20.119
+},
+{
+"texte": "cents",
+"debut": 20.145,
+"fin": 20.499
+},
+{
+"texte": "degrés.",
+"debut": 20.529,
+"fin": 20.933
+},
+{
+"texte": "La",
+"debut": 20.969,
+"fin": 21.171
+},
+{
+"texte": "roche",
+"debut": 21.188,
+"fin": 21.542
+},
+{
+"texte": "se",
+"debut": 21.573,
+"fin": 21.775
+},
+{
+"texte": "déforme,",
+"debut": 21.792,
+"fin": 22.247
+},
+{
+"texte": "comme",
+"debut": 22.286,
+"fin": 22.64
+},
+{
+"texte": "du",
+"debut": 22.67,
+"fin": 22.872
+},
+{
+"texte": "plastique.",
+"debut": 22.89,
+"fin": 23.446
+},
+{
+"texte": "Après",
+"debut": 24.127,
+"fin": 24.327
+},
+{
+"texte": "plus",
+"debut": 24.327,
+"fin": 24.547
+},
+{
+"texte": "de",
+"debut": 24.547,
+"fin": 24.667
+},
+{
+"texte": "vingt",
+"debut": 24.667,
+"fin": 24.847
+},
+{
+"texte": "ans,",
+"debut": 24.847,
+"fin": 25.087
+},
+{
+"texte": "ils",
+"debut": 25.227,
+"fin": 25.307
+},
+{
+"texte": "abandonnent.",
+"debut": 25.307,
+"fin": 25.827
+},
+{
+"texte": "Mais",
+"debut": 26.807,
+"fin": 26.987
+},
+{
+"texte": "si",
+"debut": 26.987,
+"fin": 27.147
+},
+{
+"texte": "la",
+"debut": 27.147,
+"fin": 27.287
+},
+{
+"texte": "Terre",
+"debut": 27.287,
+"fin": 27.467
+},
+{
+"texte": "était",
+"debut": 27.467,
+"fin": 27.667
+},
+{
+"texte": "une",
+"debut": 27.667,
+"fin": 27.927
+},
+{
+"texte": "pomme...",
+"debut": 27.927,
+"fin": 28.387
+},
+{
+"texte": "ils",
+"debut": 29.627,
+"fin": 29.747
+},
+{
+"texte": "auraient",
+"debut": 29.747,
+"fin": 30.067
+},
+{
+"texte": "à",
+"debut": 30.067,
+"fin": 30.147
+},
+{
+"texte": "peine",
+"debut": 30.147,
+"fin": 30.327
+},
+{
+"texte": "entamé",
+"debut": 30.327,
+"fin": 30.727
+},
+{
+"texte": "la",
+"debut": 30.727,
+"fin": 30.827
+},
+{
+"texte": "peau.",
+"debut": 30.827,
+"fin": 31.047
+}
+]
