@@ -1,0 +1,22 @@
+{
+ "id": "kola",
+ "titre": "Le trou le plus profond du monde #shorts",
+ "voix_moteur": "qwen",
+ "plans": [
+  {"texte": "Ce trou fait douze kilomètres de profondeur.", "pause_apres": 0.2},
+  {"texte": "Et il est large comme une assiette.", "pause_apres": 0.5},
+  {"texte": "C'est le trou le plus profond du monde, en Russie.", "pause_apres": 0.35},
+  {"texte": "On descend.", "pause_apres": 1.1},
+  {"texte": "Six mille mètres. Des fossiles de plancton, vieux de deux milliards d'années.", "pause_apres": 0.6},
+  {"texte": "Sept mille mètres. Le tube casse. Cinq kilomètres de métal restent coincés.", "pause_apres": 0.6},
+  {"texte": "Douze mille mètres. Cent quatre-vingts degrés. La roche devient molle, comme du plastique.", "pause_apres": 0.6},
+  {"texte": "Après vingt ans, ils abandonnent.", "pause_apres": 0.9},
+  {"texte": "Mais si la Terre était une pomme...", "pause_apres": 1.2},
+  {"texte": "ils n'auraient même pas percé la peau.", "pause_apres": 1.4}
+ ],
+ "sources": [
+  "12 262 m, 23 cm, 180 °C, roche « plus proche du plastique que de la roche », environ 20 ans : https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/",
+  "Fossiles de plancton vers 6 km, plus de 2 milliards d'années ; rupture de 1984, 5 000 m de tubes laissés dans le trou, reprise à 7 000 m : https://www.zmescience.com/feature-post/worlds-deepest-hole-lies-beneath-rusty-metal-cap-kola-superdeep-borehole ; https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
+  "Pomme (calcul) : 12,262 km / 6 371 km de rayon = 0,19 % ; sur une pomme de 4 cm de rayon, cela fait 0,08 mm"
+ ]
+}
