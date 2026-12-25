@@ -823,3 +823,9 @@ La tâche du mardi n'avait pas accès en écriture à bmo-studio-link ni à le-v
 - Bandes-annonces (règles 23-24, chiffre choc à 0 s) : vendredi 25/12 18 h `s1-buraliste` (« 1,39 € », 23 s) ; dimanche 27/12 18 h `s2-hausse` (« 286 », 22 s).
   Mercredi 23/12 18 h : « La chute » (T12). 3 Shorts cette semaine : maximum atteint. Mesure : Restés contre b1/b2 (41,4 %).
 - Geste d'Omar : « Vidéo associée » vers l'épisode sur MJeQRiAzbcc, s1 et s2.
+
+## Test T13 — film 3D n°1 « Kola » (sort le samedi 26/12/2026 à 18 h, https://youtu.be/JymA5LIZWaU)
+- Nouvelle direction artistique (Omar, 25/12) : tout en plans-séquences 3D. « Le trou le plus profond du monde est large comme une assiette », 33 s.
+- Ce qui change par rapport à « La chute » (T12) : sujet écrit et dit dès la 1re seconde, 1,2 s presque noire au lieu de 11, fin en boucle.
+- Mesure : vues à ~24 h et ~72 h, Restés à 48 h (au moins 100 vues), abonnés gagnés ; témoins : « La chute » et b1/b2 (41,4 %).
+- Semaine du 21 au 27/12 : 2 Shorts (23/12 et 26/12), sous le maximum de 3. Film n°2 prévu le mardi 29/12 : « Tout l'or du monde ».

@@ -4,7 +4,7 @@ Décision d'Omar : ne faire que des vidéos dans l'esprit de « La chute ». Dir
 
 ## Descendre
 1. **Le trou le plus profond du monde** ✔ Kola, Russie : 12 262 m de profondeur, 23 cm de large. Compteur : mètres. Fin : « Grand comme une assiette. »
-   Voyage : une assiette dans la neige, un couvercle rouillé, on entre dans le trou. Arrêts : fossiles microscopiques vers 6,7 km ✔, tube cassé à 7 km ✔, environ 200 °C vers 12 km ✔. EN COURS : `videos/_3d/kola/` (la fin est devenue une pomme).
+   Voyage : une assiette dans la neige, un couvercle rouillé, on entre dans le trou. Arrêts : fossiles microscopiques vers 6,7 km ✔, tube cassé à 7 km ✔, environ 200 °C vers 12 km ✔. FAIT : `videos/_3d/kola/`, sort le 26/12 à 18 h (la fin est devenue une pomme).
 2. **Le cimetière des vaisseaux** ✔ Point Nemo : au moins 264 engins envoyés entre 1971 et 2016, terre la plus proche à plus de 2 600 km.
    Voyage : l'orbite, la rentrée en feu, la surface, le fond. Fin : une botte d'astronaute ◦ (image à justifier, sinon un hublot).
 3. **Sous Paris** ◦ : trottoir, métro, égouts, carrières, ossuaire. Fin : un crâne à 20 m sous une terrasse de café.
