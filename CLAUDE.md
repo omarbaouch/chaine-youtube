@@ -46,7 +46,7 @@ plans-séquences en 3D Blender.** Charger le skill **`realisateur-3d`** en premi
 - Modèle pour écrire et réaliser : **Claude Opus 5.6** (demande d'Omar).
 - Plus de vidéo en rushes Pixabay + schémas, ni d'épisode « Le vrai prix de… » dans l'ancien style, sauf demande d'Omar.
 - **Premier film 3D validé par Omar** le 25/12 (« Publie la vidéo sur ma chaîne ») : `videos/_3d/kola/`, sur Le Vrai Prix.
-  Programmé le samedi 26/12/2026 à 18 h : https://youtu.be/JymA5LIZWaU. Ne pas le refaire ni redéposer sa fiche.
+  En ligne depuis le 25/12/2026 à 17 h 16 : https://youtu.be/JymA5LIZWaU. Ne pas le refaire ni redéposer sa fiche.
   Les films suivants du même style se publient sans validation intermédiaire (annoncé à Omar le 25/12).
 - **Skills utiles** : `realisateur-3d`, `voix-off-emotion`, `monteur-chaine` (n°1, 14, 21 à 24), `hook-writing`, `narrative-structure`,
   `emotional-narrative`, `investigative-research`, `thumbnail-psychology`, `youtube-croissance`.
@@ -212,7 +212,7 @@ coupe au milieu, sous-titres calés. L'ancien mode « tout d'un coup avec repris
 de mots : ne plus l'utiliser sans passer par la méthode du skill `cut-video`.
 
 ## Prochaine vidéo (mise à jour du 25/12/2026)
-**Film 3D n°1 : Kola, programmé le 26/12 à 18 h (https://youtu.be/JymA5LIZWaU). Ensuite, mardi 29/12 : film n°2, « Tout l'or du monde » (brainstorm-3d.md n°7).**
+**Film 3D n°1 : Kola, en ligne depuis le 25/12 à 17 h 16 (https://youtu.be/JymA5LIZWaU). Ensuite, mardi 29/12 : film n°2, « Tout l'or du monde » (brainstorm-3d.md n°7).**
 Tout ce qui suit dans cette section est l'ancien style, gardé pour mémoire.
 
 **Épisode du mardi 22/12, 18 h : « Le vrai prix du paquet de cigarettes »** (choisi par la tâche du lundi, 2e de la liste d'Omar).

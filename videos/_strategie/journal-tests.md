@@ -789,6 +789,22 @@ Relevé du 25/12 9 h 15 Paris (Statistiques run du 25/12 8 h 15 UTC, réussi ; P
 - Correction : aucune. Toutes les fiches de `publications/fait/` ont réussi, aucune en attente. Semaine du 21 au 27/12 : 1 Short (23/12), pas de dépassement.
   Épisode cigarettes en pause sur décision d'Omar → étape 4 bis sans objet ; la bande-annonce prévue ce soir 25/12 ne sort pas. Doublons des stats = bug d'affichage.
 
+Relevé du 26/12 9 h 15 Paris (Statistiques run du 26/12 8 h 14 UTC, réussi ; Publier : passages du 25/12 15 h 51, 20 h 37 et 26/12 1 h 18, 7 h 21 UTC réussis, rien en attente) :
+**17 abonnés (+2 en 24 h, premiers gains depuis plus de 7 jours)**, 19 747 vues (+1 227 en 24 h ; +2 697 sur 7 j ; vues Shorts 90 j 17 326, compteur en retard).
+**Heures de vidéos longues (365 j) : 17,4 / 8 000 (0,2 %), +0,1 depuis hier** ; rythme ≈ 0,09 h/jour (15,9 le 09/12 → 17,4). Toujours hors d'atteinte.
+- **« Kola » JymA5LIZWaU (T13) : 1 078 vues à ~16 h**, 23 likes : 4 fois « La chute » au même âge (250 à ~15 h), 2e Short de suite au-dessus de 1 000.
+  Il est **public depuis le vendredi 25/12 à 17 h 16**, et non le 26/12 à 18 h comme prévu : ce n'est pas notre système (aucune fiche ni passage à cette heure),
+  sans doute une mise en ligne à la main dans YouTube Studio. Restés, durée et abonnés pas encore remontés.
+- **« La chute » MD2fUta6CwM (T12) : 1 010 (~39 h) → 1 082 vues (~63 h)** · Restés **36,4 %** (99 / 272 vues comptées, Analytics encore partiel) · 26 s vues, 73 % regardé · 0 abonné. Le compteur se tasse.
+- **Épisode beurre hARVbSLkS-E (8:09) : 26 vues à ~9 j 15 h (+2)**, durée moyenne 3:28 (43 %, 23 vues Analytics, 63 min), clic 5,06 % sur 316 impressions
+  (fenêtre 7 j glissante : ne remplace pas le relevé officiel T10). Rétention : 86 % à 30 s, 40 % à mi-parcours, 20 % à la fin. Suggestions 11, abonnés 7, recherche 2.
+- Shorts de moins de 7 jours (vues · Restés · abonnés +) : b3 « ÷ 2 » 4 · 50 % · 0. Un peu plus vieux : b1 485 · 44,2 % · 0 ; b2 357 · 38,4 % · 0. Restés de la chaîne : 27,2 %.
+- **T12 : tranché (provisoire tant que l'Analytics n'a compté que 272 vues).** Vues : gagné. Restés : 36,4 %, sous b1 + b2 (41,4 %) ; abonnés : 0.
+  **T13** : départ très fort, **à confirmer** (72 h le 28/12 au soir, relevé du 29/12 ; Restés dès qu'ils remontent). Les +2 abonnés tombent le jour de Kola, attribution non prouvée.
+  **T11** : pas démarré (cigarettes en pause). **Ouverture chiffre choc** : 41,4 % sur b1 + b2, à confirmer.
+- Correction : aucune à publier. 1er commentaire de Kola encore « en attente » (fiche datée du 26/12 18 h) : il part tout seul au premier passage après 18 h ce soir ; à vérifier demain.
+  Semaine du 21 au 27/12 : 2 Shorts (23 et 25/12), pas de dépassement. Étape 4 bis sans objet (beurre déjà en ligne, cigarettes en pause par Omar). Doublons des stats = bug d'affichage.
+
 ## Épisode du mardi 15/12 : « Pourquoi le beurre est si cher ? » (à mesurer par le suivi quotidien)
 **Statut au 17/12 : EN LIGNE depuis le mercredi 16/12 à 18 h (accord d'Omar du 16/12 matin)** : https://youtu.be/hARVbSLkS-E
 (miniature ok, playlist « Le vrai prix — la série » ok, commentaire posté après la mise en ligne). Ne rien redéposer.
@@ -808,7 +824,9 @@ Relevé du 25/12 9 h 15 Paris (Statistiques run du 25/12 8 h 15 UTC, réussi ; P
   Blender Cycles calculé sur GitHub Actions (workflow « Short 3D »), voix n°2, son entièrement synthétisé. Fichiers : `videos/_3d/chute/`.
 - **Accord d'Omar le 21/12 : programmé le mercredi 23/12 à 18 h** (à la place d'une bande-annonce cigarettes). Son retour : il aime, mais il manque une
   introduction, on ne sait pas de quoi on parle (règle n°24). Une autre vidéo suivra. Mesure : Restés à 48 h (≥ 100 vues) et abonnés, contre b1/b2 (41,4 %).
-- **Résultat au 25/12** : 1 010 vues à ~39 h (9 likes), 1er Short à 1 000 vues en moins de 2 jours, 0 abonné ; Restés pas encore remontés. Décision : à trancher le 26/12 (Restés à 48 h contre 41,4 %).
+- **Résultat au 26/12** : 1 082 vues à ~63 h (1 010 à ~39 h), Restés 36,4 % (99 / 272 vues comptées), 73 % regardé, 0 abonné.
+- **Décision (26/12)** : le plan unique 3D fait plus de vues que les bandes-annonces (1 082 contre 485 et 357), mais son ouverture ne retient pas mieux (36,4 % contre 41,4 %).
+  On garde le format (choix d'Omar du 25/12) sans la longue entrée noire : sujet dit dès la 1re seconde, ce que teste T13. À revoir si les Restés bougent quand toutes les vues seront comptées.
 - Limites : hors thème de la chaîne (« Le Vrai Prix ») ; compte dans les 3 Shorts de la semaine. Calcul ≈ 2 h, le sac de près est le plus lent.
 
 ## Épisode du mardi 22/12 : « Prix des cigarettes 2027 : qui touche quoi ? » (à mesurer par le suivi quotidien)
@@ -824,8 +842,9 @@ La tâche du mardi n'avait pas accès en écriture à bmo-studio-link ni à le-v
   Mercredi 23/12 18 h : « La chute » (T12). 3 Shorts cette semaine : maximum atteint. Mesure : Restés contre b1/b2 (41,4 %).
 - Geste d'Omar : « Vidéo associée » vers l'épisode sur MJeQRiAzbcc, s1 et s2.
 
-## Test T13 — film 3D n°1 « Kola » (sort le samedi 26/12/2026 à 18 h, https://youtu.be/JymA5LIZWaU)
+## Test T13 — film 3D n°1 « Kola » (en ligne depuis le vendredi 25/12/2026 à 17 h 16, https://youtu.be/JymA5LIZWaU)
 - Nouvelle direction artistique (Omar, 25/12) : tout en plans-séquences 3D. « Le trou le plus profond du monde est large comme une assiette », 33 s.
 - Ce qui change par rapport à « La chute » (T12) : sujet écrit et dit dès la 1re seconde, 1,2 s presque noire au lieu de 11, fin en boucle.
 - Mesure : vues à ~24 h et ~72 h, Restés à 48 h (au moins 100 vues), abonnés gagnés ; témoins : « La chute » et b1/b2 (41,4 %).
-- Semaine du 21 au 27/12 : 2 Shorts (23/12 et 26/12), sous le maximum de 3. Film n°2 prévu le mardi 29/12 : « Tout l'or du monde ».
+- **Résultat au 26/12** : 1 078 vues à ~16 h, 23 likes (« La chute » : 250 à ~15 h). Restés et abonnés pas encore remontés. Décision : à confirmer, relevé du 29/12.
+- Semaine du 21 au 27/12 : 2 Shorts (23/12 et 25/12), sous le maximum de 3. Film n°2 prévu le mardi 29/12 : « Tout l'or du monde ».
