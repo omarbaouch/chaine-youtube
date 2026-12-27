@@ -3,7 +3,7 @@
  "titre": "Voici ta part de tout l'or du monde #shorts",
  "voix_moteur": "qwen",
  "plans": [
-  {"texte": "Ça, c'est ta part de tout l'or du monde.", "pause_apres": 0.35},
+  {"texte": "Voici ta part de tout l'or du monde.", "pause_apres": 0.35},
   {"texte": "Vingt-sept grammes. Plus petit qu'un dé.", "pause_apres": 0.5},
   {"texte": "Et le reste ? On recule.", "pause_apres": 0.9},
   {"texte": "Un lingot de banque. Douze kilos et demi. Plus d'un million d'euros.", "pause_apres": 0.8},

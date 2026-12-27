@@ -1,0 +1,427 @@
+[
+{
+"texte": "Ça,",
+"debut": 0.0,
+"fin": 0.133
+},
+{
+"texte": "c'est",
+"debut": 0.144,
+"fin": 0.344
+},
+{
+"texte": "ta",
+"debut": 0.361,
+"fin": 0.494
+},
+{
+"texte": "part",
+"debut": 0.505,
+"fin": 0.704
+},
+{
+"texte": "de",
+"debut": 0.722,
+"fin": 0.855
+},
+{
+"texte": "tout",
+"debut": 0.866,
+"fin": 1.065
+},
+{
+"texte": "l'or",
+"debut": 1.083,
+"fin": 1.249
+},
+{
+"texte": "du",
+"debut": 1.263,
+"fin": 1.396
+},
+{
+"texte": "monde.",
+"debut": 1.407,
+"fin": 1.64
+},
+{
+"texte": "Vingt-sept",
+"debut": 2.143,
+"fin": 2.656
+},
+{
+"texte": "grammes.",
+"debut": 2.701,
+"fin": 3.12
+},
+{
+"texte": "Plus",
+"debut": 3.157,
+"fin": 3.437
+},
+{
+"texte": "petit",
+"debut": 3.461,
+"fin": 3.788
+},
+{
+"texte": "qu'un",
+"debut": 3.816,
+"fin": 4.096
+},
+{
+"texte": "dé.",
+"debut": 4.12,
+"fin": 4.307
+},
+{
+"texte": "Et",
+"debut": 4.943,
+"fin": 5.159
+},
+{
+"texte": "le",
+"debut": 5.178,
+"fin": 5.394
+},
+{
+"texte": "reste",
+"debut": 5.413,
+"fin": 5.791
+},
+{
+"texte": "?",
+"debut": 5.823,
+"fin": 5.985
+},
+{
+"texte": "On",
+"debut": 5.999,
+"fin": 6.215
+},
+{
+"texte": "recule.",
+"debut": 6.234,
+"fin": 6.666
+},
+{
+"texte": "Un",
+"debut": 7.711,
+"fin": 7.878
+},
+{
+"texte": "lingot",
+"debut": 7.892,
+"fin": 8.225
+},
+{
+"texte": "de",
+"debut": 8.254,
+"fin": 8.421
+},
+{
+"texte": "banque.",
+"debut": 8.435,
+"fin": 8.769
+},
+{
+"texte": "Douze",
+"debut": 8.798,
+"fin": 9.089
+},
+{
+"texte": "kilos",
+"debut": 9.114,
+"fin": 9.406
+},
+{
+"texte": "et",
+"debut": 9.431,
+"fin": 9.598
+},
+{
+"texte": "demi.",
+"debut": 9.612,
+"fin": 9.862
+},
+{
+"texte": "Plus",
+"debut": 9.884,
+"fin": 10.134
+},
+{
+"texte": "d'un",
+"debut": 10.155,
+"fin": 10.364
+},
+{
+"texte": "million",
+"debut": 10.382,
+"fin": 10.756
+},
+{
+"texte": "d'euros.",
+"debut": 10.789,
+"fin": 11.122
+},
+{
+"texte": "Tout",
+"debut": 12.044,
+"fin": 12.299
+},
+{
+"texte": "l'or",
+"debut": 12.321,
+"fin": 12.534
+},
+{
+"texte": "de",
+"debut": 12.553,
+"fin": 12.723
+},
+{
+"texte": "la",
+"debut": 12.738,
+"fin": 12.908
+},
+{
+"texte": "Banque",
+"debut": 12.923,
+"fin": 13.263
+},
+{
+"texte": "de",
+"debut": 13.293,
+"fin": 13.463
+},
+{
+"texte": "France.",
+"debut": 13.478,
+"fin": 13.819
+},
+{
+"texte": "Un",
+"debut": 13.848,
+"fin": 14.019
+},
+{
+"texte": "cube",
+"debut": 14.033,
+"fin": 14.289
+},
+{
+"texte": "de",
+"debut": 14.311,
+"fin": 14.481
+},
+{
+"texte": "cinq",
+"debut": 14.496,
+"fin": 14.751
+},
+{
+"texte": "mètres.",
+"debut": 14.774,
+"fin": 15.114
+},
+{
+"texte": "Et",
+"debut": 15.977,
+"fin": 16.122
+},
+{
+"texte": "ce",
+"debut": 16.135,
+"fin": 16.281
+},
+{
+"texte": "mur",
+"debut": 16.293,
+"fin": 16.476
+},
+{
+"texte": "doré,",
+"debut": 16.491,
+"fin": 16.71
+},
+{
+"texte": "derrière,",
+"debut": 16.729,
+"fin": 17.093
+},
+{
+"texte": "depuis",
+"debut": 17.125,
+"fin": 17.417
+},
+{
+"texte": "le",
+"debut": 17.442,
+"fin": 17.588
+},
+{
+"texte": "début",
+"debut": 17.6,
+"fin": 17.856
+},
+{
+"texte": "?",
+"debut": 17.878,
+"fin": 17.987
+},
+{
+"texte": "C'est",
+"debut": 19.358,
+"fin": 19.544
+},
+{
+"texte": "tout",
+"debut": 19.561,
+"fin": 19.747
+},
+{
+"texte": "l'or",
+"debut": 19.763,
+"fin": 19.918
+},
+{
+"texte": "que",
+"debut": 19.931,
+"fin": 20.086
+},
+{
+"texte": "l'humanité",
+"debut": 20.1,
+"fin": 20.441
+},
+{
+"texte": "a",
+"debut": 20.471,
+"fin": 20.564
+},
+{
+"texte": "sorti",
+"debut": 20.572,
+"fin": 20.789
+},
+{
+"texte": "de",
+"debut": 20.808,
+"fin": 20.932
+},
+{
+"texte": "terre.",
+"debut": 20.942,
+"fin": 21.159
+},
+{
+"texte": "Il",
+"debut": 22.104,
+"fin": 22.277
+},
+{
+"texte": "est",
+"debut": 22.292,
+"fin": 22.508
+},
+{
+"texte": "haut",
+"debut": 22.526,
+"fin": 22.786
+},
+{
+"texte": "comme",
+"debut": 22.808,
+"fin": 23.111
+},
+{
+"texte": "un",
+"debut": 23.137,
+"fin": 23.31
+},
+{
+"texte": "immeuble",
+"debut": 23.325,
+"fin": 23.757
+},
+{
+"texte": "de",
+"debut": 23.795,
+"fin": 23.967
+},
+{
+"texte": "sept",
+"debut": 23.983,
+"fin": 24.242
+},
+{
+"texte": "étages.",
+"debut": 24.264,
+"fin": 24.61
+},
+{
+"texte": "C'est",
+"debut": 24.64,
+"fin": 24.899
+},
+{
+"texte": "tout.",
+"debut": 24.922,
+"fin": 25.181
+},
+{
+"texte": "Partage-le",
+"debut": 26.036,
+"fin": 26.404
+},
+{
+"texte": "entre",
+"debut": 26.436,
+"fin": 26.671
+},
+{
+"texte": "huit",
+"debut": 26.691,
+"fin": 26.892
+},
+{
+"texte": "milliards",
+"debut": 26.909,
+"fin": 27.278
+},
+{
+"texte": "de",
+"debut": 27.31,
+"fin": 27.444
+},
+{
+"texte": "personnes...",
+"debut": 27.455,
+"fin": 27.824
+},
+{
+"texte": "et",
+"debut": 29.227,
+"fin": 29.347
+},
+{
+"texte": "il",
+"debut": 29.347,
+"fin": 29.447
+},
+{
+"texte": "te",
+"debut": 29.447,
+"fin": 29.547
+},
+{
+"texte": "reste",
+"debut": 29.547,
+"fin": 29.747
+},
+{
+"texte": "ça.",
+"debut": 29.747,
+"fin": 30.007
+}
+]
