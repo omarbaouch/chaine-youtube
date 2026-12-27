@@ -6,7 +6,7 @@ from outils import *
 A = argparse.ArgumentParser(); A.add_argument('--part', type=int, default=0); A.add_argument('--parts', type=int, default=1); A.add_argument('--images', type=int, default=0); A.add_argument('--out', default='out')
 A.add_argument('--only', default=''); A.add_argument('--scale', type=int, default=100); A.add_argument('--spp', type=int, default=20); A.add_argument('--de', type=int, default=0); A.add_argument('--a', type=int, default=10**6); A = A.parse_args()
 FPS = 30; T_ = json.load(open(ICI + '/temps.json')); P = T_['p']; FIN = T_['fin']; random.seed(4); np.random.seed(4); S = neuf(); C = S.collection
-HOR = (1.0, .56, .27)                                                  # brume orange de l'horizon
+HOR = (1.0, .64, .33)                                                  # brume orange de l'horizon
 
 # ================= CIEL =================
 w = bpy.data.worlds.new('w'); S.world = w; w.use_nodes = True; N, L = w.node_tree.nodes, w.node_tree.links; N.clear(); bg = N.new('ShaderNodeBackground'); wo = N.new('ShaderNodeOutputWorld'); L.new(bg.outputs[0], wo.inputs[0])
@@ -18,14 +18,15 @@ def lueur(d, a, b_):
     q = N.new('ShaderNodeVectorMath'); q.operation = 'DOT_PRODUCT'; L.new(V_, q.inputs[0]); q.inputs[1].default_value = Vector(d).normalized(); return rampe(N, L, q.outputs['Value'], [(a, 0.), (b_, 1.)])
 def ajoute(x, f, coul, force):
     m = N.new('ShaderNodeMix'); m.data_type = 'RGBA'; m.blend_type = 'ADD'; m.clamp_result = False; L.new(f, m.inputs[0]); L.new(x, m.inputs[6]); m.inputs[7].default_value = (*[c_*force for c_ in coul], 1); return m.outputs[2]
-x = ajoute(ciel, lueur((-1, -.10, .42), .60, .97), (1, .74, .40), 3.2); x = ajoute(x, lueur((1, -.55, .50), .60, .97), (1, .70, .42), 1.35); x = ajoute(x, lueur((-.1, -1, .35), .55, 1.), (1, .72, .42), 1.1)
+mn__ = N.new('ShaderNodeMapping'); mn__.inputs['Scale'].default_value = (2.1, 2.1, 3.4); mn__.inputs['Location'].default_value = (.7, .3, .2); L.new(V_, mn__.inputs[0]); tach = rampe(N, L, bruit(N, L, 1.25, 5, .9, vec=mn__.outputs[0]), [(.40, .03), (.50, .42), (.63, 1.)])      # nuages dans les reflets
+x = ajoute(ciel, ma(N, L, 'MULTIPLY', tach, lueur((-1, .12, .22), .58, .98)), (1, .72, .30), 1.75); x = ajoute(x, lueur((1, -.55, .50), .60, .97), (1, .74, .38), 1.1); x = ajoute(x, lueur((-.1, -1, .35), .55, 1.), (1, .75, .42), .85)
 lp_ = N.new('ShaderNodeLightPath'); L.new(melange(N, L, lp_.outputs['Is Camera Ray'], x, ciel), bg.inputs[0]); bg.inputs[1].default_value = .85
 
 # ================= MATIÈRES =================
 def matiere_or(nom, tas=False, petit=False):
     m, N, L, b = mat(nom, (1., .73, .29), .2, metal=1)
     if tas:
-        g = N.new('ShaderNodeNewGeometry'); i = g.outputs['Random Per Island']; L.new(rampe(N, L, i, [(0, (1., .68, .23)), (1, (1., .77, .32))]), b.inputs['Base Color'])
+        g = N.new('ShaderNodeNewGeometry'); i = g.outputs['Random Per Island']; L.new(rampe(N, L, i, [(0, (1., .67, .18)), (1, (1., .77, .29))]), b.inputs['Base Color'])
         L.new(ma(N, L, 'ADD', .11, ma(N, L, 'MULTIPLY', ma(N, L, 'FRACT', ma(N, L, 'MULTIPLY', i, 37.)), .12)), b.inputs['Roughness'])
     else:
         e = 260 if petit else 26; f = bruit(N, L, e, 7, .3); L.new(rampe(N, L, f, [(.30, .12), (.70, .23)]), b.inputs['Roughness'])
@@ -59,14 +60,14 @@ def tas(nom, cote, centre, rot, m, graine):
     for fa in (0, 1):                                                   # rangées décalées d'un demi-lingot, comme un mur bien monté
         I_, J, K_, Q = [x.ravel() for x in np.meshgrid(np.arange(nb), np.arange(nr), np.arange(nk), np.arange(nq+1), indexing='ij')]; imp = K_ % 2; ok = (imp == 1) | (Q < nq); I_, J, K_, Q, imp = [x[ok] for x in (I_, J, K_, Q, imp)]; n = len(I_)
         g_ = np.where(imp == 1, np.clip(Q*lon - lon/2, 0, None), Q*lon); d_ = np.where(imp == 1, np.clip(Q*lon + lon/2, None, nq*lon), (Q+1)*lon); L2 = (d_-g_)/2; u = -cote/2 + I_*pas + jeu/2 + (g_+d_)/2; z_ = J*ph + .004 + K_*hk
-        av = rg.uniform(-1, 1, (nb, nr))[I_, J]*.006 + rg.uniform(-.0030, .0030, n); an = rg.normal(0, .007, n) + rg.normal(0, .004, (nb, nr))[I_, J]; ti = rg.normal(0, .012, n) + rg.normal(0, .008, (nb, nr))[I_, J]
+        av = rg.uniform(-1, 1, (nb, nr))[I_, J]*.006 + rg.uniform(-.0030, .0030, n); an = rg.normal(0, .007, n) + rg.normal(0, .004, (nb, nr))[I_, J]; ti = rg.normal(0, .016, n) + rg.normal(0, .012, (nb, nr))[I_, J]
         V = np.zeros((n, 8, 3))
         for k_, (sx, dy, zz) in enumerate(((-1, 0, 0), (1, 0, 0), (1, .075, 0), (-1, .075, 0), (-1, .0050, 1), (1, .0050, 1), (1, .07, 1), (-1, .07, 1))):
             x = sx*(L2 - .0010 - .003*zz); y = -cote/2 + av + dy + an*x + ti*zz*hau; V[:, k_] = np.stack([u + x, y, z_ + zz*hk*.985], 1)
         if fa: V = np.stack([V[..., 1], -V[..., 0], V[..., 2]], -1)          # 2e face : quart de tour
         VV.append(V)
     V = np.concatenate(VV); n = len(V); F = (np.arange(n)[:, None, None]*8 + np.array([[0, 1, 5, 4], [4, 5, 6, 7], [1, 2, 6, 5], [3, 0, 4, 7]])[None]).reshape(-1, 4)
-    me = bpy.data.meshes.new(nom); me.vertices.add(n*8); me.vertices.foreach_set('co', V.astype(np.float32).ravel()); me.loops.add(F.size); me.loops.foreach_set('vertex_index', F.astype(np.int32).ravel()); me.polygons.add(len(F)); me.polygons.foreach_set('loop_start', np.arange(0, F.size, 4, dtype=np.int32)); me.update(calc_edges=True); me.validate()
+    me = bpy.data.meshes.new(nom); me.vertices.add(n*8); me.vertices.foreach_set('co', V.astype(np.float32).ravel()); me.loops.add(F.size); me.loops.foreach_set('vertex_index', F.astype(np.int32).ravel()); me.polygons.add(len(F)); me.polygons.foreach_set('loop_start', np.arange(0, F.size, 4, dtype=np.int32)); me.update(calc_edges=True); me.validate(); me.shade_flat()
     obj(nom, me, m, centre, rot, doux=False); q = cote - .16; obj(nom+'_n', boite_uv(1), mnoy, Vector(centre) + Vector((0, 0, q/2 + .02)), rot, (q, q, q+.10), doux=False); print(nom, n, 'lingots', flush=True)
 mnoy = matiere_or('or_noyau')
 mta = matiere_or('or_tas', tas=True); tas('france', 5.01, (-10.8, 3.2, 0), (0, 0, math.radians(20)), mta, 1); tas('monde', 22.6, (5.0, 21.5, 0), (0, 0, math.radians(37)), mta, 2)
@@ -91,7 +92,7 @@ def corps(nom, caps, ma_, vox=.009, liss=6):
 def tissu(nom, col, e=90, rug=.85): m, N, L, b = mat(nom, col, rug); relief(N, L, b, bruit(N, L, 9, 5, .8), .55, .03, relief(N, L, None, bruit(N, L, e*4, 3), .25, .001)); return m
 V3 = Vector; mj = tissu('jean', (.020, .032, .070)); mv = tissu('veste', (.42, .030, .022)); mpe, *_ = mat('peau', (.52, .30, .20), .5, sss=.2, rayon=(.01, .004, .002)); mch = tissu('cheveux', (.018, .012, .010), 200, .6); mba, *_ = mat('basket', (.80, .78, .74), .5); mse, *_ = mat('semelle', (.55, .53, .50), .7)
 corps('jean', [c_ for s in (-1, 1) for c_ in (((s*.115, 0, .085), (s*.100, .012, .49), .062, .066), ((s*.100, .012, .49), (s*.085, 0, .90), .068, .092))] + [((-.06, 0, .92), (.06, 0, .92), V3((.115, .105, .10)), V3((.115, .105, .10)))], mj)
-corps('veste', [((0, 0, .93), (0, .005, 1.15), V3((.178, .122, .09)), V3((.172, .120, .09))), ((0, .005, 1.15), (0, -.005, 1.38), V3((.172, .120, .09)), V3((.195, .118, .075))), ((-.15, -.005, 1.405), (.15, -.005, 1.405), .062, .062), ((0, -.012, 1.44), (0, -.012, 1.475), .075, .062)] + [c_ for s in (-1, 1) for c_ in (((s*.195, -.005, 1.395), (s*.250, -.02, 1.12), .060, .050), ((s*.250, -.02, 1.12), (s*.245, .045, .885), .050, .040))], mv)
+corps('veste', [((0, 0, .955), (0, .005, 1.15), V3((.186, .142, .10)), V3((.174, .124, .09))), ((0, .005, 1.15), (0, -.005, 1.38), V3((.172, .120, .09)), V3((.195, .118, .075))), ((-.15, -.005, 1.405), (.15, -.005, 1.405), .062, .062), ((0, -.012, 1.44), (0, -.012, 1.475), .075, .062)] + [c_ for s in (-1, 1) for c_ in (((s*.195, -.005, 1.395), (s*.250, -.02, 1.12), .060, .050), ((s*.250, -.02, 1.12), (s*.245, .045, .885), .050, .040))], mv)
 corps('peau', [((0, 0, 1.44), (0, -.012, 1.56), .052, .050), ((0, .000, 1.625), (0, .012, 1.645), V3((.074, .088, .098)), V3((.072, .085, .095)))] + [((s*.245, .052, .862), (s*.240, .070, .800), V3((.024, .036, .036)), V3((.018, .030, .032))) for s in (-1, 1)] + [((s*.078, -.004, 1.625), (s*.079, -.008, 1.645), V3((.010, .016, .022)), V3((.010, .018, .022))) for s in (-1, 1)], mpe, .006, 3)
 corps('cheveux', [((0, -.026, 1.625), (0, -.012, 1.672), V3((.080, .078, .075)), V3((.083, .092, .078)))], mch, .006, 2)
 corps('baskets', [((s*.118, -.055, .052), (s*.128, .120, .042), V3((.040, .045, .045)), V3((.044, .050, .034))) for s in (-1, 1)] + [((s*.116, -.045, .075), (s*.116, -.03, .10), .044, .042) for s in (-1, 1)], mba, .006, 3)
@@ -137,7 +138,7 @@ def vole(t):
         a = a0 + w_*t; o.location = (6 + r*math.cos(a), 21 + .8*r*math.sin(a), h + math.sin(t*.7+a0)); o.rotation_euler = (0, .25, a); o.scale = (e,)*3; z = .1 + .35*math.sin(t*bat+a0); me = o.data; me.vertices[2].co.z = z; me.vertices[3].co.z = z; me.update()
 
 # ================= LUMIÈRE =================
-so = lampe('SUN', (0, 0, 0), None, 4.2, (1, .72, .42)); so.data.angle = math.radians(1.2); so.rotation_euler = Vector((.38, .84, -.34)).to_track_quat('-Z', 'Y').to_euler()
+so = lampe('SUN', (0, 0, 0), None, 4.2, (1, .80, .50)); so.data.angle = math.radians(1.2); so.rotation_euler = Vector((.38, .84, -.34)).to_track_quat('-Z', 'Y').to_euler()
 co = lampe('SUN', (0, 0, 0), None, .8, (.45, .60, 1)); co.data.angle = math.radians(12); co.rotation_euler = Vector((-.75, .15, -.5)).to_track_quat('-Z', 'Y').to_euler()
 fo = lampe('AREA', (-34, -42, 26), (0, 6, 9), 5000, (1, .74, .46), 46); fo.visible_glossy = True; fo.visible_camera = False
 
@@ -157,8 +158,8 @@ CLE = [(0,            .046,    -96, 17, (.02, 0, .10), 27),
        (P[6]-.25,     12.4,    -99, 3.6, (.10, 0, .125), 46),
        (P[6]+1.10,    17.2,    -102, 3.2, (-.11, 0, .33), 20.6),
        (P[7]-.1,      17.8,    -103, 3.1, (-.11, 0, .33), 20.4),
-       (P[7]+1.6,     24.5,    -106, 3.0, (.13, 0, .27), 19.6),
-       (PLG,          26.5,    -108, 2.9, (.13, 0, .26), 19.4),
+       (P[7]+1.6,     24.0,    -103, 3.3, (.10, 0, .27), 19.6),
+       (PLG,          28.5,    -112, 2.6, (.17, 0, .25), 19.6),
        (P[9]+.50,     .056,    -97, 17, (.02, 0, .10), 26.5),
        (FIN,          .046,    -96, 17, (.02, 0, .10), 27)]
 q_ = lambda k, fn=lambda x: x: courbe([(c_[0], fn(c_[k])) for c_ in CLE])
@@ -178,6 +179,7 @@ for f in ORD:
     t0 = time.time(); t = f/FPS; S.frame_set(f); p, av, d = pose(f); cam.lens = cf(t); mise = d*(1.0 if d < 2 else 1.1); cam.dof.focus_distance = mise
     cam.dof.aperture_fstop = max(cam.lens/1000/(.034*mise) if d < 1.2 else cam.lens/1000/(.006), .02)
     vole(t)
+    for nf in ('france', 'france_n'): bpy.data.objects[nf].visible_glossy = d > 3.2      # de près, son reflet dans le grand mur faisait une tache orange
     for o in POUD: e = o['e']; o.hide_render = not (.25*e < d < 9*e); o.location = (.05*e*math.sin(t*.22+e), .03*e*math.sin(t*.3), .03*e*math.sin(t*.35+e))
     R.use_motion_blur = 0 < f < N_-1; R.motion_blur_shutter = .35
     R.filepath = f'{os.path.abspath(A.out)}/{f:05d}.jpg'; bpy.ops.render.render(write_still=True); print('IMG', f, round(time.time()-t0, 1), 's', flush=True)

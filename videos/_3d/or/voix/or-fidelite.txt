@@ -1,11 +1,11 @@
 mode long
-0.91	Ça, c'est ta part de tout l'or du monde.	→ Ça, c'est à part de tout l'or du monde.
-0.88	Vingt-sept grammes. Plus petit qu'un dé.	→ 27 grammes, plus petit qu'un D.
+1.00	Voici ta part de tout l'or du monde.	→ Voici ta part de tout l'or du monde.
+1.00	Vingt-sept grammes. Plus petit qu'un dé.	→ 27 grammes, plus petit qu'un dé.
 1.00	Et le reste ? On recule.	→ Et le reste, on recule.
-0.93	Un lingot de banque. Douze kilos et demi. Plus d'un million d'euros.	→ un lingo de banque, 12 kilos et demi, plus d'un million d'euros.
+0.93	Un lingot de banque. Douze kilos et demi. Plus d'un million d'euros.	→ Un lingo de banque, 12 kilos et demi, plus d'un million d'euros.
 1.00	Tout l'or de la Banque de France. Un cube de cinq mètres.	→ tout l'or de la Banque de France, un cube de 5 mètres.
-1.00	Et ce mur doré, derrière, depuis le début ?	→ et ce mur doré, derrière, depuis le début.
+1.00	Et ce mur doré, derrière, depuis le début ?	→ et ce mur doré derrière depuis le début.
 1.00	C'est tout l'or que l'humanité a sorti de terre.	→ C'est tout l'or que l'humanité a sorti de terre.
-1.00	Il est haut comme un immeuble de sept étages. C'est tout.	→ Il est haut comme un immeuble de 7 étages. C'est tout.
-1.00	Partage-le entre huit milliards de personnes...	→ Partage-le entre 8 milliards de personnes.
+1.00	Il est haut comme un immeuble de sept étages. C'est tout.	→ Il est haut comme un immeuble de 7 étages.  C'est tout.
+1.00	Partage-le entre huit milliards de personnes...	→ partage-le entre 8 milliards de personnes.
 1.00	et il te reste ça.	→ Et il te reste ça.

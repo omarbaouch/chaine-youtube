@@ -15,7 +15,7 @@ def masse(t):
     t_ = g/1e6; return fm(int(round(t_ if t_ < 1000 else (round(t_) if abs(t_-2437) < 1 or t_ > 222500 else round(t_, -1))))) + ' t'
 mots = json.load(open(ICI + '/voix/or.mots.json'))
 LG = [(3, 'VOICI TA PART'), (3, "DE TOUT L'OR"), (2, 'DU MONDE'), (2, '27 GRAMMES'), (4, "PLUS PETIT QU'UN DÉ"), (4, 'ET LE RESTE ?'), (2, 'ON RECULE'), (4, 'UN LINGOT DE BANQUE'), (4, '12 KILOS ET DEMI'), (4, "PLUS D'UN MILLION D'EUROS"), (2, "TOUT L'OR"), (5, 'DE LA BANQUE DE FRANCE'), (2, 'UN CUBE'), (3, 'DE 5 MÈTRES'),
-      (4, 'ET CE MUR DORÉ'), (1, 'DERRIÈRE'), (4, 'DEPUIS LE DÉBUT ?'), (3, "C'EST TOUT L'OR"), (2, "QUE L'HUMANITÉ"), (4, 'A SORTI DE TERRE'), (4, 'IL EST HAUT COMME'), (2, 'UN IMMEUBLE'), (3, 'DE 7 ÉTAGES'), (2, "C'EST TOUT"), (2, 'PARTAGE-LE'), (5, 'ENTRE 8 MILLIARDS DE PERSONNES'), (5, 'ET IL TE RESTE ÇA')]
+      (4, 'ET CE MUR DORÉ'), (1, 'DERRIÈRE'), (4, 'DEPUIS LE DÉBUT ?'), (3, "C'EST TOUT L'OR"), (2, "QUE L'HUMANITÉ"), (4, 'A SORTI DE TERRE'), (4, 'IL EST HAUT COMME'), (2, 'UN IMMEUBLE'), (3, 'DE 7 ÉTAGES'), (2, "C'EST TOUT"), (1, 'PARTAGE-LE'), (5, 'ENTRE 8 MILLIARDS DE PERSONNES'), (5, 'ET IL TE RESTE ÇA')]
 assert sum(k for k, _ in LG) == len(mots), (sum(k for k, _ in LG), len(mots)); G = []; i_ = 0
 for k, tx in LG: G.append((mots[i_]['debut'], mots[i_+k-1]['fin'], tx)); i_ += k
 G = [(a, min(b+.30, G[i+1][0] if i+1 < len(G) else FIN), tx) for i, (a, b, tx) in enumerate(G)]
@@ -31,16 +31,17 @@ def lire(f): return cv2.resize(cv2.imread(f'{IM}/{f:05d}.jpg'), (W, H), interpol
 SOUS = [(P[1]+.15, P[2]+.75, '≈ 2 950 € au cours du 25 décembre 2026'), (P[3]+.2, P[4]-.35, 'le lingot des banques · ≈ 1,37 million d\'euros'), (P[4]+.7, P[5]+.15, "tout l'or de la Banque de France"), (P[6]+.35, PLG-.1, "tout l'or extrait depuis toujours : un cube de 22,6 m"), (P[9]-.05, FIN-.35, '222 600 t ÷ 8,3 milliards de personnes')]
 def finir(f):
     t = f/FPS; I = lire(f); q = cv2.resize(I, (W//4, H//4), interpolation=cv2.INTER_AREA); b = cv2.GaussianBlur(np.clip(q-.62, 0, 1), (0, 0), 9) + .6*cv2.GaussianBlur(np.clip(q-.80, 0, 1), (0, 0), 26); I = I + cv2.resize(b, (W, H))*.42
-    I = np.clip(I, 0, 1.2); I = I + .10*(I-.5)*np.clip(I, 0, 1)*(1-np.clip(I, 0, 1))*4; m_ = I.mean(2, keepdims=True); I = m_ + (I-m_)*1.07
+    I = np.clip(I, 0, 1.2); I = I + .10*(I-.5)*np.clip(I, 0, 1)*(1-np.clip(I, 0, 1))*4; m_ = I.mean(2, keepdims=True); I = m_ + (I-m_)*1.04; ch_ = np.clip((I[..., 2]-I[..., 0])*1.6, 0, 1); I[..., 1] *= 1+.036*ch_; I[..., 2] *= 1-.025*ch_      # l'or tire vers le jaune, pas vers le cuivre
+   
     ch = math.exp(-max(t-CHOC, 0)*6)*(t >= CHOC); I = I*(1+.35*ch)                                                       # éclat au moment de la révélation
     I = I*vig + rg.standard_normal((H//2, W//2)).astype(np.float32).repeat(2, 0).repeat(2, 1)[..., None]*.009
     I = I*(1 - OMB*min(1, max(0, float(I[210:460, 160:920].mean())-.30)*2.6)); x = liss(FIN-.20, FIN-.02, t); I = I*(1-x) + BOUCLE*x if x > 0 else I
     A = Image.fromarray((np.clip(I, 0, 1)[..., ::-1]*255).astype(np.uint8)).convert('RGBA'); fin = 1-liss(FIN-.40, FIN-.12, t)
     hk = 1-liss(P[1]-.25, P[1]+.05, t) if t < P[1]+.1 else liss(FIN-.16, FIN-.02, t)                                     # accroche écrite dès la 1re image
-    if hk > 0: texte(A, (W//2, 262), 'TA PART DE TOUT', pol(66, 800), a=hk); texte(A, (W//2, 372), "L'OR DU MONDE", pol(int(112*(1+.10*math.exp(-t*9) if t < 1 else 1))), fill=OR, a=hk)
+    if hk > 0: texte(A, (W//2, 262), 'TA PART DE TOUT', pol(66, 800), a=hk); texte(A, (W//2, 372), "L'OR DU MONDE", pol(int(103*(1+.08*math.exp(-t*9) if t < 1 else 1))), fill=OR, a=hk)
     a = liss(P[1]-.05, P[1]+.15, t)*fin
     if a > 0:
-        mur = P[5]+.25 < t < CHOC; s_ = '? t' if mur else masse(t); z = 1 + (.34*math.exp(-(t-CHOC)*7) if t >= CHOC else 0) + (.10*math.exp(-(t-P[1])*9)); texte(A, (W//2, 300), s_, pol(int(118*z)), fill=OR, a=a)
+        mur = P[5]+.25 < t < CHOC; s_ = '? tonnes' if mur else masse(t); z = 1 + (.34*math.exp(-(t-CHOC)*7) if t >= CHOC else 0) + (.10*math.exp(-(t-P[1])*9)); texte(A, (W//2, 300), s_, pol(int(118*z)), fill=OR, a=a)
     for a0, b0, s in SOUS:
         a = liss(a0, a0+.25, t)*(1-liss(b0-.2, b0, t)); ff = pol(38, 700)
         while ff.getlength(s) > 960: ff = pol(ff.size-1, 700)
