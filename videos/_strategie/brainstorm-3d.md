@@ -14,7 +14,7 @@ Décision d'Omar : ne faire que des vidéos dans l'esprit de « La chute ». Dir
 6. **Dans ton oreiller** ◦ : le tissu, la fibre, l'acarien. Fin : « Tu dors avec lui. »
 ## Reculer
 7. **Tout l'or du monde** ✔ 222 600 t extraites depuis toujours = un cube de 22,6 m (World Gold Council, 03/11/2026). Compteur : tonnes.
-   Voyage : une alliance, un lingot, un coffre, le cube. Fin : un homme devant. Lien direct avec « Le Vrai Prix ».
+   Voyage : une alliance, un lingot, un coffre, le cube. Fin : un homme devant. Lien direct avec « Le Vrai Prix ». FAIT : `videos/_3d/or/` (angle final : « ta part de tout l'or du monde », 27 g).
 8. **Toute l'humanité dans une boîte** ◦ : une personne, une foule, le cube. Fin : posé dans une vallée.
 9. **La Terre à la taille d'une bille** ◦ : la bille, la Lune, le Soleil au bout de la rue.
 ## Être la proie

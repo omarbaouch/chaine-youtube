@@ -82,3 +82,16 @@ Grille de critique (tout doit être vrai) :
 - Rendu à 75 % avec 22 échantillons, agrandi au montage. 987 images : 2 h 10 réelles sur 20 machines. Correction d'une seule plage :
   entrée `plage` du workflow (`--de 505 --a 670`), 25 min. ATTENTION : elle remplace les images-*.tar de la Release, télécharger d'abord les premières.
 - `temps.py` calcule `temps.json` depuis la voix. Un score de fidélité bas sur la 1re phrase = la réécrire, pas seulement la relancer.
+
+## 9. Leçons de « L'or » (film n°2, 27/12/2026)
+- **Le métal ne montre que ce qu'il reflète.** Un or éclairé mais sans rien à refléter = paille, brique ou contreplaqué. Recette : lueurs dorées dans le ciel
+  (visibles seulement dans les reflets, `Is Camera Ray`), multipliées par de gros nuages sombres ; couleur de l'or (1, .67-.77, .18-.29) ; jamais de lueur
+  uniforme et forte, qui vire au beige.
+- Un maillage créé avec `polygons.add` est lissé par défaut : appeler `me.shade_flat()` sur les objets à facettes, sinon effet panier tressé et scintillement
+  (mesuré : 17 contre 4 sur 255 entre deux images).
+- **Voyage d'échelle** : décrire la caméra « en distances » (log de la distance, azimut, hauteur, cible divisée par la distance). Le même cadrage marche de 5 cm
+  à 28 m, sans à-coup, et la boucle retombe exactement sur la 1re image.
+- **Cacher la réponse dans le décor dès la 1re image** (le mur doré flou), puis la révéler : compteur sur « ? », silence de 0,35 s, recul brutal.
+- Tache inexpliquée dans un reflet : chercher quel objet hors champ s'y reflète, puis couper son `visible_glossy` tant que la caméra est près.
+- Écouter la 1re phrase comme un inconnu : « c'est ta part » s'entend « c'est à part ». Whisper avait raison.
+- Sous-titres à y = 1340 : aucun visage ni objet clé entre 1290 et 1390.

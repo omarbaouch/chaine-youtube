@@ -866,4 +866,12 @@ La tâche du mardi n'avait pas accès en écriture à bmo-studio-link ni à le-v
 - Mesure : vues à ~24 h et ~72 h, Restés à 48 h (au moins 100 vues), abonnés gagnés ; témoins : « La chute » et b1/b2 (41,4 %).
 - **Résultat au 26/12** : 1 078 vues à ~16 h, 23 likes (« La chute » : 250 à ~15 h). Restés et abonnés pas encore remontés. Décision : à confirmer, relevé du 29/12.
 - **Au 27/12** : 1 071 vues à ~40 h (arrêt après le 1er jour ; « La chute » : 1 010 à ~39 h), 23 likes. Restés et abonnés pas encore remontés. À confirmer le 29/12.
-- Semaine du 21 au 27/12 : 2 Shorts (23/12 et 25/12), sous le maximum de 3. Film n°2 prévu le mardi 29/12 : « Tout l'or du monde ».
+- Semaine du 21 au 27/12 : 2 Shorts (23/12 et 25/12), sous le maximum de 3. Film n°2 : « Tout l'or du monde », avancé au lundi 28/12 (T14).
+
+## Test T14 — film 3D n°2 « Voici ta part de tout l'or du monde » (programmé le lundi 28/12/2026 à 18 h, https://youtu.be/1YVvtxbNjpc)
+- Demande d'Omar en direct le 27/12 (« je veux atteindre un million de vues cette semaine »). Dit à Omar : impossible à promettre, les deux premiers films s'arrêtent vers 1 100 vues.
+- Ce qui change par rapport à Kola (T13) : l'accroche parle de **toi** (« ta part ») au lieu d'un record ; la réponse est cachée dans le décor dès la 1re image
+  (le mur doré flou) et révélée à 19,7 s ; retour au thème argent de la chaîne ; aucune image noire ; boucle exacte. 31,4 s.
+- Mesure : Restés à 48 h (au moins 100 vues) contre 41,2 % (« La chute ») et 41,6 % (b1 + b2) ; vues à ~24 h et ~72 h contre 1 078 et 1 082 ; abonnés gagnés.
+  Question du test : une accroche personnelle fait-elle passer le plafond des 1 100 vues ? Relevés le 30/12 et le 01/01.
+- Résultat : à mesurer. Semaine du 28/12 au 03/01 : 1 Short programmé (maximum 3).

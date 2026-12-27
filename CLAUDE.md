@@ -211,9 +211,11 @@ dans chaque fiche → `scripts/voix_omar_entier.py` (workflow Shorts) : nettoyag
 coupe au milieu, sous-titres calés. L'ancien mode « tout d'un coup avec reprises » (`decoupe.json`, `scripts/voix_omar.py`) coupait des fins
 de mots : ne plus l'utiliser sans passer par la méthode du skill `cut-video`.
 
-## Prochaine vidéo (mise à jour du 25/12/2026)
-**⚠️ 27/12/2026 : le film n°2 « Tout l'or du monde » est EN COURS dans `videos/_3d/or/` (demande d'Omar en direct le 27/12), session du 27/12. Ne pas le recommencer : la tâche du mardi vérifie d'abord `bmo-studio-link/publications/` et `publications/fait/`.**
-**Film 3D n°1 : Kola, en ligne depuis le 25/12 à 17 h 16 (https://youtu.be/JymA5LIZWaU). Ensuite, mardi 29/12 : film n°2, « Tout l'or du monde » (brainstorm-3d.md n°7).**
+## Prochaine vidéo (mise à jour du 27/12/2026)
+**Film 3D n°1 : Kola, en ligne depuis le 25/12 (https://youtu.be/JymA5LIZWaU).**
+**Film 3D n°2 : « Voici ta part de tout l'or du monde », FAIT et programmé le lundi 28/12/2026 à 18 h (https://youtu.be/1YVvtxbNjpc), dossier `videos/_3d/or/`.
+C'est le film de la semaine du 28/12 : la tâche du mardi 29/12 ne le refait pas, ne redépose pas sa fiche et n'en fabrique pas un autre, sauf demande d'Omar.**
+**Ensuite, mardi 05/01/2027 : film n°3, « L'œil » (brainstorm-3d.md n°10).** Réutiliser les leçons §9 du skill `realisateur-3d`.
 Tout ce qui suit dans cette section est l'ancien style, gardé pour mémoire.
 
 **Épisode du mardi 22/12, 18 h : « Le vrai prix du paquet de cigarettes »** (choisi par la tâche du lundi, 2e de la liste d'Omar).
