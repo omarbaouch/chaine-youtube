@@ -212,6 +212,7 @@ coupe au milieu, sous-titres calés. L'ancien mode « tout d'un coup avec repris
 de mots : ne plus l'utiliser sans passer par la méthode du skill `cut-video`.
 
 ## Prochaine vidéo (mise à jour du 25/12/2026)
+**⚠️ 27/12/2026 : le film n°2 « Tout l'or du monde » est EN COURS dans `videos/_3d/or/` (demande d'Omar en direct le 27/12), session du 27/12. Ne pas le recommencer : la tâche du mardi vérifie d'abord `bmo-studio-link/publications/` et `publications/fait/`.**
 **Film 3D n°1 : Kola, en ligne depuis le 25/12 à 17 h 16 (https://youtu.be/JymA5LIZWaU). Ensuite, mardi 29/12 : film n°2, « Tout l'or du monde » (brainstorm-3d.md n°7).**
 Tout ce qui suit dans cette section est l'ancien style, gardé pour mémoire.
 

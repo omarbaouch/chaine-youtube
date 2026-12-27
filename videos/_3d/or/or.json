@@ -1,0 +1,24 @@
+{
+ "id": "or",
+ "titre": "Voici ta part de tout l'or du monde #shorts",
+ "voix_moteur": "qwen",
+ "plans": [
+  {"texte": "Ça, c'est ta part de tout l'or du monde.", "pause_apres": 0.35},
+  {"texte": "Vingt-sept grammes. Plus petit qu'un dé.", "pause_apres": 0.5},
+  {"texte": "Et le reste ? On recule.", "pause_apres": 0.9},
+  {"texte": "Un lingot de banque. Douze kilos et demi. Plus d'un million d'euros.", "pause_apres": 0.8},
+  {"texte": "Tout l'or de la Banque de France. Un cube de cinq mètres.", "pause_apres": 0.8},
+  {"texte": "Et ce mur doré, derrière, depuis le début ?", "pause_apres": 1.2},
+  {"texte": "C'est tout l'or que l'humanité a sorti de terre.", "pause_apres": 0.8},
+  {"texte": "Il est haut comme un immeuble de sept étages. C'est tout.", "pause_apres": 0.8},
+  {"texte": "Partage-le entre huit milliards de personnes...", "pause_apres": 1.1},
+  {"texte": "et il te reste ça.", "pause_apres": 0.9}
+ ],
+ "sources": [
+  "Environ 222 600 t extraites depuis toujours, cube de 22,6 m (World Gold Council, page du 03/11/2026) : https://www.gold.org/about-gold/gold-supply/gold-mining/how-much-gold",
+  "Banque de France : 2 436,8 t : https://www.banque-france.fr/fr/strategie-monetaire/marches/gestion-or ; calcul : 2 436,8 / 19,32 = 126 m3, soit un cube de 5,01 m",
+  "Cours de l'or : 109,51 EUR/g au 25/12/2026 (https://www.goldmarket.fr/cours-or/), 109,68 EUR/g au 24/12 (https://www.coursdelor.info/) : lingot de 12,5 kg = environ 1,37 M EUR ; 27 g = environ 2 950 EUR",
+  "Population mondiale mi-2026 : 8,2 milliards (US Census Bureau) à 8,3 milliards (ONU). Calcul : 222 600 t / 8,3 milliards = 26,8 g, soit un cube de 11,1 mm (dé courant : 16 mm)",
+  "Sept étages : 22,6 m à environ 3 m par étage (calcul)"
+ ]
+}
