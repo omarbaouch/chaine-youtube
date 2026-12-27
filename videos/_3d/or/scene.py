@@ -179,7 +179,7 @@ for f in ORD:
     t0 = time.time(); t = f/FPS; S.frame_set(f); p, av, d = pose(f); cam.lens = cf(t); mise = d*(1.0 if d < 2 else 1.1); cam.dof.focus_distance = mise
     cam.dof.aperture_fstop = max(cam.lens/1000/(.034*mise) if d < 1.2 else cam.lens/1000/(.006), .02)
     vole(t)
-    for nf in ('france', 'france_n'): bpy.data.objects[nf].visible_glossy = d > 3.2      # de près, son reflet dans le grand mur faisait une tache orange
+    for nf in ('france', 'france_n'): bpy.data.objects[nf].visible_glossy = d > (3.2 if t < PLG else 14)      # de près, son reflet dans le grand mur faisait une tache orange
     for o in POUD: e = o['e']; o.hide_render = not (.25*e < d < 9*e); o.location = (.05*e*math.sin(t*.22+e), .03*e*math.sin(t*.3), .03*e*math.sin(t*.35+e))
     R.use_motion_blur = 0 < f < N_-1; R.motion_blur_shutter = .35
     R.filepath = f'{os.path.abspath(A.out)}/{f:05d}.jpg'; bpy.ops.render.render(write_still=True); print('IMG', f, round(time.time()-t0, 1), 's', flush=True)
