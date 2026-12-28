@@ -875,3 +875,19 @@ La tâche du mardi n'avait pas accès en écriture à bmo-studio-link ni à le-v
 - Mesure : Restés à 48 h (au moins 100 vues) contre 41,2 % (« La chute ») et 41,6 % (b1 + b2) ; vues à ~24 h et ~72 h contre 1 078 et 1 082 ; abonnés gagnés.
   Question du test : une accroche personnelle fait-elle passer le plafond des 1 100 vues ? Relevés le 30/12 et le 01/01.
 - Résultat : à mesurer. Semaine du 28/12 au 03/01 : 1 Short programmé (maximum 3).
+
+## Bilan du lundi 28/12/2026 (Statistiques run de 6 h 38 UTC, réussi)
+**17 abonnés (+2 sur 7 j)**, 19 805 vues (+2 271 sur 7 j ; vues Shorts 90 j 19 235). **Vidéos longues : 17,6 h / 8 000 (0,2 %)**, hors d'atteinte à ce rythme.
+| Film 3D | Âge | Vues | Restés | Durée moyenne | Abonnés |
+|---|---|---|---|---|---|
+| Kola (T13) | ~62 h | 1 088 | **45,9 %** (493 / 1 074) | 30 s, 92 % | **+3** |
+| La chute (T12) | ~4,5 j | 1 082 | 41,6 % (451 / 1 083) | 27 s, 74 % | 0 |
+| L'or (T14) | sort ce soir 18 h | - | - | - | - |
+Témoin b1 + b2 : 41,6 % (350 / 842).
+- **T13 : tranché.** Sujet dit dès la 1re seconde, presque pas de noir et fin en boucle : Restés +4 points, part regardée 92 % contre 74 %, 3 abonnés contre 0.
+  L'écart de Restés est petit (proche de la marge d'erreur) et trois choses ont changé à la fois : on garde les trois, sans savoir laquelle compte le plus. La part regardée est le gain le plus net.
+  Les vues ne bougent pas (1 088 contre 1 082) : le plafond d'environ 1 100 vues tient. Le relevé T13 du 29/12 ne sert plus qu'à confirmer les vues à 72 h.
+- **T11** : clos sans mesure (épisode cigarettes en pause). **T10** : rien de nouveau (beurre : 29 vues, clic 4,0 % sur 400 impressions en fenêtre glissante).
+- **Test unique de la semaine : T14** (accroche « ta part », ce soir 18 h). Aucun autre changement avant ses relevés du 30/12 et du 01/01. Conclusion le lundi 04/01.
+- **Film du mardi 29/12 : aucun à fabriquer**, L'or est déjà le film de la semaine. Film n°3 « L'œil » le 05/01, angle corrigé (fiche dans CLAUDE.md).
+- Constat technique : les « 4 doublons » signalés par les stats portent le même identifiant, donc rien à passer en privé.

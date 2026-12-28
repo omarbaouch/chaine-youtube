@@ -18,7 +18,8 @@ Décision d'Omar : ne faire que des vidéos dans l'esprit de « La chute ». Dir
 8. **Toute l'humanité dans une boîte** ◦ : une personne, une foule, le cube. Fin : posé dans une vallée.
 9. **La Terre à la taille d'une bille** ◦ : la bille, la Lune, le Soleil au bout de la rue.
 ## Être la proie
-10. **L'œil** ✔ calmar géant : œil de 27 cm, pupille de 9 cm, repère un cachalot à plus de 120 m. Compteur : distance. Fin : « Il t'a vu avant toi. »
+10. **L'œil** ✔ calmar géant : œil jusqu'à 27 cm, pupille de 9 cm. Compteur : diamètre de l'œil (cm). Fin : « Le noir, c'était sa pupille. » PRÉVU le 05/01/2027 (fiche dans CLAUDE.md).
+   Corrigé le 28/12 : « repère un cachalot à 120 m » écarté (contesté, https://pmc.ncbi.nlm.nih.gov/articles/PMC3661360 : 80 m ou moins) ; « Il t'a vu avant toi » aussi.
 11. **Au-dessus d'un cachalot** ◦ (idée du 22/12) : tu flottes, il monte. Compteur : mètres entre vous.
 12. **Le requin qui avalait des baleines** ◦ mégalodon : une dent dans ta main, puis la mâchoire autour de la caméra.
 

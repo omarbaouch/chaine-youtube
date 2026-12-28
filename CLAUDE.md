@@ -211,11 +211,30 @@ dans chaque fiche → `scripts/voix_omar_entier.py` (workflow Shorts) : nettoyag
 coupe au milieu, sous-titres calés. L'ancien mode « tout d'un coup avec reprises » (`decoupe.json`, `scripts/voix_omar.py`) coupait des fins
 de mots : ne plus l'utiliser sans passer par la méthode du skill `cut-video`.
 
-## Prochaine vidéo (mise à jour du 27/12/2026)
+## Prochaine vidéo (mise à jour du 28/12/2026)
 **Film 3D n°1 : Kola, en ligne depuis le 25/12 (https://youtu.be/JymA5LIZWaU).**
 **Film 3D n°2 : « Voici ta part de tout l'or du monde », FAIT et programmé le lundi 28/12/2026 à 18 h (https://youtu.be/1YVvtxbNjpc), dossier `videos/_3d/or/`.
 C'est le film de la semaine du 28/12 : la tâche du mardi 29/12 ne le refait pas, ne redépose pas sa fiche et n'en fabrique pas un autre, sauf demande d'Omar.**
-**Ensuite, mardi 05/01/2027 : film n°3, « L'œil » (brainstorm-3d.md n°10).** Réutiliser les leçons §9 du skill `realisateur-3d`.
+**Ensuite, mardi 05/01/2027 : film n°3, « L'œil » (vertical, 30 à 35 s), dossier à créer `videos/_3d/oeil/`.** Fiche préparée le 28/12, chiffres lus à la source.
+- **Angle corrigé** : on compare des yeux, on ne raconte PLUS « il t'a vu avant toi ». Le cachalot repéré à 120 m est un modèle contesté (Schmitz 2013 : 80 m ou moins),
+  et son sonar détecterait le calmar en premier (Duke, National Geographic). Ne dire ni 120 m, ni « ses yeux sont si grands à cause du cachalot ».
+- Phrase de fin (5 mots) : **« Le noir, c'était sa pupille. »** Le fond noir derrière les autres yeux se révèle être la pupille du calmar.
+- Compteur : diamètre de l'œil, en cm (2,4 → 9 → 11 → 27). Une seule unité.
+- Couleur : vert-bleu bioluminescent (ni le rouge ni l'or). Le noir doit rester lisible : reflets mouillés et particules lumineuses, `noir.py` sous 1,5 s.
+- Caméra : **travelling latéral** d'un œil au suivant, à taille réelle entre eux, puis le long du bord de la pupille jusqu'à l'iris, qui ne tient plus dans le cadre.
+  Pas de recul brutal ni de sortie d'un trou (déjà faits dans L'or et Kola). Boucle : la dernière image retrouve le reflet de la première.
+- Arrêts (dimensions à respecter dans la scène) :
+  1. ton œil, environ 2,4 cm : https://pubmed.ncbi.nlm.nih.gov/25431659/ · https://bionumbers.hms.harvard.edu/bionumber.aspx?id=109680
+  2. l'espadon, environ 9 cm (ne pas dire « plus gros œil de poisson » : le requin-renard à gros yeux dépasse 10 cm) :
+     https://www.guinnessworldrecords.com/world-records/716664-largest-eyes-on-a-living-fish · National Geographic (lien arrêt 4)
+  3. la baleine bleue, environ 11 cm : https://www.guinnessworldrecords.com/world-records/716787-largest-eyes-on-a-living-vertebrate · National Geographic
+  4. le calmar géant, pupille 9 cm, œil **jusqu'à** 27 cm (un seul grand spécimen ; le Smithsonian dit « jusqu'à 25 cm ») :
+     https://lup.lub.lu.se/record/2431696 · https://pmc.ncbi.nlm.nih.gov/articles/PMC3661360 ·
+     https://www.nationalgeographic.com/science/article/giant-squid-what-big-eyes-you-have-all-the-better-to-spot-sperm-whales-with-my-dear ·
+     https://ocean.si.edu/ocean-life/invertebrates/largest-eye-world-giant-squid
+- Repère banal à la fin : une assiette de 27 cm (comparaison du Smithsonian) posée devant l'œil.
+- 3 titres : **« Son œil est grand comme une assiette »** (à utiliser) · « Le plus grand œil du monde te regarde » · « Cet œil est plus grand que ta tête ».
+- Réutiliser les leçons §8 et §9 du skill `realisateur-3d`. Script à faire relire par le fact-checker avant la voix.
 Tout ce qui suit dans cette section est l'ancien style, gardé pour mémoire.
 
 **Épisode du mardi 22/12, 18 h : « Le vrai prix du paquet de cigarettes »** (choisi par la tâche du lundi, 2e de la liste d'Omar).
