@@ -821,6 +821,17 @@ Relevé du 27/12 9 h 15 Paris (Statistiques run du 27/12 8 h 14 UTC, réussi ; P
 - Correction : aucune nécessaire. 1er commentaire de Kola posté (« ok » au passage du 26/12 18 h 56 UTC). Aucune fiche en échec (péages q-dEa9luPU8 : normal, mise en ligne le 26/01/2027). Semaine du 21 au 27/12 : 2 Shorts (23 et 25/12).
   Étape 4 bis sans objet (beurre en ligne, cigarettes en pause par Omar). Doublons des stats = bug d'affichage.
 
+Relevé du 28/12 9 h 15 Paris (Statistiques run du 28/12 8 h 13 UTC, réussi ; Publier : dernier passage 28/12 2 h 55 UTC réussi) — chiffres identiques au bilan de 7 h 46 :
+**17 abonnés (+0 en 24 h, +2 sur 7 j)**, 19 805 vues (+29 en 24 h ; +2 271 sur 7 j ; vues Shorts 90 j 19 235).
+**Heures de vidéos longues (365 j) : 17,6 / 8 000 (0,2 %), +0,2 depuis hier** ; rythme ≈ 0,09 h/jour (15,9 le 09/12 → 17,6). Hors d'atteinte à ce rythme.
+- **Épisode beurre hARVbSLkS-E (8:09) : 29 vues à ~11 j 15 h (+3)**, durée moyenne 3:18 (41 %, 26 vues Analytics, 71 min), clic 4,0 % sur 400 impressions
+  (fenêtre 7 j glissante : ne remplace pas le relevé officiel T10). Rétention : 76 % à 30 s, 35 % à mi-parcours, 24 % à la fin. Suggestions 14, abonnés 7, recherche 2.
+- Shorts de moins de 7 jours (vues · Restés · abonnés +) : **« Kola » JymA5LIZWaU 1 078 (~16 h) → 1 071 (~40 h) → 1 088 (~64 h) · 45,9 % · +3** ;
+  « La chute » MD2fUta6CwM 1 082 (~4 j 15 h) · 41,6 % · 0. Plus vieux : b1 485 · 43,9 % · 0 ; b2 357 · 38,4 % · 0 ; b3 4. Restés de la chaîne : 33,0 % (29,7 % hier).
+- **T13** : tranché au bilan du 28/12 ; vues à 72 h ce soir, à confirmer au relevé du 29/12. **T14** (« L'or ») : pas encore sorti, premier chiffre demain (~15 h). **T11** : clos sans mesure.
+- Correction : aucune nécessaire. « L'or » 1YVvtxbNjpc bien envoyé (32 s, privé, programmé ce soir 18 h ; commentaire « en attente », normal). Aucune fiche en attente de dépôt.
+  Semaine du 28/12 au 03/01 : 1 Short programmé, pas de dépassement. Étape 4 bis sans objet (beurre en ligne, cigarettes en pause par Omar). Doublons des stats = bug d'affichage.
+
 ## Épisode du mardi 15/12 : « Pourquoi le beurre est si cher ? » (à mesurer par le suivi quotidien)
 **Statut au 17/12 : EN LIGNE depuis le mercredi 16/12 à 18 h (accord d'Omar du 16/12 matin)** : https://youtu.be/hARVbSLkS-E
 (miniature ok, playlist « Le vrai prix — la série » ok, commentaire posté après la mise en ligne). Ne rien redéposer.
