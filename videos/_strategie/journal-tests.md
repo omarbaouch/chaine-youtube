@@ -902,3 +902,10 @@ Témoin b1 + b2 : 41,6 % (350 / 842).
 - **Test unique de la semaine : T14** (accroche « ta part », ce soir 18 h). Aucun autre changement avant ses relevés du 30/12 et du 01/01. Conclusion le lundi 04/01.
 - **Film du mardi 29/12 : aucun à fabriquer**, L'or est déjà le film de la semaine. Film n°3 « L'œil » le 05/01, angle corrigé (fiche dans CLAUDE.md).
 - Constat technique : les « 4 doublons » signalés par les stats portent le même identifiant, donc rien à passer en privé.
+
+## Passage du mardi 29/12/2026
+- Aucun film fabriqué (consigne du 28/12 : L'or est le film de la semaine).
+- **T14 : L'or est public depuis le 28/12 à 11 h 45 (heure de Paris), pas 18 h** (stats du 28/12, 14 h 29 UTC : publié à 10:45:55 UTC, statut public, 8 vues à ~3 h 45).
+  Cause inconnue. Compter les ~24 h, 48 h et ~72 h à partir de 11 h 45 ; l'heure de sortie diffère de l'heure prévue, à garder en tête pour conclure.
+- Accès : cette tâche planifiée n'a pas les droits GitHub sur `bmo-studio-link` ni `le-vrai-prix-medias` (refus 403, impossible de les ajouter pendant un passage).
+  À corriger avant le 05/01, sinon le film n°3 ne pourra pas être publié.

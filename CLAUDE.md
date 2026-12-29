@@ -213,7 +213,7 @@ de mots : ne plus l'utiliser sans passer par la méthode du skill `cut-video`.
 
 ## Prochaine vidéo (mise à jour du 28/12/2026)
 **Film 3D n°1 : Kola, en ligne depuis le 25/12 (https://youtu.be/JymA5LIZWaU).**
-**Film 3D n°2 : « Voici ta part de tout l'or du monde », FAIT et programmé le lundi 28/12/2026 à 18 h (https://youtu.be/1YVvtxbNjpc), dossier `videos/_3d/or/`.
+**Film 3D n°2 : « Voici ta part de tout l'or du monde », FAIT et en ligne depuis le lundi 28/12/2026 à 11 h 45 (https://youtu.be/1YVvtxbNjpc), dossier `videos/_3d/or/`.
 C'est le film de la semaine du 28/12 : la tâche du mardi 29/12 ne le refait pas, ne redépose pas sa fiche et n'en fabrique pas un autre, sauf demande d'Omar.**
 **Ensuite, mardi 05/01/2027 : film n°3, « L'œil » (vertical, 30 à 35 s), dossier à créer `videos/_3d/oeil/`.** Fiche préparée le 28/12, chiffres lus à la source.
 - **Angle corrigé** : on compare des yeux, on ne raconte PLUS « il t'a vu avant toi ». Le cachalot repéré à 120 m est un modèle contesté (Schmitz 2013 : 80 m ou moins),
