@@ -832,6 +832,21 @@ Relevé du 28/12 9 h 15 Paris (Statistiques run du 28/12 8 h 13 UTC, réussi ; P
 - Correction : aucune nécessaire. « L'or » 1YVvtxbNjpc bien envoyé (32 s, privé, programmé ce soir 18 h ; commentaire « en attente », normal). Aucune fiche en attente de dépôt.
   Semaine du 28/12 au 03/01 : 1 Short programmé, pas de dépassement. Étape 4 bis sans objet (beurre en ligne, cigarettes en pause par Omar). Doublons des stats = bug d'affichage.
 
+Relevé du 29/12 9 h 15 Paris (Statistiques run du 29/12 8 h 15 UTC, réussi ; Publier : dernier passage 29/12 4 h 41 UTC réussi) :
+**19 abonnés (+2 en 24 h, +4 sur 7 j)**, 19 959 vues (+154 en 24 h ; +2 407 sur 7 j ; vues Shorts 90 j 19 243). Origine des 2 abonnés pas encore donnée par l'Analytics.
+**Heures de vidéos longues (365 j) : 17,6 / 8 000 (0,2 %), +0,0 depuis hier** ; rythme ≈ 0,09 h/jour (15,9 le 09/12 → 17,6). Hors d'atteinte à ce rythme, et aucune vidéo longue prévue.
+- **Épisode beurre hARVbSLkS-E (8:09) : 29 vues à ~12 j 15 h (+0)**, durée moyenne 3:18 (41 %, 26 vues Analytics, 71 min), clic 4,64 % sur 388 impressions
+  (fenêtre 7 j glissante : ne remplace pas le relevé officiel T10). Rétention : 76 % à 30 s, 35 % à mi-parcours, 24 % à la fin. Suggestions 14, abonnés 7, recherche 2.
+- Shorts de moins de 7 jours (vues · Restés · abonnés +) : **« L'or » 1YVvtxbNjpc 153 (~21 h 30) · pas encore · pas encore** (8 likes, 1 commentaire : le nôtre) ;
+  « Kola » JymA5LIZWaU 1 088 (~64 h) → 1 113 (~88 h) · 46,0 % · +3 ; « La chute » MD2fUta6CwM 1 082 (~5 j 15 h) · 41,7 % · 0.
+  Plus vieux : b1 486 · 43,9 % · 0 ; b2 357 · 38,4 % · 0 ; b3 5.
+- **T13 : confirmé.** 1 088 vues à ~64 h, 1 113 à ~88 h : plafond d'environ 1 100 vues maintenu, décision du 28/12 inchangée.
+- **T14 : à confirmer.** Départ lent : 153 vues à ~21 h 30 contre 1 078 à ~16 h pour Kola, mais « La chute » n'avait que 250 vues à ~15 h avant de finir à 1 082.
+  Ne pas conclure avant les Restés (relevés du 30/12 et du 01/01). Sortie à 11 h 45 au lieu de 18 h : à garder en tête dans la comparaison.
+- Correction : aucune nécessaire. Commentaire de « L'or » passé de « en attente » à « ok » (28/12 22 h 40 UTC). Toutes les fiches depuis le 16/12 ont réussi, aucune en attente.
+  Semaine du 28/12 au 03/01 : 1 Short, pas de dépassement. Étape 4 bis sans objet (film de la semaine déjà en ligne, cigarettes en pause par Omar). Doublons des stats = bug d'affichage.
+- Accès : le suivi quotidien, lui, a bien les droits d'écriture sur `bmo-studio-link` et `le-vrai-prix-medias` ; seule la tâche du mardi en manque (à corriger avant le 05/01).
+
 ## Épisode du mardi 15/12 : « Pourquoi le beurre est si cher ? » (à mesurer par le suivi quotidien)
 **Statut au 17/12 : EN LIGNE depuis le mercredi 16/12 à 18 h (accord d'Omar du 16/12 matin)** : https://youtu.be/hARVbSLkS-E
 (miniature ok, playlist « Le vrai prix — la série » ok, commentaire posté après la mise en ligne). Ne rien redéposer.
@@ -885,7 +900,7 @@ La tâche du mardi n'avait pas accès en écriture à bmo-studio-link ni à le-v
   (le mur doré flou) et révélée à 19,7 s ; retour au thème argent de la chaîne ; aucune image noire ; boucle exacte. 31,4 s.
 - Mesure : Restés à 48 h (au moins 100 vues) contre 41,2 % (« La chute ») et 41,6 % (b1 + b2) ; vues à ~24 h et ~72 h contre 1 078 et 1 082 ; abonnés gagnés.
   Question du test : une accroche personnelle fait-elle passer le plafond des 1 100 vues ? Relevés le 30/12 et le 01/01.
-- Résultat : à mesurer. Semaine du 28/12 au 03/01 : 1 Short programmé (maximum 3).
+- **Résultat au 29/12** : 153 vues à ~21 h 30, 8 likes (Kola : 1 078 à ~16 h ; « La chute » : 250 à ~15 h). Restés et abonnés pas encore remontés. **À confirmer** le 30/12 et le 01/01. Semaine du 28/12 au 03/01 : 1 Short programmé (maximum 3).
 
 ## Bilan du lundi 28/12/2026 (Statistiques run de 6 h 38 UTC, réussi)
 **17 abonnés (+2 sur 7 j)**, 19 805 vues (+2 271 sur 7 j ; vues Shorts 90 j 19 235). **Vidéos longues : 17,6 h / 8 000 (0,2 %)**, hors d'atteinte à ce rythme.
