@@ -860,6 +860,17 @@ Relevé du 30/12 9 h 15 Paris (Statistiques run du 30/12 8 h 14 UTC, réussi ; P
 - Correction : aucune nécessaire. Toutes les fiches depuis le 16/12 ont réussi, aucune en attente. Semaine du 28/12 au 03/01 : 1 Short, pas de dépassement.
   Étape 4 bis sans objet (film de la semaine en ligne, cigarettes en pause par Omar). Doublons des stats = bug d'affichage.
 
+Relevé du 31/12 9 h 15 Paris (Statistiques run du 31/12 8 h 14 UTC, réussi ; Publier : dernier passage 31/12 6 h 45 UTC réussi) :
+**19 abonnés (+0 en 24 h, +4 sur 7 j)**, 20 074 vues (+33 en 24 h ; +2 356 sur 7 j ; vues Shorts 90 j 19 450).
+**Heures de vidéos longues (365 j) : 17,8 / 8 000 (0,2 %), +0,0 depuis hier** ; rythme ≈ 0,09 h/jour (15,9 le 09/12 → 17,8). Hors d'atteinte à ce rythme, et aucune vidéo longue prévue.
+- **Épisode beurre hARVbSLkS-E (8:09) : 30 vues à ~14 j 15 h (+0)**, durée moyenne 3:15 (40 %, 29 vues Analytics, 80 min), clic 3,10 % sur 226 impressions
+  (fenêtre 7 j glissante : ne remplace pas le relevé officiel T10). Rétention : 74 % à 30 s, 35 % à mi-parcours, 25 % à la fin.
+- Shorts de moins de 7 jours (vues · Restés · abonnés +) : **« L'or » 1YVvtxbNjpc 197 (~45 h 30) → 202 (~69 h 30) · 42,2 % (65 / 154) · +1**, 76 % regardé, 9 likes ;
+  « Kola » JymA5LIZWaU 1 113 (~5 j 16 h, +0) · 45,8 % · +3. Plus vieux : « La chute » 1 082 · 41,7 % · 0 ; b1 494 · 43,8 % · 0 ; b2 357 · 38,4 % · 0 ; b3 5.
+- **T14 : tranché** (voir sa section) : le plafond des 1 100 vues n'est pas dépassé, et les Restés ne montrent pas d'accroche plus faible.
+- Correction : aucune nécessaire. Toutes les fiches depuis le 16/12 ont réussi, aucune en attente. Semaine du 28/12 au 03/01 : 1 Short, pas de dépassement.
+  Étape 4 bis sans objet (film de la semaine en ligne, cigarettes en pause par Omar). Doublons des stats = bug d'affichage.
+
 ## Épisode du mardi 15/12 : « Pourquoi le beurre est si cher ? » (à mesurer par le suivi quotidien)
 **Statut au 17/12 : EN LIGNE depuis le mercredi 16/12 à 18 h (accord d'Omar du 16/12 matin)** : https://youtu.be/hARVbSLkS-E
 (miniature ok, playlist « Le vrai prix — la série » ok, commentaire posté après la mise en ligne). Ne rien redéposer.
@@ -916,6 +927,10 @@ La tâche du mardi n'avait pas accès en écriture à bmo-studio-link ni à le-v
 - **Résultat au 29/12** : 153 vues à ~21 h 30, 8 likes (Kola : 1 078 à ~16 h ; « La chute » : 250 à ~15 h). Restés et abonnés pas encore remontés. **À confirmer** le 30/12 et le 01/01. Semaine du 28/12 au 03/01 : 1 Short programmé (maximum 3).
 - **Résultat au 30/12** : 197 vues à ~45 h 30, 9 likes (Kola : 1 071 à ~40 h ; « La chute » : 1 010 à ~39 h). Restés et abonnés pas encore remontés.
   **Décision provisoire** : à 48 h, l'accroche « ta part » ne fait pas passer le plafond des 1 100 vues, elle en est loin. Cause pas établie (sortie à 11 h 45 au lieu de 18 h, Restés inconnus). Conclusion au relevé du 01/01.
+- **Résultat au 31/12** : 202 vues à ~69 h 30 (Kola : 1 088 à ~64 h ; « La chute » : 1 082 à ~63 h), Restés **42,2 %** (65 / 154 vues comptées), 76 % regardé, +1 abonné.
+  **Décision (31/12)** : hypothèse rejetée, « ta part » ne fait pas passer le plafond (5 fois moins de vues). Les Restés sont au niveau de « La chute » (41,7 %) et un peu sous Kola (45,8 %),
+  mais sur 154 vues la marge est d'environ ± 8 points : aucun écart prouvé. Le film a surtout été peu montré ; cause pas établie (heure de sortie, sujet, hasard).
+  Net en revanche : 76 % regardé contre 92 % pour Kola. Une seule sortie : ne pas bannir l'accroche personnelle. Pour « L'œil » : sortir à 18 h comme prévu et vérifier l'heure réelle.
 
 ## Bilan du lundi 28/12/2026 (Statistiques run de 6 h 38 UTC, réussi)
 **17 abonnés (+2 sur 7 j)**, 19 805 vues (+2 271 sur 7 j ; vues Shorts 90 j 19 235). **Vidéos longues : 17,6 h / 8 000 (0,2 %)**, hors d'atteinte à ce rythme.
