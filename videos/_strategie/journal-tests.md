@@ -882,6 +882,17 @@ Relevé du 01/01/2027 9 h 15 Paris (Statistiques run du 01/01 8 h 15 UTC, réuss
 - Correction : aucune nécessaire. Toutes les fiches depuis le 16/12 ont réussi, aucune en attente. Semaine du 28/12 au 03/01 : 1 Short, pas de dépassement.
   Étape 4 bis sans objet (film de la semaine en ligne, cigarettes en pause par Omar). Doublons des stats = bug d'affichage.
 
+Relevé du 02/01/2027 9 h 15 Paris (Statistiques run du 02/01 8 h 14 UTC, réussi ; Publier : dernier passage 02/01 7 h 49 UTC réussi) :
+**19 abonnés (+0 en 24 h, +2 sur 7 j)**, 20 093 vues (+8 en 24 h ; +346 sur 7 j ; vues Shorts 90 j 19 523).
+**Heures de vidéos longues (365 j) : 17,9 / 8 000 (0,2 %), +0,0 depuis hier** ; rythme ≈ 0,08 h/jour (15,9 le 09/12 → 17,9). Hors d'atteinte à ce rythme, et aucune vidéo longue prévue.
+- **Épisode beurre hARVbSLkS-E (8:09) : 31 vues à ~16 j 15 h (+0)**, durée moyenne 3:15 (40 %, 31 vues Analytics, 80 min), clic 2,23 % sur 224 impressions
+  (fenêtre 7 j glissante : ne remplace pas le relevé officiel T10). Rétention : 74 % à 30 s, 35 % à mi-parcours, 25 % à la fin.
+- Short de moins de 7 jours (vues · Restés · abonnés +) : **« L'or » 1YVvtxbNjpc 203 (~4 j 21 h 30, +0) · 42,6 % (86 / 202) · +1**, 79 % regardé, 9 likes.
+  Plus vieux : « Kola » 1 113 · 45,8 % · +3 ; « La chute » 1 082 · 41,7 % · 0 ; b1 494 · 43,7 % · 0 ; b2 357 · 38,4 % · 0 ; b3 5.
+- Aucun test en cours (T14 clos, décision inchangée). Le prochain sera « L'œil » (05/01, 18 h).
+- Correction : aucune nécessaire. Toutes les fiches depuis le 16/12 ont réussi, aucune en attente. Semaine du 28/12 au 03/01 : 1 Short, pas de dépassement.
+  Étape 4 bis sans objet (film de la semaine en ligne, cigarettes en pause par Omar). Doublons des stats = bug d'affichage.
+
 ## Épisode du mardi 15/12 : « Pourquoi le beurre est si cher ? » (à mesurer par le suivi quotidien)
 **Statut au 17/12 : EN LIGNE depuis le mercredi 16/12 à 18 h (accord d'Omar du 16/12 matin)** : https://youtu.be/hARVbSLkS-E
 (miniature ok, playlist « Le vrai prix — la série » ok, commentaire posté après la mise en ligne). Ne rien redéposer.
